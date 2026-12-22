@@ -103,6 +103,14 @@ def main():
             kind = census.get("type") or (top[:-1] if top != "misc" else "misc")
             rel = yml.relative_to(REPO).as_posix()
 
+            # explicit census keys fill gaps where no Zephyr board yaml
+            # exists (e.g. boards Zephyr does not support)
+            explicit = {
+                k: census[k]
+                for k in ("soc", "ram", "flash")
+                if census.get(k) is not None
+            }
+
             entry = {
                 "id": rel,
                 "name": census.get("full_name") or yml.stem,
@@ -132,9 +140,18 @@ def main():
                         "count": var.get("count"),
                         "links": vlinks,
                     }
+                    # variant-level explicit keys override the entry's
+                    vexplicit = dict(explicit)
+                    vexplicit.update({
+                        k: var[k]
+                        for k in ("soc", "ram", "flash")
+                        if var.get(k) is not None
+                    })
                     zrel = var.get("zephyr") or census.get("zephyr")
                     if zrel:
                         vd["zephyr"] = zephyr_metadata(zrel)
+                    if vexplicit:
+                        vd["explicit"] = vexplicit
                     entry["variants"].append(vd)
             else:
                 # no explicit variants: treat the entry itself as one variant
@@ -146,6 +163,8 @@ def main():
                 }
                 if zrel:
                     vd["zephyr"] = zephyr_metadata(zrel)
+                if explicit:
+                    vd["explicit"] = explicit
                 entry["variants"].append(vd)
 
             entries.append(entry)

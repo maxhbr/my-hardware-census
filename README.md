@@ -48,6 +48,9 @@ Allowed link keys and their path bases (path relative to the submodule root):
 Entries may also carry:
 
 - `urls:` — a list of relevant URLs (vendor product page, wiki, documentation) that are not covered by one of the submodule link keys above
+- `soc:` — the SoC/MCU name, used by the web-app when the board is not in
+  Zephyr (e.g. `esp32c3`); variants may override it
+- `ram:` / `flash:` — KB values for the same purpose; variants may override them
 
 ### There should be an INBOX
 

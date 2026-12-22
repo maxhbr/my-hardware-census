@@ -50,16 +50,17 @@ function entrySocs(e) {
   const socs = new Set();
   for (const v of e.variants) {
     for (const s of v.zephyr?.socs || []) socs.add(s);
+    if (v.explicit?.soc) socs.add(v.explicit.soc);
   }
   return [...socs];
 }
 
 function entryRam(e) {
-  return Math.max(0, ...e.variants.map((v) => v.zephyr?.ram ?? 0)) || null;
+  return Math.max(0, ...e.variants.map((v) => v.zephyr?.ram ?? v.explicit?.ram ?? 0)) || null;
 }
 
 function entryFlash(e) {
-  return Math.max(0, ...e.variants.map((v) => v.zephyr?.flash ?? 0)) || null;
+  return Math.max(0, ...e.variants.map((v) => v.zephyr?.flash ?? v.explicit?.flash ?? 0)) || null;
 }
 
 function entryFeatures(e) {
@@ -237,7 +238,10 @@ function detailsRow(e) {
       const z = v.zephyr;
       if (z) {
         li.appendChild(el("span", "muted",
-          ` (${z.socs?.join(", ") || "?"}${z.ram != null ? `, ${z.ram}KB RAM` : ""}${z.flash != null ? `, ${z.flash}KB flash` : ""})`));
+          ` (${z.socs?.join(", ") || v.explicit?.soc || "?"}${z.ram ?? v.explicit?.ram != null ? `, ${z.ram ?? v.explicit.ram}KB RAM` : ""}${z.flash ?? v.explicit?.flash != null ? `, ${z.flash ?? v.explicit.flash}KB flash` : ""})`));
+      } else if (v.explicit) {
+        const bits = [v.explicit.soc, v.explicit.ram != null ? v.explicit.ram + "KB RAM" : null, v.explicit.flash != null ? v.explicit.flash + "KB flash" : null].filter(Boolean);
+        if (bits.length) li.appendChild(el("span", "muted", ` (${bits.join(", ")})`));
       }
       vul.appendChild(li);
     }
