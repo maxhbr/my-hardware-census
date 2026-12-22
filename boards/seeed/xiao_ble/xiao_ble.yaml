@@ -1,0 +1,14 @@
+census:
+  type: board
+  full_name: XIAO BLE (Sense)
+  zephyr: boards/seeed/xiao_ble/xiao_ble.yaml
+  micropython: ports/nrf/boards/SEEED_XIAO_NRF52/mpconfigboard.h
+  riot: boards/seeedstudio-xiao-nrf52840/doc.md
+  count: 10
+  variants:
+    - name: XIAO BLE
+      count: 10
+    - name: XIAO BLE Sense
+      zephyr: boards/seeed/xiao_ble/xiao_ble_nrf52840_sense.yaml
+      riot: boards/seeedstudio-xiao-nrf52840-sense/doc.md
+      count: 4
