@@ -1,0 +1,7 @@
+census:
+  type: board
+  full_name: Wemos/Lolin C3 Mini (V3)
+  platformio-docs: docs/hardware/boards/espressif32/lolin-c3-mini.md
+  micropython: ports/esp32/boards/LOLIN_C3_MINI/mpconfigboard.h
+  riot: boards/esp32c3-wemos-mini/doc.md
+  count: 3
