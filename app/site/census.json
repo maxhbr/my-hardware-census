@@ -107,6 +107,9 @@
    "variants": [
     {
      "count": 3,
+     "explicit": {
+      "soc": "esp32c3"
+     },
      "links": {
       "micropython": "ports/esp32/boards/LOLIN_C3_MINI/mpconfigboard.h",
       "platformio-docs": "docs/hardware/boards/espressif32/lolin-c3-mini.md",

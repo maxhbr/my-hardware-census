@@ -1,6 +1,7 @@
 census:
   type: board
   full_name: Wemos/Lolin C3 Mini (V3)
+  soc: esp32c3
   urls:
     - https://www.wemos.cc/en/latest/c3/c3_mini.html
   platformio-docs: docs/hardware/boards/espressif32/lolin-c3-mini.md
