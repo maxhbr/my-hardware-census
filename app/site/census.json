@@ -1,0 +1,140 @@
+{
+ "entries": [
+  {
+   "count": 10,
+   "id": "boards/seeed/xiao_ble/xiao_ble.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/nrf/boards/SEEED_XIAO_NRF52/mpconfigboard.h",
+    "riot": "boards/seeedstudio-xiao-nrf52840/doc.md",
+    "zephyr": "boards/seeed/xiao_ble/xiao_ble.yaml"
+   },
+   "name": "XIAO BLE (Sense)",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/seeed/xiao_ble/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 10,
+     "links": {
+      "micropython": "ports/nrf/boards/SEEED_XIAO_NRF52/mpconfigboard.h",
+      "riot": "boards/seeedstudio-xiao-nrf52840/doc.md",
+      "zephyr": "boards/seeed/xiao_ble/xiao_ble.yaml"
+     },
+     "name": "XIAO BLE",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1024,
+      "full_name": "XIAO BLE (Sense)",
+      "ram": 256,
+      "socs": [
+       "nrf52840"
+      ],
+      "supported": [
+       "adc",
+       "bluetooth",
+       "counter",
+       "gpio",
+       "i2c",
+       "i2s",
+       "pwm",
+       "spi",
+       "usbd",
+       "watchdog",
+       "netif:openthread",
+       "xiao_adc",
+       "xiao_gpio",
+       "xiao_i2c",
+       "xiao_serial",
+       "xiao_spi"
+      ]
+     }
+    },
+    {
+     "count": 4,
+     "links": {
+      "micropython": "ports/nrf/boards/SEEED_XIAO_NRF52/mpconfigboard.h",
+      "riot": "boards/seeedstudio-xiao-nrf52840-sense/doc.md",
+      "zephyr": "boards/seeed/xiao_ble/xiao_ble_nrf52840_sense.yaml"
+     },
+     "name": "XIAO BLE Sense",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1024,
+      "full_name": "XIAO BLE (Sense)",
+      "ram": 256,
+      "socs": [
+       "nrf52840"
+      ],
+      "supported": [
+       "adc",
+       "bluetooth",
+       "counter",
+       "gpio",
+       "i2c",
+       "i2s",
+       "pwm",
+       "spi",
+       "usbd",
+       "watchdog",
+       "netif:openthread",
+       "xiao_adc",
+       "xiao_gpio",
+       "xiao_i2c",
+       "xiao_serial",
+       "xiao_spi"
+      ]
+     }
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 3,
+   "id": "boards/wemos/c3_mini/c3_mini.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/esp32/boards/LOLIN_C3_MINI/mpconfigboard.h",
+    "platformio-docs": "docs/hardware/boards/espressif32/lolin-c3-mini.md",
+    "riot": "boards/esp32c3-wemos-mini/doc.md"
+   },
+   "name": "Wemos/Lolin C3 Mini (V3)",
+   "notes": null,
+   "urls": [
+    "https://www.wemos.cc/en/latest/c3/c3_mini.html"
+   ],
+   "variants": [
+    {
+     "count": 3,
+     "links": {
+      "micropython": "ports/esp32/boards/LOLIN_C3_MINI/mpconfigboard.h",
+      "platformio-docs": "docs/hardware/boards/espressif32/lolin-c3-mini.md",
+      "riot": "boards/esp32c3-wemos-mini/doc.md"
+     },
+     "name": "Wemos/Lolin C3 Mini (V3)"
+    }
+   ],
+   "vendor": "wemos"
+  }
+ ],
+ "features": [
+  "adc",
+  "bluetooth",
+  "counter",
+  "gpio",
+  "i2c",
+  "i2s",
+  "netif",
+  "pwm",
+  "spi",
+  "usbd",
+  "watchdog",
+  "xiao_adc",
+  "xiao_gpio",
+  "xiao_i2c",
+  "xiao_serial",
+  "xiao_spi"
+ ],
+ "generated_at": null
+}

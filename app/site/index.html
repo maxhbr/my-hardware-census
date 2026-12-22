@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hardware Census</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Hardware Census</h1>
+    <div class="sub">Boards, shields and sensors I own — enriched with Zephyr metadata</div>
+    <div class="filters">
+      <input type="search" id="search" placeholder="Filter by name, vendor, SoC…">
+      <div class="kind-select" id="kind-select">
+        <button class="kind-btn on" data-kind="all">All</button>
+        <button class="kind-btn" data-kind="board">Boards</button>
+        <button class="kind-btn" data-kind="shield">Shields</button>
+        <button class="kind-btn" data-kind="sensor">Sensors</button>
+        <button class="kind-btn" data-kind="misc">Misc</button>
+      </div>
+      <span class="result-count" id="result-count"></span>
+    </div>
+    <div class="feature-filter" id="feature-filter">
+      <span class="feature-clear" id="feature-clear" title="Clear feature filters">✕ clear features</span>
+    </div>
+  </header>
+
+  <main>
+    <table>
+      <thead>
+        <tr>
+          <th data-sort="name">Name <span class="arrow"></span></th>
+          <th data-sort="kind">Kind <span class="arrow"></span></th>
+          <th data-sort="vendor">Vendor <span class="arrow"></span></th>
+          <th data-sort="socs">SoC <span class="arrow"></span></th>
+          <th data-sort="ram">RAM <span class="arrow"></span></th>
+          <th data-sort="flash">Flash <span class="arrow"></span></th>
+          <th data-sort="count" class="count-cell">Owned <span class="arrow"></span></th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
