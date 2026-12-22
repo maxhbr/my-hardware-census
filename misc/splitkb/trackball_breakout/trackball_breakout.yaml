@@ -1,0 +1,13 @@
+# Pimoroni Trackball Breakout (PIM447) — mechanical mini trackball,
+# companion MCU Nuvoton N76E003AQ20, I2C 0x0A/0x0B, RGBW LED
+# purchased: 2022-04-25 splitkb.com order #13939 (EUR 13.18, SKU PIM-447-TRK-001)
+census:
+  type: misc
+  full_name: Pimoroni Trackball Breakout (PIM447)
+  urls:
+    - https://shop.pimoroni.com/products/trackball-breakout
+    - https://github.com/pimoroni/trackball-python
+  count: 1
+# NOT a PMW3360 optical sensor (handoff suspicion disproven). Zephyr: no
+# driver (only PMW3610 input driver upstream); QMK has
+# drivers/sensors/pimoroni_trackball.c

@@ -1,0 +1,8 @@
+# LOLIN D1 mini 1-Button Shield v2.1.0 (button on D3/GPIO0)
+# purchased: 2022-06-22 AliExpress order 8151689007702446 (EUR 0.69)
+census:
+  type: shield
+  full_name: LOLIN D1 mini 1-Button Shield
+  urls:
+    - https://www.wemos.cc/en/latest/d1_mini_shield/1_button.html
+  count: 1

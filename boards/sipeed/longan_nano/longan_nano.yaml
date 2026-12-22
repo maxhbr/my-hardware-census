@@ -1,0 +1,12 @@
+# Sipeed Longan Nano, GD32VF103CBT6, 0.96" IPS TFT
+# purchased: 2022-06-16 AliExpress order 8151179455312446 (1x "0.96 inch" + 3x "veneer", EUR 41.87 total)
+# ("LITE" in the listing title is SEO — CBT6 + TFT = the full Longan Nano)
+census:
+  type: board
+  full_name: Sipeed Longan Nano (GD32VF103CBT6)
+  zephyr: boards/sipeed/longan_nano/longan_nano.yaml
+  riot: boards/sipeed-longan-nano-tft/doc.md
+  urls:
+    - https://wiki.sipeed.com/hardware/en/longan/Nano/Longan_nano.html
+    - https://docs.zephyrproject.org/latest/boards/sipeed/longan_nano/doc/index.html
+  count: 4

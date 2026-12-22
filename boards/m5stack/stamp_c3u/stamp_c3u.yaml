@@ -1,8 +1,13 @@
 census:
   type: board
   full_name: M5Stamp C3U
-  # Mouser order 28499652, M5Stack SKU K056; the Mouser item title is
-  # truncated ("M5Stack added a new ...") — identified as the Stamp C3U
-  # by SKU, price (EUR 6.23) and category (wireless dev board)
   soc: esp32c3
+  urls:
+    - https://docs.m5stack.com/en/core/Stamp-C3U_Mate
+  # no Zephyr board: local checkout has stamp_c3 but no stamp_c3u variant
   count: 2
+  # Mouser order 29542995 (2023-07-18, 2x EUR 5.97): M5Stack SKU K122 =
+  # Stamp-C3U Mate (per docs.m5stack.com/en/core/Stamp-C3U_Mate); the Mouser
+  # title was truncated ("The newly M5Stamp C3") — hence the earlier wrong
+  # attribution to stamp_c3. K056 (order 28499652) is the Stamp-C3 Mate,
+  # counted under boards/m5stack/stamp_c3.

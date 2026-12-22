@@ -1,0 +1,8 @@
+# LOLIN D1 mini Matrix LED Shield v1.0.0 (8x8, serial-driven)
+# purchased: 2022-06-22 AliExpress order 8151689007702446 (EUR 2.19)
+census:
+  type: shield
+  full_name: LOLIN D1 mini Matrix LED Shield (8x8)
+  urls:
+    - https://www.wemos.cc/en/latest/d1_mini_shield/matrix_led.html
+  count: 1

@@ -1,0 +1,8 @@
+# LOLIN D1 mini Relay Shield v2.0.0 (NO 5A/250VAC, default D1/GPIO5)
+# purchased: 2022-06-22 AliExpress order 8151689007702446 (EUR 1.39)
+census:
+  type: shield
+  full_name: LOLIN D1 mini Relay Shield
+  urls:
+    - https://www.wemos.cc/en/latest/d1_mini_shield/relay.html
+  count: 1

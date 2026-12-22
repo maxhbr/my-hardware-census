@@ -1,0 +1,12 @@
+# MinewSemi ME54BS01 nRF54L15 BLE 6.0 LE module, PCB antenna
+# purchased: 2025-10-20 AliExpress order 3062411779102446 (4x EUR 4.29)
+census:
+  type: misc
+  full_name: MinewSemi ME54BS01 nRF54L15 BLE module (PCB antenna)
+  soc: nrf54l15
+  urls:
+    - https://en.minewsemi.com/bluetooth-module/nrf54l15-me54bs01
+    - https://en.minewsemi.com/wireless-modules/bluetooth-module
+  count: 4
+# bare RF module (Cortex-M33 @128MHz, 1.5MB NVM, 256KB RAM, BT 6.0 LE);
+# dev board counted separately as boards/minewsemi/me54be01

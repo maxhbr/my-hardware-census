@@ -1,7 +1,9 @@
 # SP-Cow clone of the SparkFun Pro Micro (ATmega32U4, micro-USB), 2-pack
 # purchased: 2022-03-25 Amazon 304-4617772-6457111
+# +2 splitkb.com order #13939 (2022-04-25, EUR 6.60/pc): Pro Micro
+#   ATmega32U4 5V/16MHz — AliExpress-sourced clone per splitkb's own vendor
 census:
   type: board
   full_name: SP-Cow Pro Micro clone (ATmega32U4, micro-USB)
   soc: atmega32u4
-  count: 2
+  count: 4

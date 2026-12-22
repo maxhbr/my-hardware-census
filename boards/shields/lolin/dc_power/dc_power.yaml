@@ -1,0 +1,8 @@
+# LOLIN D1 mini DC Power Shield v1.1.0 (7-24V input, 1A)
+# purchased: 2022-06-22 AliExpress order 8151689007702446 (EUR 1.62)
+census:
+  type: shield
+  full_name: LOLIN D1 mini DC Power Shield
+  urls:
+    - https://www.wemos.cc/en/latest/d1_mini_shield/dc_power.html
+  count: 1

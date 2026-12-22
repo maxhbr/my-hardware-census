@@ -1,0 +1,21 @@
+# nice!nano v2 wireless microcontroller (nRF52840, Pro Micro pinout,
+# USB-C, LiPo charger) — keyboard controller
+# purchased: 2022-01..2023-05 splitkb.com (17x paid across orders #11969 x6,
+#   #12152 x3, #12689 x2, #13275 x2, #13939 x2, #21984 x2; #12082 x3 cancelled)
+census:
+  type: board
+  full_name: nice!nano v2 (nRF52840)
+  soc: nrf52840
+  zephyr: boards/others/promicro_nrf52840/promicro_nrf52840.yaml
+  urls:
+    - https://nicekeyboards.com/nice-nano/
+    - https://docs.splitkb.com/product-guides/nice-nano/flashing
+    - https://github.com/zmkfirmware/zmk/tree/main/app/boards/nicekeyboards/nice_nano
+  count: 17
+# mail-evidenced count is 17 (handoff said 18; the difference is likely the
+# cancelled order #12082). Zephyr upstream has NO nice_nano board (PR #80100
+# closed unmerged; successor PR #80168 merged as the generic Pro Micro
+# nRF52840 "based on Nice!Nano" in v4.1.0) — the zephyr: key links that
+# generic board type, not a nice!nano-specific definition. ZMK is the
+# reference firmware (board definition upstream); CircuitPython had
+# ports/nrf/boards/nice_nano until 9.0.x (nRF port removed >= 9.1)

@@ -1,0 +1,11 @@
+# MinewSemi ME73MS01 24GHz FMCW mmWave radar module (motion/presence)
+# purchased: 2025-10-20 AliExpress order 3062411779102446 (EUR 3.59)
+census:
+  type: sensor
+  full_name: MinewSemi ME73MS01 24GHz mmWave radar module
+  urls:
+    - https://en.minewsemi.com/millimeter-wave-radar/me73ms01
+    - https://en.minewsemi.com/wireless-modules/millimeter-wave-radar
+  count: 1
+# own entry, NOT ld1040_radar (10GHz, different product); MinewSemi's own
+# 24GHz line (not confirmed LD2410-family); no Zephyr driver upstream

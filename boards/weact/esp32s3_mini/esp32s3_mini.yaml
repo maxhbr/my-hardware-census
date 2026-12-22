@@ -1,0 +1,11 @@
+# WeAct ESP32-S3-MINI core board (ESP32-S3-H4R2, 4MB flash, 2MB PSRAM)
+# purchased: 2026-03-30 AliExpress order 3070542966248102 (EUR 5.69)
+census:
+  type: board
+  full_name: WeAct ESP32-S3-Mini (ESP32-S3-H4R2)
+  zephyr: boards/weact/esp32s3_mini/weact_esp32s3_mini_procpu.yaml
+  urls:
+    - https://www.weactstudio.com/en/products/esp32-s3-mini/
+    - https://github.com/WeActStudio/WeActStudio.ESP32S3-MINI
+    - https://docs.zephyrproject.org/latest/boards/weact/esp32s3_mini/doc/index.html
+  count: 1

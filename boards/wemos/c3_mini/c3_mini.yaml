@@ -7,4 +7,6 @@ census:
   platformio-docs: docs/hardware/boards/espressif32/lolin-c3-mini.md
   micropython: ports/esp32/boards/LOLIN_C3_MINI/mpconfigboard.h
   riot: boards/esp32c3-wemos-mini/doc.md
-  count: 3
+  count: 8
+  # +5 AliExpress order 8151689007702446 (2022-06-22, LOLIN Official Store,
+  # 5x EUR 4.73) — see INBOX/orders/aliexpress/items.md

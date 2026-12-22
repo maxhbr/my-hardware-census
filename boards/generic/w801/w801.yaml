@@ -1,0 +1,18 @@
+# WinnerMicro W801 dev board (XT804 @240MHz, WiFi 4 + BLE 4.2)
+# purchased: 2022-03-18 AliExpress order 8147518407068102 (EUR 3.33)
+census:
+  type: board
+  full_name: WinnerMicro W801 board (XT804, WiFi 4 + BLE 4.2)
+  soc: w801
+  # W801 @240MHz (XT804): chip officially listed as W801S; whether the board
+  # carries the bare chip or an HLK-W801 module is not provable from sources
+  urls:
+    - https://www.winnermicro.com/html/1/156/158/628.html
+    - https://github.com/winnermicro/wm_iot_sdk
+    - https://doc.winnermicro.net/w800/en/2.2-beta/get_started/index.html
+    - https://arduino.winnermicro.com/w800/en/2.3-beta.2/get_started/index.html
+    - https://github.com/WinnerMicro/micropython
+  count: 1
+# No Zephyr/NuttX upstream support and no open PR (verified 2026-12, see
+# INBOX/gap-findings-todo35.md); RT-Thread has an official W600/W601 BSP
+# (https://github.com/RT-Thread/rt-thread/tree/master/bsp/w60x)

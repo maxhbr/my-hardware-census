@@ -1,0 +1,12 @@
+# GY-NEO6MV2 GPS module (u-blox NEO-6M, ceramic patch antenna)
+# purchased: 2023-05-07 AliExpress order 8167493005468102 (EUR 3.17)
+census:
+  type: sensor
+  full_name: GY-NEO6MV2 GPS module (u-blox NEO-6M)
+  urls:
+    - https://www.u-blox.com/en/product/neo-6-series
+    - https://www.waveshare.com/wiki/UART_GPS_NEO-6M
+  count: 1
+# No dedicated Zephyr NEO-6M binding; usable via the generic NMEA receiver
+# (drivers/gnss/gnss_nmea_generic.c, binding gnss-nmea-generic.yaml in the
+# local checkout); Zephyr's u-blox drivers cover M8/M10/F9P only

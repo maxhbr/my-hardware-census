@@ -14,3 +14,8 @@ census:
       zephyr: boards/seeed/xiao_ble/xiao_ble_nrf52840_sense.yaml
       riot: boards/seeedstudio-xiao-nrf52840-sense/doc.md
       count: 4
+# Discrepancy (open, deliberately untouched per handoff): Seeed/Mouser mails
+# evidence 16x BLE (2+5 Seeed #4000124669/#4000160176, 2+6 Mouser 28787733/
+# 28986990, 1 pre-soldered #4000429101) + 1x Sense (Mouser 28787733) vs the
+# recorded 10+4; an AliExpress 2022-03-18 cart entry (+1 Sense) was never
+# ordered (user: not owned). Owner reconciliation pending.

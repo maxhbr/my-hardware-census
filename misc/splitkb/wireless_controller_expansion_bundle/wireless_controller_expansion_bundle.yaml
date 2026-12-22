@@ -1,0 +1,11 @@
+# splitkb Wireless Controller Expansion Bundle (2x MSK12C02 power switch
+# + 2x JST S2B-PH-K-S battery jack per bundle) — nice!nano accessory kit
+# purchased: 2022-01..2023-02 splitkb.com (21x across orders #11969/#12152/
+#   #12796/#20101; order #12082 cancelled and not counted)
+census:
+  type: misc
+  full_name: splitkb Wireless Controller Expansion Bundle
+  urls:
+    - https://splitkb.com/products/wireless-controller-expansion-bundle
+    - https://web.archive.org/web/20220316235827/https://splitkb.com/products/wireless-controller-expansion-bundle
+  count: 21

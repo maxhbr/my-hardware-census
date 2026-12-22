@@ -1,0 +1,8 @@
+# iPad 3/4 9.7" retina LCD (LP097QX1/LTL097QL01, 2048x1536) + HDMI driver board
+# purchased: 2024-02-12 AliExpress order 3030793258278102 (EUR 60.20)
+census:
+  type: misc
+  full_name: iPad 9.7" retina LCD + HDMI driver board (DIY monitor set)
+  urls:
+    - https://www.aliexpress.com/item/1005007102759133.html
+  count: 1

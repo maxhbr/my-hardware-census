@@ -1,0 +1,9 @@
+# SY8205/MP2482-class 5A step-down servo power modules (7-24V -> 5V)
+# purchased: 2026-03-19 AliExpress order 3070150977548102 (2x, variant "SY8205")
+census:
+  type: misc
+  full_name: SY8205/MP2482 DC-DC step-down module (7-24V to 5V)
+  urls:
+    - https://www.aliexpress.com/item/1005006252466089.html
+  count: 2
+# own entry, NOT mixed into step_down_buck_module (PEMENOL, Amazon 2021)

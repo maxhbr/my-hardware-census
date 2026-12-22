@@ -1,0 +1,10 @@
+# Holyiot 21069 nRF5340 BLE 5.0 module, ceramic antenna
+# purchased: 2022-10-14 AliExpress order 8156524626098102 (1x EUR 10.47)
+census:
+  type: misc
+  full_name: Holyiot 21069 nRF5340 BLE module (ceramic antenna)
+  soc: nrf5340
+  urls:
+    - https://www.aliexpress.com/item/1005004569251789.html
+  count: 1
+# bare RF module, no dev board; see INBOX/gap-findings-todo1.md

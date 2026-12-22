@@ -1,0 +1,11 @@
+# USB-C PD/QC trigger/decoy module (white)
+# purchased: 2023-05-04 AliExpress order 8167286204308102 (EUR 1.15)
+census:
+  type: misc
+  full_name: USB-C PD/QC trigger module
+  urls:
+    - https://www.aliexpress.com/item/1005005979652952.html
+  count: 1
+# own entry alongside usb_c_pd_trigger (SNOWINSPRING 2022) and
+# pd_decoy_trigger (DollaTek 2026) — different vendor/order; trigger IC
+# (typically CH224K-class) not named in sources

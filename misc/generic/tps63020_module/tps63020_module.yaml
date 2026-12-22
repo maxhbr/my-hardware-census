@@ -1,0 +1,10 @@
+# TPS63020 buck-boost converter modules (TI, fixed-output variants)
+# purchased: 2024-01-28 AliExpress order 3030203115758102
+#   2x "5V" (EUR 3.16/pc) + 2x "3.3V" (EUR 3.16/pc)
+census:
+  type: misc
+  full_name: TPS63020 buck-boost module
+  urls:
+    - https://www.aliexpress.com/item/1005001525710076.html
+    - https://www.ti.com/product/TPS63020
+  count: 4

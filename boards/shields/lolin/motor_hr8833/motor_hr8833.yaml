@@ -1,0 +1,8 @@
+# LOLIN D1 mini Motor Shield v1.0.0 (HR8833 I2C dual motor driver)
+# purchased: 2022-06-22 AliExpress order 8151689007702446 (EUR 2.89)
+census:
+  type: shield
+  full_name: LOLIN D1 mini Motor Shield (HR8833)
+  urls:
+    - https://www.wemos.cc/en/latest/d1_mini_shield/motor.html
+  count: 1

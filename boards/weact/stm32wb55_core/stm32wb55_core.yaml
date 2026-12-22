@@ -1,0 +1,12 @@
+# WeAct STM32WB55CGU6 core board (Cortex-M4 + M0+, BLE 5.x/802.15.4, 1MB flash)
+# purchased: 2026-03-30 AliExpress order 3070548966628102 (EUR 7.49;
+#   first attempt 3070542966208102 was closed for non-payment)
+census:
+  type: board
+  full_name: WeAct STM32WB55 Core Board (STM32WB55CGU6)
+  zephyr: boards/weact/stm32wb55_core/weact_stm32wb55_core.yaml
+  urls:
+    - https://github.com/WeActStudio/WeActStudio.STM32WB55CoreBoard
+    - https://www.weactstudio.com/en/products/core-boards/
+    - https://docs.zephyrproject.org/latest/boards/weact/stm32wb55_core/doc/index.html
+  count: 1

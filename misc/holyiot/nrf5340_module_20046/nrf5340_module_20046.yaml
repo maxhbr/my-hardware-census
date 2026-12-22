@@ -1,0 +1,12 @@
+# Holyiot 20046 nRF5340 BLE 5.2 module, PCB antenna (27.2x16x0.8mm)
+# purchased: 2022-10-14 AliExpress order 8156524626098102 (5x EUR 7.86)
+census:
+  type: misc
+  full_name: Holyiot 20046 nRF5340 BLE module (PCB antenna)
+  soc: nrf5340
+  urls:
+    - http://holyiot.com/eacp_view.asp?id=335
+  count: 5
+# bare RF module, no dev board; Zephyr upstream has no Holyiot nRF5340 board
+# (only holyiot_21014/25008 nRF52832/nRF54L15 in the local checkout) — see
+# INBOX/gap-findings-todo1.md

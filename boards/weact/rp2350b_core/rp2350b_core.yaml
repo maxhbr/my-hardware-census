@@ -1,0 +1,13 @@
+# WeAct RP2350B core boards (dual Cortex-M33/Hazard3, 16MB QSPI flash, all 48 GPIO)
+# purchased: 2026-03-30 AliExpress order 3071128469838102 (4x, EUR 21.56 total)
+census:
+  type: board
+  full_name: WeAct RP2350B Core Board
+  zephyr: boards/weact/rp2350b_core/rp2350b_core_rp2350b_m33_0.yaml
+  micropython: ports/rp2/boards/WEACTSTUDIO_RP2350B_CORE/mpconfigboard.h
+  urls:
+    - https://www.weactstudio.com/en/products/rp2350b/
+    - https://github.com/WeActStudio/WeActStudio.RP2350BCoreBoard
+    - https://docs.zephyrproject.org/latest/boards/weact/rp2350b_core/doc/index.html
+    - https://micropython.org/download/WEACTSTUDIO_RP2350B_CORE/
+  count: 4

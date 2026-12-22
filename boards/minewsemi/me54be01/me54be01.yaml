@@ -1,0 +1,13 @@
+# MinewSemi ME54BE01 development board for ME54BS01/ME54BS03 (nRF54L15) modules
+# purchased: 2025-10-20 AliExpress order 3062411779102446 (EUR 5.89)
+census:
+  type: board
+  full_name: MinewSemi ME54BE01 development board (nRF54L15)
+  soc: nrf54l15
+  urls:
+    - https://store.minewsemi.com/product/me54be01-development-board-for-me54bs01-bluetooth-module/
+    - https://tomasmcguinness.com/2025/10/25/testing-my-minewsemi-me54bs01-and-me54be01-dk/
+  count: 1
+# Eval/breakout board for the ME54BS01/03 modules (counted under
+# misc/minewsemi/me54bs01); no dedicated Zephyr board upstream — the nRF54L15
+# SoC support (boards/nordic/nrf54l15dk in the local checkout) is the basis.

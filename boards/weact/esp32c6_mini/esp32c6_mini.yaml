@@ -1,0 +1,11 @@
+# WeAct ESP32-C6-MINI dev board (ESP32-C6-FH4, RISC-V, WiFi 6/BLE 5)
+# purchased: 2026-03-30 AliExpress order 3070542966268102 (EUR 3.79)
+census:
+  type: board
+  full_name: WeAct ESP32-C6-Mini (ESP32-C6-FH4)
+  zephyr: boards/weact/esp32c6_mini/weact_esp32c6_mini_hpcore.yaml
+  urls:
+    - https://www.weactstudio.com/en/products/esp32-c6-mini/
+    - https://github.com/WeActStudio/WeActStudio.ESP32C6-MINI
+    - https://docs.zephyrproject.org/latest/boards/weact/esp32c6_mini/doc/index.html
+  count: 1

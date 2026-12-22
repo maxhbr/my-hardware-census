@@ -1,0 +1,12 @@
+# MinewSemi MS88EX2 development kit for the MS88SF2 (nRF52840) BLE module
+# purchased: 2023-03-19 AliExpress order 8164336267568102 (EUR 71.40 position)
+census:
+  type: board
+  full_name: MinewSemi MS88EX2 development kit (MS88SF2, nRF52840)
+  soc: nrf52840
+  urls:
+    - https://store.minewsemi.com/product/ms88ex2-development-kit-for-ms88sf2-bluetooth-module/
+  count: 1
+# Eval board for the bare MS88SF2 module (counted separately under
+# misc/minew/ms88sf2); no Zephyr/RIOT/MP board — the nrf52840dk board
+# definition is the practical flashing path. See INBOX/gap-findings-todo1.md.

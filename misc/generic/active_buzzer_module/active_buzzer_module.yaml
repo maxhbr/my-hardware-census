@@ -2,5 +2,7 @@ census:
   type: misc
   full_name: Active buzzer module (PC/auto)
   # 2014-era generic
-  count: 1
+  # +10 bare buzzer elements (12095, 12x9.5mm, 5V variant): AliExpress
+  # order 3071260708318102, 2026-04-02, 10-pack — see INBOX/gap-findings-todo1.md
+  count: 11
 # purchased: 2015-03-18 304-0971789-4178712

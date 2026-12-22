@@ -1,0 +1,9 @@
+# GUITION JC-ESP32P4-M3-DEV: dual-chip dev board (ESP32-P4 + ESP32-C6 companion)
+# purchased: 2026-03-19 AliExpress order 3070150977488102 (EUR 18.49)
+census:
+  type: board
+  full_name: GUITION ESP32-P4 + ESP32-C6 dev board (JC-ESP32P4-M3-DEV)
+  soc: esp32p4
+  count: 1
+# new find from the AliExpress extraction, not in the handoff plan;
+# Zephyr has no GUITION board (closest same-SoC: esp32p4_function_ev_board)

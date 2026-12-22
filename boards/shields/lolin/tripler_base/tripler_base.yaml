@@ -1,0 +1,8 @@
+# LOLIN D1 mini Tripler Base v1.0.0 (3-slot base for D1 mini/Pro/Lite)
+# purchased: 2022-06-22 AliExpress order 8151689007702446 (EUR 1.04)
+census:
+  type: shield
+  full_name: LOLIN D1 mini Tripler Base
+  urls:
+    - https://www.wemos.cc/en/latest/d1_mini_shield/tripler_base.html
+  count: 1

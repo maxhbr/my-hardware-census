@@ -1,8 +1,14 @@
 census:
   type: misc
   full_name: Minew MS88SF2 Bluetooth LE module
-  # BLE module
-  count: 4
+  # BLE module (nRF52840, PCB antenna)
+  count: 10
   urls:
-    - https://www.minew.com/products/ms88sf2
-# purchased: 2022-04-27 304-6785447-5902727
+    - https://store.minewsemi.com/product/bluetooth-modules-nrf52840-ms88sf21/
+    - https://en.minewsemi.com/chip-module/nrf52840
+# purchased: 2022-04-27 Amazon 304-6785447-5902727 (x4)
+#   +2 AliExpress order 8164336267568102 (2023-03-19, EUR 8.58/pc,
+#     in the same order as the MS88EX2 dev kit)
+#   +4 AliExpress order 8167002785468102 (2023-04-27, EUR 8.26/pc)
+# note: old url https://www.minew.com/products/ms88sf2 is dead (404);
+# MinewSemi store pages above are the current product references

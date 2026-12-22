@@ -1,0 +1,11 @@
+# CP2102 USB 2.0 to TTL UART adapter module
+# purchased: 2023-05-07 AliExpress order 8167493005468102 (EUR 1.78)
+census:
+  type: misc
+  full_name: CP2102 USB-to-TTL UART adapter module
+  urls:
+    - https://www.silabs.com/interface/usb-bridges/classic/device.cp2102
+    - https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers
+  count: 1
+# USB-serial bridge, not a debug probe (no JTAG/SWD) — same category as the
+# existing pl2303_usb_ttl entry; see INBOX/gap-findings-todo4.md

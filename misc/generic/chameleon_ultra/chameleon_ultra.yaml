@@ -1,0 +1,13 @@
+# Chameleon Ultra (Transparent Shell) — open-source RFID/NFC research tool (nRF52840)
+# purchased: 2026-03-23 AliExpress order 3070234883258102 (EUR 18.07)
+census:
+  type: misc
+  full_name: Chameleon Ultra (RFID/NFC research tool, nRF52840)
+  soc: nrf52840
+  urls:
+    - https://github.com/RfidResearchGroup/ChameleonUltra
+    - https://github.com/RfidResearchGroup/ChameleonUltra/wiki/quickstart
+  count: 1
+# runs open-source C firmware; no Zephyr/MP/NuttX board support. "A73E-Restart"
+# is the AliExpress shop name, not one of the official distributors listed in
+# the project README

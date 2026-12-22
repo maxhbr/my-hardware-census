@@ -1,0 +1,14 @@
+# Luckfox Pico Mini (RV1103: Cortex-A7 + RISC-V MCU + NPU/ISP, 64MB SIP DDR)
+# "Pin Welded" = Mini A variant (pin headers soldered)
+# purchased: 2026-03-31 AliExpress order 3071293431818102 (EUR 20.20)
+census:
+  type: board
+  full_name: Luckfox Pico Mini (RV1103, 64MB)
+  soc: rv1103
+  urls:
+    - https://www.luckfox.com/Luckfox-Pico
+    - https://wiki.luckfox.com/Luckfox-Pico-RV1103/
+    - https://github.com/LuckfoxTECH/luckfox-pico
+  count: 1
+# Linux micro-dev board (buildroot "Luckfox Lychee" SDK); no Zephyr/NuttX/
+# RIOT/MP board support upstream

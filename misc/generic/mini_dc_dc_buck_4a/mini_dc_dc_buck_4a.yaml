@@ -1,0 +1,9 @@
+# 4A mini DC-DC buck module (6.5-16V -> 3.3/4.2/5/6/7.4V)
+# purchased: 2026-04-02 AliExpress order 3071260708378102 (EUR 1.75)
+census:
+  type: misc
+  full_name: 4A mini DC-DC buck converter module
+  urls:
+    - https://www.aliexpress.com/item/1005009516627141.html
+  count: 1
+# regulator IC not named in any source (do not guess MP1584/Mini360)

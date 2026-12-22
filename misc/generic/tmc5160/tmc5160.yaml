@@ -1,0 +1,12 @@
+# TMC5160TA stepper motor driver boards (BOB/StepStick, V1.0 + V2.0)
+# purchased: 2026-01-08 AliExpress order 3067324545498102 (V2.0 x1)
+#          + 2026-03-19 AliExpress order 3070030965478102 (V1.0 x1)
+census:
+  type: misc
+  full_name: TMC5160TA stepper motor driver module (BOB)
+  urls:
+    - https://www.analog.com/en/products/tmc5160.html
+  count: 2
+# mails prove x2 (handoff said x3 — no third board found in any mail);
+# motor driver boards are census-relevant despite the "3D-Druckerteile"
+# listing category; analogous to tmc2209

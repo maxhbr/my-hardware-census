@@ -1,0 +1,8 @@
+# LOLIN D1 mini Battery Shield v1.3.0 (LiPo charging + 5V boost, 1A)
+# purchased: 2022-06-22 AliExpress order 8151689007702446 (EUR 2.54)
+census:
+  type: shield
+  full_name: LOLIN D1 mini Battery Shield
+  urls:
+    - https://www.wemos.cc/en/latest/d1_mini_shield/battery.html
+  count: 1

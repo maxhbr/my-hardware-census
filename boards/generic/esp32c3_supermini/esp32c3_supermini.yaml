@@ -1,0 +1,14 @@
+# Generic ESP32-C3 SuperMini boards (~22x18mm, USB-C, 4MB flash, LED on GPIO8)
+# purchased: 2025-11-11 AliExpress order 3063712602772446 (4x, EUR 5.16 total)
+census:
+  type: board
+  full_name: ESP32-C3 SuperMini (generic clone)
+  soc: esp32c3
+  zephyr: boards/others/esp32c3_supermini/esp32c3_supermini.yaml
+  urls:
+    - https://www.aliexpress.com/item/1005008956664945.html
+  count: 4
+# NOT a DevKitM-1 clone (form factor and listing title differ) — see
+# INBOX/gap-findings-todo1.md. Zephyr has the generic supermini board under
+# boards/others/ (not boards/espressif/, which the original research missed);
+# MicroPython: no dedicated board, ESP32_GENERIC_C3 applies.

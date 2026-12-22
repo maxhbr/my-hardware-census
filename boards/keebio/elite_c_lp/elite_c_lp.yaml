@@ -1,0 +1,12 @@
+# Keebio Elite-C V4 Low Profile (USB-C Pro Micro replacement, ATmega32U4)
+# purchased: 2022-03-28 splitkb.com order #13275 (EUR 13.63, "rev 4.0 / B-stock")
+census:
+  type: board
+  full_name: Keebio Elite-C V4 Low Profile (ATmega32U4)
+  soc: atmega32u4
+  urls:
+    - https://keeb.io/products/elite-c-low-profile-version-usb-c-pro-micro-replacement-atmega32u4
+    - https://docs.splitkb.com/product-guides/elite-c/pinout
+  count: 1
+# B-stock = 2.0mm PCB instead of 1.6mm (cosmetic). Zephyr has no AVR/ATmega
+# support; QMK is the reference firmware

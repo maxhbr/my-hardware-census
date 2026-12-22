@@ -505,7 +505,7 @@
    "vendor": "beagle"
   },
   {
-   "count": 3,
+   "count": 4,
    "id": "boards/digistump/digispark/digispark.yaml",
    "kind": "board",
    "links": {},
@@ -516,7 +516,7 @@
    ],
    "variants": [
     {
-     "count": 3,
+     "count": 4,
      "explicit": {
       "soc": "attiny85"
      },
@@ -1014,7 +1014,54 @@
    "vendor": "generic"
   },
   {
-   "count": 2,
+   "count": 4,
+   "id": "boards/generic/esp32c3_supermini/esp32c3_supermini.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/others/esp32c3_supermini/esp32c3_supermini.yaml"
+   },
+   "name": "ESP32-C3 SuperMini (generic clone)",
+   "notes": null,
+   "urls": [
+    "https://www.aliexpress.com/item/1005008956664945.html"
+   ],
+   "variants": [
+    {
+     "count": 4,
+     "explicit": {
+      "soc": "esp32c3"
+     },
+     "links": {
+      "zephyr": "boards/others/esp32c3_supermini/esp32c3_supermini.yaml"
+     },
+     "name": "ESP32-C3 SuperMini (generic clone)",
+     "zephyr": {
+      "arch": "riscv",
+      "flash": null,
+      "full_name": "ESP32-C3-SUPERMINI",
+      "ram": null,
+      "socs": [
+       "esp32c3"
+      ],
+      "supported": [
+       "adc",
+       "gpio",
+       "i2c",
+       "watchdog",
+       "uart",
+       "dma",
+       "pwm",
+       "spi",
+       "counter",
+       "entropy"
+      ]
+     }
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 4,
    "id": "boards/generic/pro_micro_clone/pro_micro_clone.yaml",
    "kind": "board",
    "links": {},
@@ -1023,7 +1070,7 @@
    "urls": [],
    "variants": [
     {
-     "count": 2,
+     "count": 4,
      "explicit": {
       "soc": "atmega32u4"
      },
@@ -1055,6 +1102,52 @@
   },
   {
    "count": 1,
+   "id": "boards/generic/w801/w801.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "WinnerMicro W801 board (XT804, WiFi 4 + BLE 4.2)",
+   "notes": null,
+   "urls": [
+    "https://www.winnermicro.com/html/1/156/158/628.html",
+    "https://github.com/winnermicro/wm_iot_sdk",
+    "https://doc.winnermicro.net/w800/en/2.2-beta/get_started/index.html",
+    "https://arduino.winnermicro.com/w800/en/2.3-beta.2/get_started/index.html",
+    "https://github.com/WinnerMicro/micropython"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "w801"
+     },
+     "links": {},
+     "name": "WinnerMicro W801 board (XT804, WiFi 4 + BLE 4.2)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "boards/guition/esp32p4_c6_dev/esp32p4_c6_dev.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "GUITION ESP32-P4 + ESP32-C6 dev board (JC-ESP32P4-M3-DEV)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp32p4"
+     },
+     "links": {},
+     "name": "GUITION ESP32-P4 + ESP32-C6 dev board (JC-ESP32P4-M3-DEV)"
+    }
+   ],
+   "vendor": "guition"
+  },
+  {
+   "count": 1,
    "id": "boards/hardkernel/odroid_c2/odroid_c2.yaml",
    "kind": "board",
    "links": {
@@ -1079,6 +1172,29 @@
   },
   {
    "count": 1,
+   "id": "boards/keebio/elite_c_lp/elite_c_lp.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "Keebio Elite-C V4 Low Profile (ATmega32U4)",
+   "notes": null,
+   "urls": [
+    "https://keeb.io/products/elite-c-low-profile-version-usb-c-pro-micro-replacement-atmega32u4",
+    "https://docs.splitkb.com/product-guides/elite-c/pinout"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "atmega32u4"
+     },
+     "links": {},
+     "name": "Keebio Elite-C V4 Low Profile (ATmega32U4)"
+    }
+   ],
+   "vendor": "keebio"
+  },
+  {
+   "count": 1,
    "id": "boards/lilygo/ttgo_t_display/ttgo_t_display.yaml",
    "kind": "board",
    "links": {},
@@ -1098,6 +1214,78 @@
     }
    ],
    "vendor": "lilygo"
+  },
+  {
+   "count": 1,
+   "id": "boards/luckfox/pico_mini_rv1103/pico_mini_rv1103.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "Luckfox Pico Mini (RV1103, 64MB)",
+   "notes": null,
+   "urls": [
+    "https://www.luckfox.com/Luckfox-Pico",
+    "https://wiki.luckfox.com/Luckfox-Pico-RV1103/",
+    "https://github.com/LuckfoxTECH/luckfox-pico"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "rv1103"
+     },
+     "links": {},
+     "name": "Luckfox Pico Mini (RV1103, 64MB)"
+    }
+   ],
+   "vendor": "luckfox"
+  },
+  {
+   "count": 1,
+   "id": "boards/m5stack/atoms3_lite/atoms3_lite.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/esp32/boards/M5STACK_ATOMS3_LITE/mpconfigboard.h",
+    "zephyr": "boards/m5stack/m5stack_atoms3_lite/m5stack_atoms3_lite_procpu.yaml"
+   },
+   "name": "M5Stack AtomS3 Lite",
+   "notes": null,
+   "urls": [
+    "https://docs.m5stack.com/en/core/AtomS3-Lite",
+    "https://docs.zephyrproject.org/latest/boards/m5stack/m5stack_atoms3_lite/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "micropython": "ports/esp32/boards/M5STACK_ATOMS3_LITE/mpconfigboard.h",
+      "zephyr": "boards/m5stack/m5stack_atoms3_lite/m5stack_atoms3_lite_procpu.yaml"
+     },
+     "name": "M5Stack AtomS3 Lite",
+     "zephyr": {
+      "arch": "xtensa",
+      "flash": null,
+      "full_name": "AtomS3 Lite",
+      "ram": null,
+      "socs": [
+       "esp32s3"
+      ],
+      "supported": [
+       "gpio",
+       "uart",
+       "i2c",
+       "spi",
+       "counter",
+       "watchdog",
+       "entropy",
+       "pwm",
+       "pinmux",
+       "nvs",
+       "dma"
+      ]
+     }
+    }
+   ],
+   "vendor": "m5stack"
   },
   {
    "count": 1,
@@ -1218,7 +1406,9 @@
    "links": {},
    "name": "M5Stamp C3U",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://docs.m5stack.com/en/core/Stamp-C3U_Mate"
+   ],
    "variants": [
     {
      "count": 2,
@@ -1230,6 +1420,99 @@
     }
    ],
    "vendor": "m5stack"
+  },
+  {
+   "count": 1,
+   "id": "boards/minew/ms88sf2_eval_kit/ms88sf2_eval_kit.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "MinewSemi MS88EX2 development kit (MS88SF2, nRF52840)",
+   "notes": null,
+   "urls": [
+    "https://store.minewsemi.com/product/ms88ex2-development-kit-for-ms88sf2-bluetooth-module/"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "nrf52840"
+     },
+     "links": {},
+     "name": "MinewSemi MS88EX2 development kit (MS88SF2, nRF52840)"
+    }
+   ],
+   "vendor": "minew"
+  },
+  {
+   "count": 1,
+   "id": "boards/minewsemi/me54be01/me54be01.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "MinewSemi ME54BE01 development board (nRF54L15)",
+   "notes": null,
+   "urls": [
+    "https://store.minewsemi.com/product/me54be01-development-board-for-me54bs01-bluetooth-module/",
+    "https://tomasmcguinness.com/2025/10/25/testing-my-minewsemi-me54bs01-and-me54be01-dk/"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "nrf54l15"
+     },
+     "links": {},
+     "name": "MinewSemi ME54BE01 development board (nRF54L15)"
+    }
+   ],
+   "vendor": "minewsemi"
+  },
+  {
+   "count": 17,
+   "id": "boards/nicekeyboards/nice_nano/nice_nano.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/others/promicro_nrf52840/promicro_nrf52840.yaml"
+   },
+   "name": "nice!nano v2 (nRF52840)",
+   "notes": null,
+   "urls": [
+    "https://nicekeyboards.com/nice-nano/",
+    "https://docs.splitkb.com/product-guides/nice-nano/flashing",
+    "https://github.com/zmkfirmware/zmk/tree/main/app/boards/nicekeyboards/nice_nano"
+   ],
+   "variants": [
+    {
+     "count": 17,
+     "explicit": {
+      "soc": "nrf52840"
+     },
+     "links": {
+      "zephyr": "boards/others/promicro_nrf52840/promicro_nrf52840.yaml"
+     },
+     "name": "nice!nano v2 (nRF52840)",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1024,
+      "full_name": "Pro Micro nRF52840",
+      "ram": 256,
+      "socs": [
+       "nrf52840"
+      ],
+      "supported": [
+       "adc",
+       "usbd",
+       "bluetooth",
+       "pwm",
+       "spi",
+       "watchdog",
+       "counter",
+       "netif:openthread",
+       "gpio"
+      ]
+     }
+    }
+   ],
+   "vendor": "nicekeyboards"
   },
   {
    "count": 3,
@@ -2644,6 +2927,139 @@
    "vendor": "shields"
   },
   {
+   "count": 1,
+   "id": "boards/shields/lolin/battery/battery.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "LOLIN D1 mini Battery Shield",
+   "notes": null,
+   "urls": [
+    "https://www.wemos.cc/en/latest/d1_mini_shield/battery.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "LOLIN D1 mini Battery Shield"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/lolin/dc_power/dc_power.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "LOLIN D1 mini DC Power Shield",
+   "notes": null,
+   "urls": [
+    "https://www.wemos.cc/en/latest/d1_mini_shield/dc_power.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "LOLIN D1 mini DC Power Shield"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/lolin/matrix_led/matrix_led.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "LOLIN D1 mini Matrix LED Shield (8x8)",
+   "notes": null,
+   "urls": [
+    "https://www.wemos.cc/en/latest/d1_mini_shield/matrix_led.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "LOLIN D1 mini Matrix LED Shield (8x8)"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/lolin/motor_hr8833/motor_hr8833.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "LOLIN D1 mini Motor Shield (HR8833)",
+   "notes": null,
+   "urls": [
+    "https://www.wemos.cc/en/latest/d1_mini_shield/motor.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "LOLIN D1 mini Motor Shield (HR8833)"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/lolin/one_button/one_button.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "LOLIN D1 mini 1-Button Shield",
+   "notes": null,
+   "urls": [
+    "https://www.wemos.cc/en/latest/d1_mini_shield/1_button.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "LOLIN D1 mini 1-Button Shield"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/lolin/relay/relay.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "LOLIN D1 mini Relay Shield",
+   "notes": null,
+   "urls": [
+    "https://www.wemos.cc/en/latest/d1_mini_shield/relay.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "LOLIN D1 mini Relay Shield"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/lolin/tripler_base/tripler_base.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "LOLIN D1 mini Tripler Base",
+   "notes": null,
+   "urls": [
+    "https://www.wemos.cc/en/latest/d1_mini_shield/tripler_base.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "LOLIN D1 mini Tripler Base"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
    "count": 2,
    "id": "boards/shields/mikroe/arduino_uno_click/arduino_uno_click.yaml",
    "kind": "shield",
@@ -2775,6 +3191,46 @@
     }
    ],
    "vendor": "silabs"
+  },
+  {
+   "count": 4,
+   "id": "boards/sipeed/longan_nano/longan_nano.yaml",
+   "kind": "board",
+   "links": {
+    "riot": "boards/sipeed-longan-nano-tft/doc.md",
+    "zephyr": "boards/sipeed/longan_nano/longan_nano.yaml"
+   },
+   "name": "Sipeed Longan Nano (GD32VF103CBT6)",
+   "notes": null,
+   "urls": [
+    "https://wiki.sipeed.com/hardware/en/longan/Nano/Longan_nano.html",
+    "https://docs.zephyrproject.org/latest/boards/sipeed/longan_nano/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 4,
+     "links": {
+      "riot": "boards/sipeed-longan-nano-tft/doc.md",
+      "zephyr": "boards/sipeed/longan_nano/longan_nano.yaml"
+     },
+     "name": "Sipeed Longan Nano (GD32VF103CBT6)",
+     "zephyr": {
+      "arch": "riscv",
+      "flash": 128,
+      "full_name": "Longan Nano",
+      "ram": 32,
+      "socs": [
+       "gd32vf103"
+      ],
+      "supported": [
+       "watchdog",
+       "dma",
+       "spi"
+      ]
+     }
+    }
+   ],
+   "vendor": "sipeed"
   },
   {
    "count": 1,
@@ -3207,7 +3663,203 @@
    "vendor": "waveshare"
   },
   {
-   "count": 3,
+   "count": 1,
+   "id": "boards/weact/esp32c6_mini/esp32c6_mini.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/weact/esp32c6_mini/weact_esp32c6_mini_hpcore.yaml"
+   },
+   "name": "WeAct ESP32-C6-Mini (ESP32-C6-FH4)",
+   "notes": null,
+   "urls": [
+    "https://www.weactstudio.com/en/products/esp32-c6-mini/",
+    "https://github.com/WeActStudio/WeActStudio.ESP32C6-MINI",
+    "https://docs.zephyrproject.org/latest/boards/weact/esp32c6_mini/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/weact/esp32c6_mini/weact_esp32c6_mini_hpcore.yaml"
+     },
+     "name": "WeAct ESP32-C6-Mini (ESP32-C6-FH4)",
+     "zephyr": {
+      "arch": "riscv",
+      "flash": null,
+      "full_name": "ESP32-C6-Mini",
+      "ram": null,
+      "socs": [
+       "esp32c6"
+      ],
+      "supported": [
+       "adc",
+       "gpio",
+       "watchdog",
+       "uart",
+       "dma",
+       "pwm",
+       "spi",
+       "counter",
+       "entropy",
+       "i2c",
+       "i2s",
+       "netif:openthread"
+      ]
+     }
+    }
+   ],
+   "vendor": "weact"
+  },
+  {
+   "count": 1,
+   "id": "boards/weact/esp32s3_mini/esp32s3_mini.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/weact/esp32s3_mini/weact_esp32s3_mini_procpu.yaml"
+   },
+   "name": "WeAct ESP32-S3-Mini (ESP32-S3-H4R2)",
+   "notes": null,
+   "urls": [
+    "https://www.weactstudio.com/en/products/esp32-s3-mini/",
+    "https://github.com/WeActStudio/WeActStudio.ESP32S3-MINI",
+    "https://docs.zephyrproject.org/latest/boards/weact/esp32s3_mini/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/weact/esp32s3_mini/weact_esp32s3_mini_procpu.yaml"
+     },
+     "name": "WeAct ESP32-S3-Mini (ESP32-S3-H4R2)",
+     "zephyr": {
+      "arch": "xtensa",
+      "flash": null,
+      "full_name": "ESP32-S3-Mini",
+      "ram": null,
+      "socs": [
+       "esp32s3"
+      ],
+      "supported": [
+       "gpio",
+       "uart",
+       "i2c",
+       "i2s",
+       "spi",
+       "can",
+       "counter",
+       "watchdog",
+       "entropy",
+       "pwm",
+       "dma",
+       "input"
+      ]
+     }
+    }
+   ],
+   "vendor": "weact"
+  },
+  {
+   "count": 4,
+   "id": "boards/weact/rp2350b_core/rp2350b_core.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/rp2/boards/WEACTSTUDIO_RP2350B_CORE/mpconfigboard.h",
+    "zephyr": "boards/weact/rp2350b_core/rp2350b_core_rp2350b_m33_0.yaml"
+   },
+   "name": "WeAct RP2350B Core Board",
+   "notes": null,
+   "urls": [
+    "https://www.weactstudio.com/en/products/rp2350b/",
+    "https://github.com/WeActStudio/WeActStudio.RP2350BCoreBoard",
+    "https://docs.zephyrproject.org/latest/boards/weact/rp2350b_core/doc/index.html",
+    "https://micropython.org/download/WEACTSTUDIO_RP2350B_CORE/"
+   ],
+   "variants": [
+    {
+     "count": 4,
+     "links": {
+      "micropython": "ports/rp2/boards/WEACTSTUDIO_RP2350B_CORE/mpconfigboard.h",
+      "zephyr": "boards/weact/rp2350b_core/rp2350b_core_rp2350b_m33_0.yaml"
+     },
+     "name": "WeAct RP2350B Core Board",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 4096,
+      "full_name": "WeAct RP2350B Core",
+      "ram": 520,
+      "socs": [
+       "rp2350b"
+      ],
+      "supported": [
+       "clock",
+       "counter",
+       "crypto",
+       "dma",
+       "entropy",
+       "gpio",
+       "hwinfo",
+       "i2c",
+       "pwm",
+       "spi",
+       "uart",
+       "usbd",
+       "watchdog"
+      ]
+     }
+    }
+   ],
+   "vendor": "weact"
+  },
+  {
+   "count": 1,
+   "id": "boards/weact/stm32wb55_core/stm32wb55_core.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/weact/stm32wb55_core/weact_stm32wb55_core.yaml"
+   },
+   "name": "WeAct STM32WB55 Core Board (STM32WB55CGU6)",
+   "notes": null,
+   "urls": [
+    "https://github.com/WeActStudio/WeActStudio.STM32WB55CoreBoard",
+    "https://www.weactstudio.com/en/products/core-boards/",
+    "https://docs.zephyrproject.org/latest/boards/weact/stm32wb55_core/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/weact/stm32wb55_core/weact_stm32wb55_core.yaml"
+     },
+     "name": "WeAct STM32WB55 Core Board (STM32WB55CGU6)",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 872,
+      "full_name": "STM32WB55 Core Board V1.0",
+      "ram": 192,
+      "socs": [
+       "stm32wb55xx"
+      ],
+      "supported": [
+       "gpio",
+       "i2c",
+       "counter",
+       "dma",
+       "spi",
+       "pwm",
+       "adc",
+       "watchdog",
+       "usb_device",
+       "nvs",
+       "rtc",
+       "usbd"
+      ]
+     }
+    }
+   ],
+   "vendor": "weact"
+  },
+  {
+   "count": 8,
    "id": "boards/wemos/c3_mini/c3_mini.yaml",
    "kind": "board",
    "links": {
@@ -3222,7 +3874,7 @@
    ],
    "variants": [
     {
-     "count": 3,
+     "count": 8,
      "explicit": {
       "soc": "esp32c3"
      },
@@ -3380,6 +4032,26 @@
   },
   {
    "count": 1,
+   "id": "sensors/generic/gy_neo6mv2/gy_neo6mv2.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "GY-NEO6MV2 GPS module (u-blox NEO-6M)",
+   "notes": null,
+   "urls": [
+    "https://www.u-blox.com/en/product/neo-6-series",
+    "https://www.waveshare.com/wiki/UART_GPS_NEO-6M"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "GY-NEO6MV2 GPS module (u-blox NEO-6M)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
    "id": "sensors/generic/hall_sensor_module/hall_sensor_module.yaml",
    "kind": "sensor",
    "links": {},
@@ -3472,6 +4144,26 @@
      "count": 3,
      "links": {},
      "name": "LD1040 10 GHz mmWave radar motion sensor module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "sensors/generic/me73ms01_radar_24ghz/me73ms01_radar_24ghz.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "MinewSemi ME73MS01 24GHz mmWave radar module",
+   "notes": null,
+   "urls": [
+    "https://en.minewsemi.com/millimeter-wave-radar/me73ms01",
+    "https://en.minewsemi.com/wireless-modules/millimeter-wave-radar"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "MinewSemi ME73MS01 24GHz mmWave radar module"
     }
    ],
    "vendor": "generic"
@@ -4078,7 +4770,7 @@
    "vendor": "geekworm"
   },
   {
-   "count": 1,
+   "count": 11,
    "id": "misc/generic/active_buzzer_module/active_buzzer_module.yaml",
    "kind": "misc",
    "links": {},
@@ -4087,7 +4779,7 @@
    "urls": [],
    "variants": [
     {
-     "count": 1,
+     "count": 11,
      "links": {},
      "name": "Active buzzer module (PC/auto)"
     }
@@ -4107,6 +4799,49 @@
      "count": 5,
      "links": {},
      "name": "AMS1117 3.3 V step-down LDO power module (PEMENOL)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/chameleon_ultra/chameleon_ultra.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Chameleon Ultra (RFID/NFC research tool, nRF52840)",
+   "notes": null,
+   "urls": [
+    "https://github.com/RfidResearchGroup/ChameleonUltra",
+    "https://github.com/RfidResearchGroup/ChameleonUltra/wiki/quickstart"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "nrf52840"
+     },
+     "links": {},
+     "name": "Chameleon Ultra (RFID/NFC research tool, nRF52840)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/cp2102_usb_ttl/cp2102_usb_ttl.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "CP2102 USB-to-TTL UART adapter module",
+   "notes": null,
+   "urls": [
+    "https://www.silabs.com/interface/usb-bridges/classic/device.cp2102",
+    "https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "CP2102 USB-to-TTL UART adapter module"
     }
    ],
    "vendor": "generic"
@@ -4158,6 +4893,25 @@
      "count": 5,
      "links": {},
      "name": "EC11 rotary encoder module set (WayinTop)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/ipad97_lcd_driver/ipad97_lcd_driver.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "iPad 9.7\" retina LCD + HDMI driver board (DIY monitor set)",
+   "notes": null,
+   "urls": [
+    "https://www.aliexpress.com/item/1005007102759133.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "iPad 9.7\" retina LCD + HDMI driver board (DIY monitor set)"
     }
    ],
    "vendor": "generic"
@@ -4260,6 +5014,25 @@
      "count": 10,
      "links": {},
      "name": "Micro-USB to DIP 5-pin adapter boards (WayinTop)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/mini_dc_dc_buck_4a/mini_dc_dc_buck_4a.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "4A mini DC-DC buck converter module",
+   "notes": null,
+   "urls": [
+    "https://www.aliexpress.com/item/1005009516627141.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "4A mini DC-DC buck converter module"
     }
    ],
    "vendor": "generic"
@@ -4474,6 +5247,25 @@
    "vendor": "generic"
   },
   {
+   "count": 2,
+   "id": "misc/generic/sy8205_mp2482_buck/sy8205_mp2482_buck.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "SY8205/MP2482 DC-DC step-down module (7-24V to 5V)",
+   "notes": null,
+   "urls": [
+    "https://www.aliexpress.com/item/1005006252466089.html"
+   ],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "SY8205/MP2482 DC-DC step-down module (7-24V to 5V)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
    "count": 1,
    "id": "misc/generic/tb6612fng/tb6612fng.yaml",
    "kind": "misc",
@@ -4520,6 +5312,64 @@
      "count": 1,
      "links": {},
      "name": "TMC2209 stepper motor driver module (WANGCL)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 2,
+   "id": "misc/generic/tmc5160/tmc5160.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "TMC5160TA stepper motor driver module (BOB)",
+   "notes": null,
+   "urls": [
+    "https://www.analog.com/en/products/tmc5160.html"
+   ],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "TMC5160TA stepper motor driver module (BOB)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 4,
+   "id": "misc/generic/tps63020_module/tps63020_module.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "TPS63020 buck-boost module",
+   "notes": null,
+   "urls": [
+    "https://www.aliexpress.com/item/1005001525710076.html",
+    "https://www.ti.com/product/TPS63020"
+   ],
+   "variants": [
+    {
+     "count": 4,
+     "links": {},
+     "name": "TPS63020 buck-boost module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/typec_pd_qc_trigger/typec_pd_qc_trigger.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "USB-C PD/QC trigger module",
+   "notes": null,
+   "urls": [
+    "https://www.aliexpress.com/item/1005005979652952.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "USB-C PD/QC trigger module"
     }
    ],
    "vendor": "generic"
@@ -4574,6 +5424,50 @@
     }
    ],
    "vendor": "generic"
+  },
+  {
+   "count": 5,
+   "id": "misc/holyiot/nrf5340_module_20046/nrf5340_module_20046.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Holyiot 20046 nRF5340 BLE module (PCB antenna)",
+   "notes": null,
+   "urls": [
+    "http://holyiot.com/eacp_view.asp?id=335"
+   ],
+   "variants": [
+    {
+     "count": 5,
+     "explicit": {
+      "soc": "nrf5340"
+     },
+     "links": {},
+     "name": "Holyiot 20046 nRF5340 BLE module (PCB antenna)"
+    }
+   ],
+   "vendor": "holyiot"
+  },
+  {
+   "count": 1,
+   "id": "misc/holyiot/nrf5340_module_21069/nrf5340_module_21069.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Holyiot 21069 nRF5340 BLE module (ceramic antenna)",
+   "notes": null,
+   "urls": [
+    "https://www.aliexpress.com/item/1005004569251789.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "nrf5340"
+     },
+     "links": {},
+     "name": "Holyiot 21069 nRF5340 BLE module (ceramic antenna)"
+    }
+   ],
+   "vendor": "holyiot"
   },
   {
    "count": 1,
@@ -4640,23 +5534,47 @@
    "vendor": "mikroe"
   },
   {
-   "count": 4,
+   "count": 10,
    "id": "misc/minew/ms88sf2/ms88sf2.yaml",
    "kind": "misc",
    "links": {},
    "name": "Minew MS88SF2 Bluetooth LE module",
    "notes": null,
    "urls": [
-    "https://www.minew.com/products/ms88sf2"
+    "https://store.minewsemi.com/product/bluetooth-modules-nrf52840-ms88sf21/",
+    "https://en.minewsemi.com/chip-module/nrf52840"
    ],
    "variants": [
     {
-     "count": 4,
+     "count": 10,
      "links": {},
      "name": "Minew MS88SF2 Bluetooth LE module"
     }
    ],
    "vendor": "minew"
+  },
+  {
+   "count": 4,
+   "id": "misc/minewsemi/me54bs01/me54bs01.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "MinewSemi ME54BS01 nRF54L15 BLE module (PCB antenna)",
+   "notes": null,
+   "urls": [
+    "https://en.minewsemi.com/bluetooth-module/nrf54l15-me54bs01",
+    "https://en.minewsemi.com/wireless-modules/bluetooth-module"
+   ],
+   "variants": [
+    {
+     "count": 4,
+     "explicit": {
+      "soc": "nrf54l15"
+     },
+     "links": {},
+     "name": "MinewSemi ME54BS01 nRF54L15 BLE module (PCB antenna)"
+    }
+   ],
+   "vendor": "minewsemi"
   },
   {
    "count": 1,
@@ -4904,6 +5822,46 @@
   },
   {
    "count": 1,
+   "id": "misc/splitkb/trackball_breakout/trackball_breakout.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Pimoroni Trackball Breakout (PIM447)",
+   "notes": null,
+   "urls": [
+    "https://shop.pimoroni.com/products/trackball-breakout",
+    "https://github.com/pimoroni/trackball-python"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Pimoroni Trackball Breakout (PIM447)"
+    }
+   ],
+   "vendor": "splitkb"
+  },
+  {
+   "count": 21,
+   "id": "misc/splitkb/wireless_controller_expansion_bundle/wireless_controller_expansion_bundle.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "splitkb Wireless Controller Expansion Bundle",
+   "notes": null,
+   "urls": [
+    "https://splitkb.com/products/wireless-controller-expansion-bundle",
+    "https://web.archive.org/web/20220316235827/https://splitkb.com/products/wireless-controller-expansion-bundle"
+   ],
+   "variants": [
+    {
+     "count": 21,
+     "links": {},
+     "name": "splitkb Wireless Controller Expansion Bundle"
+    }
+   ],
+   "vendor": "splitkb"
+  },
+  {
+   "count": 1,
    "id": "misc/waveshare/epaper_213_flexible/epaper_213_flexible.yaml",
    "kind": "misc",
    "links": {},
@@ -4937,6 +5895,26 @@
     }
    ],
    "vendor": "waveshare"
+  },
+  {
+   "count": 1,
+   "id": "misc/weact/epaper_154/epaper_154.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "WeAct 1.54\" ePaper module (SPI)",
+   "notes": null,
+   "urls": [
+    "https://www.weactstudio.com/en/products/epaper-module/",
+    "https://github.com/WeActStudio/WeActStudio.EpaperModule"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "WeAct 1.54\" ePaper module (SPI)"
+    }
+   ],
+   "vendor": "weact"
   }
  ],
  "features": [

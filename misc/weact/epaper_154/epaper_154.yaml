@@ -1,0 +1,13 @@
+# WeAct 1.54" ePaper module (SPI; 1.54" B/W panel, Solomon SSD16xx driver class)
+# purchased: 2026-03-31 AliExpress order 3070548966648102 (EUR 5.69)
+census:
+  type: misc
+  full_name: WeAct 1.54" ePaper module (SPI)
+  urls:
+    - https://www.weactstudio.com/en/products/epaper-module/
+    - https://github.com/WeActStudio/WeActStudio.EpaperModule
+  count: 1
+# Zephyr has the generic ssd16xx display driver (drivers/display/ssd16xx.c in
+# the local checkout); exact panel IC for the 1.54" B/W variant not pinned
+# down in the sources (repo ships SSD1680/81/83 datasheets, panel
+# YRD0150BBS810F0MP-M7) — not fixed here.

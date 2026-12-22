@@ -6,3 +6,7 @@ census:
   zephyr: boards/m5stack/stamp_c3/stamp_c3.yaml
   platformio-docs: docs/hardware/boards/espressif32/m5stack-stamp-c3.md
   count: 2
+  # Mouser order 28499652 (2023-03-26, 2x EUR 6.23): M5Stack SKU K056 =
+  # Stamp-C3 Mate (per docs.m5stack.com/en/core/Stamp-C3_Mate) — the Mouser
+  # title was truncated ("M5Stack added a new ..."). Earlier drafts misattributed
+  # this order to the C3U; the C3U units come from order 29542995 (SKU K122).
