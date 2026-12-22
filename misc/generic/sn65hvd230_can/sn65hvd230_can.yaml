@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: SN65HVD230 CAN-bus transceiver module
+  # 2x
+  count: 2
+# purchased: 2021-05-13 304-8134965-3681134

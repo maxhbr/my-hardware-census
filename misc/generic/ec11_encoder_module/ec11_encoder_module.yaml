@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: EC11 rotary encoder module set (WayinTop)
+  # 5-set; EC11 + knob
+  count: 5
+# purchased: 2021-03-25 304-9311115-9294762

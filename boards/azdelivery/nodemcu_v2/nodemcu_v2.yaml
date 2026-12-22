@@ -1,0 +1,9 @@
+# AZDelivery-brand NodeMCU V2 (Amica) design, ESP-12E module; Zephyr has no ESP8266 board support
+# purchased: 2017-08-07 Amazon 306-8324515-8656368
+census:
+  type: board
+  full_name: AZDelivery NodeMCU Amica V2 (ESP8266 ESP-12E)
+  soc: esp8266
+  micropython: ports/esp8266/boards/ESP8266_GENERIC/mpconfigboard.h
+  riot: boards/esp8266-esp-12x/doc.md
+  count: 1

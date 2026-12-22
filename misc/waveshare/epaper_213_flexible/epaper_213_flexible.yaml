@@ -1,0 +1,8 @@
+census:
+  type: misc
+  full_name: Waveshare 2.13" flexible e-paper raw panel (212x104)
+  # raw panel, pairs with e_paper_driver_shield
+  count: 1
+  urls:
+    - https://www.waveshare.com/wiki/2.13inch_e-Paper_(Flexible)
+# purchased: 2023-01-02 306-2108121-7915550

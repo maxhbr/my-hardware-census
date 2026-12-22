@@ -1,0 +1,7 @@
+# clone of Wemos D1 R32 (ESP32 in D1 mini / Uno-style form factor)
+# purchased: 2021-07-10 Amazon 304-5414886-6712360
+census:
+  type: board
+  full_name: AZDelivery ESP32 NodeMCU D1 R32 (Wemos D1 R32 form factor)
+  soc: esp32
+  count: 1

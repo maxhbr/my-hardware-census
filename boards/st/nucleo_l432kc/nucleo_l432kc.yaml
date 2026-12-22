@@ -1,0 +1,6 @@
+# purchased: 2021-03-18 Amazon 304-8485826-2155501
+census:
+  type: board
+  full_name: ST NUCLEO-L432KC
+  zephyr: boards/st/nucleo_l432kc/nucleo_l432kc.yaml
+  count: 1

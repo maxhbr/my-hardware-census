@@ -1,0 +1,8 @@
+# AZDelivery clone of the Espressif ESP32-DevKitC-V4; Zephyr esp32_devkitc is the DevKitC reference design
+# purchased: 2021-03-16 Amazon 304-8512932-9565104
+census:
+  type: board
+  full_name: AZDelivery ESP32 Dev Kit C V4 (Espressif clone)
+  soc: esp32
+  zephyr: boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml
+  count: 1

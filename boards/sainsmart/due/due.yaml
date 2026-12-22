@@ -1,0 +1,8 @@
+# SainSmart clone of the Arduino Due (ATSAM3X8E)
+# purchased: 2014-10-30 Amazon 028-3220380-5020355
+census:
+  type: board
+  full_name: SainSmart Due (Arduino Due clone, ATSAM3X8E)
+  soc: atsam3x8e
+  riot: boards/arduino-due/doc.md
+  count: 1

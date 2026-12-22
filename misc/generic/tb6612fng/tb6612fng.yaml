@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: TB6612FNG dual DC motor driver module (iHaospace)
+  # Toshiba TB6612FNG; Adafruit-design clone
+  count: 1
+# purchased: 2026-04-12 305-8824453-9069904

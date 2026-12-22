@@ -1,0 +1,7 @@
+census:
+  type: misc
+  full_name: PCA9685 16-channel 12-bit PWM servo driver module (I2C)
+  # Adafruit-design clone
+  count: 1
+  zephyr: boards/shields/adafruit_pca9685/adafruit_pca9685.overlay
+# purchased: 2023-03-26 305-8856282-5071508

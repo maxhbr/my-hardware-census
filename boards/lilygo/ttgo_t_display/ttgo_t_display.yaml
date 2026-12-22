@@ -1,0 +1,9 @@
+# ESP32 with 1.14" ST7789 LCD; micropython esp32 port has no TTGO T-Display board in this checkout
+# purchased: 2021-04-01 Amazon 304-5958536-6803541
+census:
+  type: board
+  full_name: 'LilyGO TTGO T-Display (ESP32 + 1.14" LCD)'
+  soc: esp32
+  urls:
+    - https://github.com/Xinyuan-LilyGO/LilyGO-T-Display
+  count: 1

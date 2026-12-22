@@ -1,0 +1,8 @@
+# official Arduino Uno R3 (ATmega328P); Zephyr has no AVR ATmega328P board support
+# purchased: 2014-03-02 Amazon 028-5047605-4789130
+census:
+  type: board
+  full_name: Arduino Uno R3 (official)
+  soc: atmega328p
+  riot: boards/arduino-uno/doc.md
+  count: 1

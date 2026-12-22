@@ -1,0 +1,7 @@
+census:
+  type: misc
+  full_name: Arduino Modulino Knob (ABX00107, Qwiic rotary encoder)
+  count: 1
+  urls:
+    - https://docs.arduino.cc/hardware/modulino-knob
+# purchased: 2026-08-23 303-7474034-7665925

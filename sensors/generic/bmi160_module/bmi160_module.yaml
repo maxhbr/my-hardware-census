@@ -1,0 +1,6 @@
+census:
+  type: sensor
+  full_name: GY-BMI160 6-axis IMU module
+  zephyr: dts/bindings/sensor/bosch,bmi160.yaml
+  count: 1
+# purchased: 2021-03-22 304-8676277-8419509

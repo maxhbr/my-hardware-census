@@ -1,0 +1,7 @@
+census:
+  type: misc
+  full_name: AZDelivery W5500 Ethernet network module (SPI)
+  # Wiznet W5500; different product from existing boards/wiznet/w5500_evb_pico
+  count: 1
+  zephyr: boards/shields/arceli_eth_w5500/arceli_eth_w5500.overlay
+# purchased: 2026-06-17 305-7543966-1477142

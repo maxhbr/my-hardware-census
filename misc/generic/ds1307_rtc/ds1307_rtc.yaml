@@ -1,0 +1,5 @@
+census:
+  type: misc
+  full_name: DS1307 RTC module (Tiny RTC, I2C + battery holder)
+  count: 1
+# purchased: 2014-03-25 028-2052717-0685147

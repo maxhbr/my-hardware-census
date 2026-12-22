@@ -1,0 +1,6 @@
+# purchased: 2021-03-18 Amazon 304-0443722-5417102
+census:
+  type: board
+  full_name: ST NUCLEO-F767ZI
+  zephyr: boards/st/nucleo_f767zi/nucleo_f767zi.yaml
+  count: 1

@@ -1,0 +1,8 @@
+# SainSmart clone of the Arduino Leonardo R3
+# purchased: 2014-03-24 Amazon 028-7573132-7373152
+census:
+  type: board
+  full_name: SainSmart Leonardo R3 (Arduino Leonardo clone)
+  soc: atmega32u4
+  riot: boards/arduino-leonardo/doc.md
+  count: 1

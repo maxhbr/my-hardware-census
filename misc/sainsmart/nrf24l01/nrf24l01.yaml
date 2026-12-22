@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: NRF24L01+ 2.4 GHz wireless transceiver module (SainSmart)
+  # 2x; nRF24L01+ with antenna
+  count: 2
+# purchased: 2014-08-15 303-8555518-5345157

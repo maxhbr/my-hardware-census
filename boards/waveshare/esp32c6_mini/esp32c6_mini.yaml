@@ -1,0 +1,9 @@
+# XIAO-size ESP32-C6FH4 board; not in Zephyr/MicroPython/RIOT checkouts
+# purchased: 2025-02-22 Amazon 305-3143175-1979545
+census:
+  type: board
+  full_name: Waveshare ESP32-C6 Mini Development Board (ESP32-C6FH4)
+  soc: esp32c6
+  urls:
+    - https://www.waveshare.com/wiki/ESP32-C6-Mini_Board
+  count: 1

@@ -1,0 +1,9 @@
+# KeeYees kit: AI-Thinker ESP32-CAM design clone, OV2640 camera and FT232 USB-TTL adapter included
+# purchased: 2020-04-26 Amazon 304-3253230-8939539
+census:
+  type: board
+  full_name: ESP32-CAM kit (KeeYees; incl. OV2640 camera + FT232 USB-TTL)
+  soc: esp32
+  urls:
+    - http://www.ai-thinker.com/esp32-cam
+  count: 1

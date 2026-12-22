@@ -1,0 +1,7 @@
+census:
+  type: sensor
+  full_name: Hall-effect magnetic sensor module
+  soc: a3144
+  count: 1
+# A3144-style hall sensor module (2014)
+# purchased: 2014-10-16 028-9685817-8920333

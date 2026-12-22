@@ -1,0 +1,8 @@
+# official Arduino board; Sense hardware revision not recorded (Zephyr has sense_rev1 and
+# sense_rev2 board files; rev1 linked). RIOT arduino-nano-33-ble is the non-Sense BLE variant.
+# purchased: 2021-06-28 Amazon 304-1903301-2414743
+census:
+  type: board
+  full_name: Arduino Nano 33 BLE Sense (ABX00031)
+  zephyr: boards/arduino/nano_33_ble/arduino_nano_33_ble_nrf52840_sense_rev1.yaml
+  count: 1

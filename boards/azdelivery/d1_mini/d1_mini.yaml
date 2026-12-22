@@ -1,0 +1,8 @@
+# clone of Wemos D1 mini (ESP8266-12F); micropython link is the generic ESP8266 board definition
+# purchased: 2020-04-19 Amazon 304-5417278-4277911
+census:
+  type: board
+  full_name: AZDelivery D1 Mini (ESP8266-12F, Wemos D1 mini clone)
+  soc: esp8266
+  micropython: ports/esp8266/boards/ESP8266_GENERIC/mpconfigboard.h
+  count: 1

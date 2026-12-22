@@ -1,0 +1,8 @@
+# SainSmart Arduino Mega 2560 R3 clone
+# purchased: 2014-06-04 Amazon 028-3648065-2712325
+census:
+  type: board
+  full_name: SainSmart Mega 2560 R3 (Arduino Mega clone)
+  soc: atmega2560
+  riot: boards/arduino-mega2560/doc.md
+  count: 1

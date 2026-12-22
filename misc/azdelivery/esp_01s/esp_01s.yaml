@@ -1,0 +1,8 @@
+census:
+  type: misc
+  full_name: AZDelivery ESP8266 ESP-01S WiFi module (with adapter)
+  soc: esp8266
+  # 2x: one with breadboard adapter (2021-04-24), one with USB adapter (2021-04-25)
+  count: 2
+  zephyr: boards/shields/esp_8266/esp_8266.overlay
+# purchased: 2021-04-24 (breadboard adapter) + 2021-04-25 304-0069986-0816351 (USB adapter)

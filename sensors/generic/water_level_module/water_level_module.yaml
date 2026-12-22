@@ -1,0 +1,5 @@
+census:
+  type: sensor
+  full_name: Water-level sensor module
+  count: 1
+# purchased: 2014-04-03 028-4175602-2056329

@@ -1,0 +1,6 @@
+census:
+  type: shield
+  full_name: DollaTek stepper-driver extension shield (for A4988/DRV8825)
+  count: 5
+# 5-pack; UNO-footprint shield carrying up to 4 pololu-style stepper drivers
+# purchased: 2021-12-29 306-0023961-1747567

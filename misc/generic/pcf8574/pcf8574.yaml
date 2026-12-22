@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: PCF8574 I2C GPIO expander module
+  # 2x
+  count: 2
+# purchased: 2021-05-13 304-4792275-0488303

@@ -1,0 +1,9 @@
+# ESP32-S2 based; not in this Zephyr checkout (boards/flipper only has flipper_zero, the main unit)
+# purchased: 2023-07-09 Amazon 305-0315802-6495527
+census:
+  type: board
+  full_name: Flipper Zero WiFi Devboard (ESP32-S2)
+  soc: esp32s2
+  urls:
+    - https://github.com/flipperdevices/flipperzero-wifi-devboard
+  count: 1

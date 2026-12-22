@@ -1,0 +1,9 @@
+census:
+  type: shield
+  full_name: Waveshare Universal e-Paper Driver Shield (UNO footprint)
+  zephyr: boards/shields/waveshare_epaper/shield.yml
+  urls:
+    - https://www.waveshare.com/wiki/Universal_e-Paper_Driver_Shield
+  count: 1
+# drives Waveshare e-paper raw panels; pairs with the 2.13" flexible panel in misc
+# purchased: 2023-01-02 306-2108121-7915550

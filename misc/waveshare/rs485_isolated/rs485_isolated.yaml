@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: Waveshare TTL-to-RS485 isolated converter module
+  # 2-pack; galvanically isolated
+  count: 2
+# purchased: 2025-10-12 305-2580884-8368353

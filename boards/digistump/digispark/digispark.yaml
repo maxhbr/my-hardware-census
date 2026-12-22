@@ -1,0 +1,9 @@
+# ATtiny85 board, micro-USB, 3-pack; no Zephyr/MicroPython/RIOT support
+# purchased: 2021-05-15 Amazon 304-6005535-9516338
+census:
+  type: board
+  full_name: Digispark ATtiny85 dev board (micro-USB)
+  soc: attiny85
+  urls:
+    - https://digistump.com/products/1
+  count: 3

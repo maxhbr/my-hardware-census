@@ -1,0 +1,6 @@
+census:
+  type: sensor
+  full_name: DHT11 temperature + humidity sensor
+  count: 1
+  zephyr: dts/bindings/sensor/aosong,dht.yaml
+# purchased: 2014-08-23 302-3881838-9032320

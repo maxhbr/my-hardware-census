@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: SainSmart 2004 20x4 character LCD + I2C backpack
+  # HD44780-compatible 20x4 with PCF8574 backpack
+  count: 1
+# purchased: 2014-10-25 028-4513038-0760300

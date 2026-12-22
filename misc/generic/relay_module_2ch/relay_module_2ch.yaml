@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: 2-channel 5 V relay module (Arduino)
+  # 2013; 'Special Sensor Shield V4.0' listing
+  count: 1
+# purchased: 2013-02-10 028-0479505-6788335

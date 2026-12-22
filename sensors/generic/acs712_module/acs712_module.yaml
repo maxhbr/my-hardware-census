@@ -1,0 +1,5 @@
+census:
+  type: sensor
+  full_name: ACS712 20 A current sensor module
+  count: 1
+# purchased: 2014-10-16 028-5072218-6994766

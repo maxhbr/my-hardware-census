@@ -1,0 +1,6 @@
+census:
+  type: sensor
+  full_name: INA219 current/power monitor module (CJMCU-219)
+  zephyr: dts/bindings/sensor/ti,ina219.yaml
+  count: 1
+# purchased: 2021-05-25 304-9204424-3464369

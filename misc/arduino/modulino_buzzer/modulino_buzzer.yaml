@@ -1,0 +1,7 @@
+census:
+  type: misc
+  full_name: Arduino Modulino Buzzer (ABX00108, Qwiic)
+  count: 1
+  urls:
+    - https://docs.arduino.cc/hardware/modulino-buzzer
+# purchased: 2026-08-23 303-7474034-7665925

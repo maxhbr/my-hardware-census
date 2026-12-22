@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: LiPo voltage checker buzzer module (1S-8S)
+  # 1S-8S LiPo alarm checker
+  count: 1
+# purchased: 2015-12-25 026-4994

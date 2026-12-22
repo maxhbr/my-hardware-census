@@ -1,0 +1,8 @@
+census:
+  type: misc
+  full_name: Geekworm X630 HDMI-to-CSI-2 capture module (TC358743)
+  # for Raspberry Pi
+  count: 1
+  urls:
+    - https://wiki.geekworm.com/X630
+# purchased: 2022-07-10 306-1445398-7349942

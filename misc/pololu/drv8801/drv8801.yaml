@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: Pololu DRV8801 brushed DC motor driver
+  # 2x (single order 2021-12-11); Pololu carrier board
+  count: 2
+# purchased: 2021-12-11 304-6057191-9029129

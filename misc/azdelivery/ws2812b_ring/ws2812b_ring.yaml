@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: AZDelivery WS2812B 12-LED ring (38 mm)
+  # NeoPixel-style 12 LED ring
+  count: 1
+# purchased: 2022-07-20 303-8630303-8868307

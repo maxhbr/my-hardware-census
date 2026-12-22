@@ -1,0 +1,6 @@
+census:
+  type: sensor
+  full_name: MPU-6050 gyro + accelerometer module
+  count: 1
+  zephyr: dts/bindings/sensor/invensense,mpu6050.yaml
+# purchased: 2014-03-26 028-9663085-7414704

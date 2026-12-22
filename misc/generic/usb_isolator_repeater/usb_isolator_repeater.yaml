@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: USB 2.0 isolator repeater module (3 kV)
+  # 480 Mbit/s repeater isolator (2025)
+  count: 1
+# purchased: 2025-11-02 TP1

@@ -1,0 +1,6 @@
+census:
+  type: sensor
+  full_name: LD1040 10 GHz mmWave radar motion sensor module
+  count: 3
+# 3 bought 2025-09-30, order 305-828685
+# purchased: 2025-09-30 303-5104329-1116337

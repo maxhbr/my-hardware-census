@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: AMS1117 3.3 V step-down LDO power module (PEMENOL)
+  # 5-pack
+  count: 5
+# purchased: 2019-08-28 305-3583489-0450715

@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: DRV8825 stepper motor driver module (with heatsink)
+  # 6x total: 3-pack bought 2019 + 3-pack bought 2021
+  count: 6
+# purchased: 2019-08-25 305-4307555-3345904; 2021-12-13 304-2228124-0073900

@@ -1,0 +1,8 @@
+census:
+  type: misc
+  full_name: Minew MS88SF2 Bluetooth LE module
+  # BLE module
+  count: 4
+  urls:
+    - https://www.minew.com/products/ms88sf2
+# purchased: 2022-04-27 304-6785447-5902727

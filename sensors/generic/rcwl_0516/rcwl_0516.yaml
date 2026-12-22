@@ -1,0 +1,6 @@
+census:
+  type: sensor
+  full_name: RCWL-0516 microwave radar motion sensor module
+  count: 5
+# 5-pack
+# purchased: 2022-04-07 304-9225579-8881101

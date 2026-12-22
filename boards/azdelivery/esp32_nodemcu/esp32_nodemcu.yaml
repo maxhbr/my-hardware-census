@@ -1,0 +1,10 @@
+# generic 30-pin DOIT-style 'NodeMCU' ESP32 DevKit (CP2102); same design family as the Zephyr
+# esp32_devkitc board (spec suggested esp32_devkitc_wroom, which was renamed to esp32_devkitc)
+# purchased: 2019-08-26 Amazon 305-6983109-4265100
+# purchased: 2019-09-01 Amazon 306-9771164-0018736
+census:
+  type: board
+  full_name: AZDelivery ESP32 NodeMCU (30-pin, CP2102)
+  soc: esp32
+  zephyr: boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml
+  count: 2

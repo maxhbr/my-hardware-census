@@ -1,0 +1,7 @@
+# MiOYOOW-brand board, Cortex-M7, TF card slot
+# purchased: 2021-03-01 Amazon 303-8123154-6697957
+census:
+  type: board
+  full_name: MiOYOOW STM32H750VBT6 dev board (Cortex-M7, TF slot)
+  soc: stm32h750
+  count: 1

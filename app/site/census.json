@@ -139,6 +139,289 @@
   },
   {
    "count": 1,
+   "id": "boards/arduino/nano_33_ble_sense/nano_33_ble_sense.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/arduino/nano_33_ble/arduino_nano_33_ble_nrf52840_sense_rev1.yaml"
+   },
+   "name": "Arduino Nano 33 BLE Sense (ABX00031)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/arduino/nano_33_ble/arduino_nano_33_ble_nrf52840_sense_rev1.yaml"
+     },
+     "name": "Arduino Nano 33 BLE Sense (ABX00031)",
+     "zephyr": {
+      "arch": "arm",
+      "flash": null,
+      "full_name": "Arduino Nano 33 BLE (Sense)",
+      "ram": null,
+      "socs": [
+       "nrf52840"
+      ],
+      "supported": [
+       "adc",
+       "bluetooth",
+       "i2c",
+       "pwm",
+       "serial",
+       "spi",
+       "uart",
+       "usb_device",
+       "watchdog"
+      ]
+     }
+    }
+   ],
+   "vendor": "arduino"
+  },
+  {
+   "count": 2,
+   "id": "boards/arduino/nano_v3/nano_v3.yaml",
+   "kind": "board",
+   "links": {
+    "riot": "boards/arduino-nano/doc.md"
+   },
+   "name": "SainSmart Nano V3 (Arduino Nano clone)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "explicit": {
+      "soc": "atmega328p"
+     },
+     "links": {
+      "riot": "boards/arduino-nano/doc.md"
+     },
+     "name": "SainSmart Nano V3 (Arduino Nano clone)"
+    }
+   ],
+   "vendor": "arduino"
+  },
+  {
+   "count": 1,
+   "id": "boards/arduino/uno_r3/uno_r3.yaml",
+   "kind": "board",
+   "links": {
+    "riot": "boards/arduino-uno/doc.md"
+   },
+   "name": "Arduino Uno R3 (official)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "atmega328p"
+     },
+     "links": {
+      "riot": "boards/arduino-uno/doc.md"
+     },
+     "name": "Arduino Uno R3 (official)"
+    }
+   ],
+   "vendor": "arduino"
+  },
+  {
+   "count": 1,
+   "id": "boards/azdelivery/d1_mini/d1_mini.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/esp8266/boards/ESP8266_GENERIC/mpconfigboard.h"
+   },
+   "name": "AZDelivery D1 Mini (ESP8266-12F, Wemos D1 mini clone)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp8266"
+     },
+     "links": {
+      "micropython": "ports/esp8266/boards/ESP8266_GENERIC/mpconfigboard.h"
+     },
+     "name": "AZDelivery D1 Mini (ESP8266-12F, Wemos D1 mini clone)"
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 1,
+   "id": "boards/azdelivery/esp32_d1_mini/esp32_d1_mini.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "AZDelivery ESP32 D1 Mini (Wemos D1 mini ESP32 clone)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp32"
+     },
+     "links": {},
+     "name": "AZDelivery ESP32 D1 Mini (Wemos D1 mini ESP32 clone)"
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 1,
+   "id": "boards/azdelivery/esp32_devkitc_v4/esp32_devkitc_v4.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml"
+   },
+   "name": "AZDelivery ESP32 Dev Kit C V4 (Espressif clone)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp32"
+     },
+     "links": {
+      "zephyr": "boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml"
+     },
+     "name": "AZDelivery ESP32 Dev Kit C V4 (Espressif clone)",
+     "zephyr": {
+      "arch": "xtensa",
+      "flash": null,
+      "full_name": "ESP32-DevKitC",
+      "ram": 8192,
+      "socs": [
+       "esp32"
+      ],
+      "supported": [
+       "adc",
+       "dac",
+       "gpio",
+       "i2c",
+       "i2s",
+       "watchdog",
+       "uart",
+       "nvs",
+       "pwm",
+       "spi",
+       "counter",
+       "entropy",
+       "input",
+       "crypto",
+       "retained_mem",
+       "netif:wifi",
+       "pulse_io"
+      ]
+     }
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 2,
+   "id": "boards/azdelivery/esp32_nodemcu/esp32_nodemcu.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml"
+   },
+   "name": "AZDelivery ESP32 NodeMCU (30-pin, CP2102)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "explicit": {
+      "soc": "esp32"
+     },
+     "links": {
+      "zephyr": "boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml"
+     },
+     "name": "AZDelivery ESP32 NodeMCU (30-pin, CP2102)",
+     "zephyr": {
+      "arch": "xtensa",
+      "flash": null,
+      "full_name": "ESP32-DevKitC",
+      "ram": 8192,
+      "socs": [
+       "esp32"
+      ],
+      "supported": [
+       "adc",
+       "dac",
+       "gpio",
+       "i2c",
+       "i2s",
+       "watchdog",
+       "uart",
+       "nvs",
+       "pwm",
+       "spi",
+       "counter",
+       "entropy",
+       "input",
+       "crypto",
+       "retained_mem",
+       "netif:wifi",
+       "pulse_io"
+      ]
+     }
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 1,
+   "id": "boards/azdelivery/esp32_nodemcu_d1_r32/esp32_nodemcu_d1_r32.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "AZDelivery ESP32 NodeMCU D1 R32 (Wemos D1 R32 form factor)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp32"
+     },
+     "links": {},
+     "name": "AZDelivery ESP32 NodeMCU D1 R32 (Wemos D1 R32 form factor)"
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 1,
+   "id": "boards/azdelivery/nodemcu_v2/nodemcu_v2.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/esp8266/boards/ESP8266_GENERIC/mpconfigboard.h",
+    "riot": "boards/esp8266-esp-12x/doc.md"
+   },
+   "name": "AZDelivery NodeMCU Amica V2 (ESP8266 ESP-12E)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp8266"
+     },
+     "links": {
+      "micropython": "ports/esp8266/boards/ESP8266_GENERIC/mpconfigboard.h",
+      "riot": "boards/esp8266-esp-12x/doc.md"
+     },
+     "name": "AZDelivery NodeMCU Amica V2 (ESP8266 ESP-12E)"
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 1,
    "id": "boards/bbc/microbit_v2/microbit_v2.yaml",
    "kind": "board",
    "links": {
@@ -222,6 +505,132 @@
    "vendor": "beagle"
   },
   {
+   "count": 3,
+   "id": "boards/digistump/digispark/digispark.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "Digispark ATtiny85 dev board (micro-USB)",
+   "notes": null,
+   "urls": [
+    "https://digistump.com/products/1"
+   ],
+   "variants": [
+    {
+     "count": 3,
+     "explicit": {
+      "soc": "attiny85"
+     },
+     "links": {},
+     "name": "Digispark ATtiny85 dev board (micro-USB)"
+    }
+   ],
+   "vendor": "digistump"
+  },
+  {
+   "count": 1,
+   "id": "boards/diymore/esp32c6_oled/esp32c6_oled.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "diymore ESP32-C6 board with 1.3\" OLED (XIAO-style)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp32c6"
+     },
+     "links": {},
+     "name": "diymore ESP32-C6 board with 1.3\" OLED (XIAO-style)"
+    }
+   ],
+   "vendor": "diymore"
+  },
+  {
+   "count": 2,
+   "id": "boards/espressif/esp32_devkitc/esp32_devkitc.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml"
+   },
+   "name": "Espressif ESP32 DevKitC-32D (WROOM-32D)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml"
+     },
+     "name": "ESP32 DevKitC-32D",
+     "zephyr": {
+      "arch": "xtensa",
+      "flash": null,
+      "full_name": "ESP32-DevKitC",
+      "ram": 8192,
+      "socs": [
+       "esp32"
+      ],
+      "supported": [
+       "adc",
+       "dac",
+       "gpio",
+       "i2c",
+       "i2s",
+       "watchdog",
+       "uart",
+       "nvs",
+       "pwm",
+       "spi",
+       "counter",
+       "entropy",
+       "input",
+       "crypto",
+       "retained_mem",
+       "netif:wifi",
+       "pulse_io"
+      ]
+     }
+    },
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml"
+     },
+     "name": "ESP32 DevKitC V4 (WROOM-32 Rev.1)",
+     "zephyr": {
+      "arch": "xtensa",
+      "flash": null,
+      "full_name": "ESP32-DevKitC",
+      "ram": 8192,
+      "socs": [
+       "esp32"
+      ],
+      "supported": [
+       "adc",
+       "dac",
+       "gpio",
+       "i2c",
+       "i2s",
+       "watchdog",
+       "uart",
+       "nvs",
+       "pwm",
+       "spi",
+       "counter",
+       "entropy",
+       "input",
+       "crypto",
+       "retained_mem",
+       "netif:wifi",
+       "pulse_io"
+      ]
+     }
+    }
+   ],
+   "vendor": "espressif"
+  },
+  {
    "count": 1,
    "id": "boards/espressif/esp32c3_devkitm/esp32c3_devkitm.yaml",
    "kind": "board",
@@ -267,6 +676,57 @@
        "crypto",
        "retained_mem",
        "netif:wifi"
+      ]
+     }
+    }
+   ],
+   "vendor": "espressif"
+  },
+  {
+   "count": 1,
+   "id": "boards/espressif/esp32c6_devkitc/esp32c6_devkitc.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/espressif/esp32c6_devkitc/esp32c6_devkitc_hpcore.yaml"
+   },
+   "name": "ESP32-C6 DevKitC-style clone (WROOM-1, dual USB-C)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp32c6"
+     },
+     "links": {
+      "zephyr": "boards/espressif/esp32c6_devkitc/esp32c6_devkitc_hpcore.yaml"
+     },
+     "name": "ESP32-C6 DevKitC-style clone (WROOM-1, dual USB-C)",
+     "zephyr": {
+      "arch": "riscv",
+      "flash": null,
+      "full_name": "ESP32-C6-DevKitC",
+      "ram": null,
+      "socs": [
+       "esp32c6"
+      ],
+      "supported": [
+       "adc",
+       "gpio",
+       "watchdog",
+       "uart",
+       "dma",
+       "pwm",
+       "spi",
+       "counter",
+       "entropy",
+       "i2c",
+       "i2s",
+       "netif:openthread",
+       "netif:wifi",
+       "crypto",
+       "retained_mem",
+       "pulse_io"
       ]
      }
     }
@@ -485,6 +945,116 @@
   },
   {
    "count": 1,
+   "id": "boards/flipper/flipper_zero_wifi_devboard/flipper_zero_wifi_devboard.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "Flipper Zero WiFi Devboard (ESP32-S2)",
+   "notes": null,
+   "urls": [
+    "https://github.com/flipperdevices/flipperzero-wifi-devboard"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp32s2"
+     },
+     "links": {},
+     "name": "Flipper Zero WiFi Devboard (ESP32-S2)"
+    }
+   ],
+   "vendor": "flipper"
+  },
+  {
+   "count": 1,
+   "id": "boards/friendlyelec/nanopi_r6c/nanopi_r6c.yaml",
+   "kind": "board",
+   "links": {
+    "linux": "arch/arm64/boot/dts/rockchip/rk3588s-nanopi-r6c.dts"
+   },
+   "name": "FriendlyElec NanoPi R6C (RK3588S SBC, metal case)",
+   "notes": null,
+   "urls": [
+    "http://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6C"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "rk3588s"
+     },
+     "links": {
+      "linux": "arch/arm64/boot/dts/rockchip/rk3588s-nanopi-r6c.dts"
+     },
+     "name": "FriendlyElec NanoPi R6C (RK3588S SBC, metal case)"
+    }
+   ],
+   "vendor": "friendlyelec"
+  },
+  {
+   "count": 1,
+   "id": "boards/generic/esp32_cam/esp32_cam.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "ESP32-CAM kit (KeeYees; incl. OV2640 camera + FT232 USB-TTL)",
+   "notes": null,
+   "urls": [
+    "http://www.ai-thinker.com/esp32-cam"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp32"
+     },
+     "links": {},
+     "name": "ESP32-CAM kit (KeeYees; incl. OV2640 camera + FT232 USB-TTL)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 2,
+   "id": "boards/generic/pro_micro_clone/pro_micro_clone.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "SP-Cow Pro Micro clone (ATmega32U4, micro-USB)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "explicit": {
+      "soc": "atmega32u4"
+     },
+     "links": {},
+     "name": "SP-Cow Pro Micro clone (ATmega32U4, micro-USB)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "boards/generic/stm32h750_dev/stm32h750_dev.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "MiOYOOW STM32H750VBT6 dev board (Cortex-M7, TF slot)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "stm32h750"
+     },
+     "links": {},
+     "name": "MiOYOOW STM32H750VBT6 dev board (Cortex-M7, TF slot)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
    "id": "boards/hardkernel/odroid_c2/odroid_c2.yaml",
    "kind": "board",
    "links": {
@@ -506,6 +1076,28 @@
     }
    ],
    "vendor": "hardkernel"
+  },
+  {
+   "count": 1,
+   "id": "boards/lilygo/ttgo_t_display/ttgo_t_display.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "LilyGO TTGO T-Display (ESP32 + 1.14\" LCD)",
+   "notes": null,
+   "urls": [
+    "https://github.com/Xinyuan-LilyGO/LilyGO-T-Display"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp32"
+     },
+     "links": {},
+     "name": "LilyGO TTGO T-Display (ESP32 + 1.14\" LCD)"
+    }
+   ],
+   "vendor": "lilygo"
   },
   {
    "count": 1,
@@ -638,6 +1230,47 @@
     }
    ],
    "vendor": "m5stack"
+  },
+  {
+   "count": 3,
+   "id": "boards/nordic/nrf52840dongle/nrf52840dongle.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/nordic/nrf52840dongle/nrf52840dongle_nrf52840.yaml"
+   },
+   "name": "Nordic nRF52840 Dongle",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 3,
+     "links": {
+      "zephyr": "boards/nordic/nrf52840dongle/nrf52840dongle_nrf52840.yaml"
+     },
+     "name": "Nordic nRF52840 Dongle",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1024,
+      "full_name": "nRF52840 Dongle",
+      "ram": 256,
+      "socs": [
+       "nrf52840"
+      ],
+      "supported": [
+       "adc",
+       "usbd",
+       "bluetooth",
+       "pwm",
+       "spi",
+       "watchdog",
+       "counter",
+       "netif:openthread",
+       "gpio"
+      ]
+     }
+    }
+   ],
+   "vendor": "nordic"
   },
   {
    "count": 2,
@@ -1071,6 +1704,78 @@
     }
    ],
    "vendor": "raspberrypi"
+  },
+  {
+   "count": 1,
+   "id": "boards/sainsmart/due/due.yaml",
+   "kind": "board",
+   "links": {
+    "riot": "boards/arduino-due/doc.md"
+   },
+   "name": "SainSmart Due (Arduino Due clone, ATSAM3X8E)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "atsam3x8e"
+     },
+     "links": {
+      "riot": "boards/arduino-due/doc.md"
+     },
+     "name": "SainSmart Due (Arduino Due clone, ATSAM3X8E)"
+    }
+   ],
+   "vendor": "sainsmart"
+  },
+  {
+   "count": 1,
+   "id": "boards/sainsmart/leonardo/leonardo.yaml",
+   "kind": "board",
+   "links": {
+    "riot": "boards/arduino-leonardo/doc.md"
+   },
+   "name": "SainSmart Leonardo R3 (Arduino Leonardo clone)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "atmega32u4"
+     },
+     "links": {
+      "riot": "boards/arduino-leonardo/doc.md"
+     },
+     "name": "SainSmart Leonardo R3 (Arduino Leonardo clone)"
+    }
+   ],
+   "vendor": "sainsmart"
+  },
+  {
+   "count": 1,
+   "id": "boards/sainsmart/mega_2560/mega_2560.yaml",
+   "kind": "board",
+   "links": {
+    "riot": "boards/arduino-mega2560/doc.md"
+   },
+   "name": "SainSmart Mega 2560 R3 (Arduino Mega clone)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "atmega2560"
+     },
+     "links": {
+      "riot": "boards/arduino-mega2560/doc.md"
+     },
+     "name": "SainSmart Mega 2560 R3 (Arduino Mega clone)"
+    }
+   ],
+   "vendor": "sainsmart"
   },
   {
    "count": 3,
@@ -1779,6 +2484,166 @@
    "vendor": "shields"
   },
   {
+   "count": 1,
+   "id": "boards/shields/azdelivery/cnc_shield_v3/cnc_shield_v3.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "AZDelivery CNC Shield V3 (for A4988/DRV8825)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "AZDelivery CNC Shield V3 (for A4988/DRV8825)"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 5,
+   "id": "boards/shields/azdelivery/d1_mini_proto_shield/d1_mini_proto_shield.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "AZDelivery D1 Mini prototyping shield",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 5,
+     "links": {},
+     "name": "AZDelivery D1 Mini prototyping shield"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/azdelivery/tft_touch_shield/tft_touch_shield.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "AZDelivery 2.4\" TFT LCD touch shield (ILI9341 + XPT2046)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "AZDelivery 2.4\" TFT LCD touch shield (ILI9341 + XPT2046)"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/generic/cnc_ramps_shield/cnc_ramps_shield.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "Youmile CNC/RAMPS-style stepper control shield (UNO)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Youmile CNC/RAMPS-style stepper control shield (UNO)"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/generic/ethernet_w5100_shield/ethernet_w5100_shield.yaml",
+   "kind": "shield",
+   "links": {
+    "linux": "Documentation/devicetree/bindings/net/wiznet,w5100.yaml"
+   },
+   "name": "W5100 Ethernet shield (Arduino UNO/Mega)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "w5100"
+     },
+     "links": {
+      "linux": "Documentation/devicetree/bindings/net/wiznet,w5100.yaml"
+     },
+     "name": "W5100 Ethernet shield (Arduino UNO/Mega)"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 10,
+   "id": "boards/shields/generic/mini_proto_shield_pcb/mini_proto_shield_pcb.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "EPMK mini prototype shield PCB (solderable)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 10,
+     "links": {},
+     "name": "EPMK mini prototype shield PCB (solderable)"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 5,
+   "id": "boards/shields/generic/stepper_extension_shield/stepper_extension_shield.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "DollaTek stepper-driver extension shield (for A4988/DRV8825)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 5,
+     "links": {},
+     "name": "DollaTek stepper-driver extension shield (for A4988/DRV8825)"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 10,
+   "id": "boards/shields/generic/uno_proto_expansion_pcb/uno_proto_expansion_pcb.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "EPMK UNO prototype expansion PCB",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 10,
+     "links": {},
+     "name": "EPMK UNO prototype expansion PCB"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 3,
+   "id": "boards/shields/generic/uno_proto_shield/uno_proto_shield.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "WINGONEER UNO prototype shield PCB",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 3,
+     "links": {},
+     "name": "WINGONEER UNO prototype shield PCB"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
    "count": 2,
    "id": "boards/shields/mikroe/arduino_uno_click/arduino_uno_click.yaml",
    "kind": "shield",
@@ -1837,6 +2702,35 @@
      "count": 1,
      "links": {},
      "name": "Seeed Base Shield V2 (Arduino, Grove)"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/waveshare/e_paper_driver_shield/e_paper_driver_shield.yaml",
+   "kind": "shield",
+   "links": {
+    "zephyr": "boards/shields/waveshare_epaper/shield.yml"
+   },
+   "name": "Waveshare Universal e-Paper Driver Shield (UNO footprint)",
+   "notes": null,
+   "urls": [
+    "https://www.waveshare.com/wiki/Universal_e-Paper_Driver_Shield"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/shields/waveshare_epaper/shield.yml"
+     },
+     "name": "Waveshare Universal e-Paper Driver Shield (UNO footprint)",
+     "zephyr": {
+      "arch": null,
+      "flash": null,
+      "ram": null,
+      "supported": []
+     }
     }
    ],
    "vendor": "shields"
@@ -1971,6 +2865,56 @@
   },
   {
    "count": 1,
+   "id": "boards/st/nucleo_f767zi/nucleo_f767zi.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/st/nucleo_f767zi/nucleo_f767zi.yaml"
+   },
+   "name": "ST NUCLEO-F767ZI",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/st/nucleo_f767zi/nucleo_f767zi.yaml"
+     },
+     "name": "ST NUCLEO-F767ZI",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 2048,
+      "full_name": "Nucleo F767ZI",
+      "ram": 384,
+      "socs": [
+       "stm32f767xx"
+      ],
+      "supported": [
+       "adc",
+       "arduino_i2c",
+       "arduino_gpio",
+       "arduino_spi",
+       "ptp_clock",
+       "uart",
+       "gpio",
+       "netif:eth",
+       "usb_device",
+       "i2c",
+       "pwm",
+       "spi",
+       "nvs",
+       "watchdog",
+       "counter",
+       "can",
+       "dac",
+       "rtc"
+      ]
+     }
+    }
+   ],
+   "vendor": "st"
+  },
+  {
+   "count": 1,
    "id": "boards/st/nucleo_h745zi_q/nucleo_h745zi_q.yaml",
    "kind": "board",
    "links": {
@@ -2013,6 +2957,46 @@
        "netif:eth",
        "spi",
        "usb_device"
+      ]
+     }
+    }
+   ],
+   "vendor": "st"
+  },
+  {
+   "count": 1,
+   "id": "boards/st/nucleo_l432kc/nucleo_l432kc.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/st/nucleo_l432kc/nucleo_l432kc.yaml"
+   },
+   "name": "ST NUCLEO-L432KC",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/st/nucleo_l432kc/nucleo_l432kc.yaml"
+     },
+     "name": "ST NUCLEO-L432KC",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 256,
+      "full_name": "Nucleo L432KC",
+      "ram": 64,
+      "socs": [
+       "stm32l432xx"
+      ],
+      "supported": [
+       "can",
+       "counter",
+       "dma",
+       "gpio",
+       "nvs",
+       "pwm",
+       "spi",
+       "uart"
       ]
      }
     }
@@ -2153,6 +3137,76 @@
    "vendor": "ti"
   },
   {
+   "count": 1,
+   "id": "boards/waveshare/esp32c6_mini/esp32c6_mini.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "Waveshare ESP32-C6 Mini Development Board (ESP32-C6FH4)",
+   "notes": null,
+   "urls": [
+    "https://www.waveshare.com/wiki/ESP32-C6-Mini_Board"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp32c6"
+     },
+     "links": {},
+     "name": "Waveshare ESP32-C6 Mini Development Board (ESP32-C6FH4)"
+    }
+   ],
+   "vendor": "waveshare"
+  },
+  {
+   "count": 1,
+   "id": "boards/waveshare/rp2040_zero/rp2040_zero.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/waveshare/rp2040_zero/rp2040_zero.yaml"
+   },
+   "name": "Waveshare RP2040-Zero (IBest clone)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "rp2040"
+     },
+     "links": {
+      "zephyr": "boards/waveshare/rp2040_zero/rp2040_zero.yaml"
+     },
+     "name": "Waveshare RP2040-Zero (IBest clone)",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 2048,
+      "full_name": "RP2040-Zero",
+      "ram": 264,
+      "socs": [
+       "rp2040"
+      ],
+      "supported": [
+       "uart",
+       "gpio",
+       "adc",
+       "i2c",
+       "spi",
+       "hwinfo",
+       "watchdog",
+       "pwm",
+       "flash",
+       "dma",
+       "counter",
+       "clock",
+       "usbd"
+      ]
+     }
+    }
+   ],
+   "vendor": "waveshare"
+  },
+  {
    "count": 3,
    "id": "boards/wemos/c3_mini/c3_mini.yaml",
    "kind": "board",
@@ -2255,6 +3309,270 @@
   },
   {
    "count": 1,
+   "id": "sensors/generic/acs712_module/acs712_module.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "ACS712 20 A current sensor module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "ACS712 20 A current sensor module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "sensors/generic/bmi160_module/bmi160_module.yaml",
+   "kind": "sensor",
+   "links": {
+    "zephyr": "dts/bindings/sensor/bosch,bmi160.yaml"
+   },
+   "name": "GY-BMI160 6-axis IMU module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "dts/bindings/sensor/bosch,bmi160.yaml"
+     },
+     "name": "GY-BMI160 6-axis IMU module",
+     "zephyr": {
+      "arch": null,
+      "flash": null,
+      "ram": null,
+      "supported": []
+     }
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "sensors/generic/dht11/dht11.yaml",
+   "kind": "sensor",
+   "links": {
+    "zephyr": "dts/bindings/sensor/aosong,dht.yaml"
+   },
+   "name": "DHT11 temperature + humidity sensor",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "dts/bindings/sensor/aosong,dht.yaml"
+     },
+     "name": "DHT11 temperature + humidity sensor",
+     "zephyr": {
+      "arch": null,
+      "flash": null,
+      "ram": null,
+      "supported": []
+     }
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "sensors/generic/hall_sensor_module/hall_sensor_module.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "Hall-effect magnetic sensor module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "a3144"
+     },
+     "links": {},
+     "name": "Hall-effect magnetic sensor module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "sensors/generic/hc_sr04/hc_sr04.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "HC-SR04 ultrasonic distance sensor module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "HC-SR04 ultrasonic distance sensor module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "sensors/generic/ina219_module/ina219_module.yaml",
+   "kind": "sensor",
+   "links": {
+    "zephyr": "dts/bindings/sensor/ti,ina219.yaml"
+   },
+   "name": "INA219 current/power monitor module (CJMCU-219)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "dts/bindings/sensor/ti,ina219.yaml"
+     },
+     "name": "INA219 current/power monitor module (CJMCU-219)",
+     "zephyr": {
+      "arch": null,
+      "flash": null,
+      "ram": null,
+      "supported": []
+     }
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "sensors/generic/ir_38khz_module/ir_38khz_module.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "38 kHz IR receiver + transmitter module kit (HALJIA)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "38 kHz IR receiver + transmitter module kit (HALJIA)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 3,
+   "id": "sensors/generic/ld1040_radar/ld1040_radar.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "LD1040 10 GHz mmWave radar motion sensor module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 3,
+     "links": {},
+     "name": "LD1040 10 GHz mmWave radar motion sensor module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "sensors/generic/mpu6050_module/mpu6050_module.yaml",
+   "kind": "sensor",
+   "links": {
+    "zephyr": "dts/bindings/sensor/invensense,mpu6050.yaml"
+   },
+   "name": "MPU-6050 gyro + accelerometer module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "dts/bindings/sensor/invensense,mpu6050.yaml"
+     },
+     "name": "MPU-6050 gyro + accelerometer module",
+     "zephyr": {
+      "arch": null,
+      "flash": null,
+      "ram": null,
+      "supported": []
+     }
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 5,
+   "id": "sensors/generic/pir_motion_module/pir_motion_module.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "PIR motion sensor module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 5,
+     "links": {},
+     "name": "PIR motion sensor module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 5,
+   "id": "sensors/generic/rcwl_0516/rcwl_0516.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "RCWL-0516 microwave radar motion sensor module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 5,
+     "links": {},
+     "name": "RCWL-0516 microwave radar motion sensor module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "sensors/generic/sound_sensor_module/sound_sensor_module.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "Microphone / sound detection sensor module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Microphone / sound detection sensor module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "sensors/generic/water_level_module/water_level_module.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "Water-level sensor module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Water-level sensor module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
    "id": "sensors/osram/sfh_203_fa/sfh_203_fa.yaml",
    "kind": "sensor",
    "links": {},
@@ -2306,6 +3624,26 @@
      "count": 1,
      "links": {},
      "name": "Raspberry Pi NoIR Camera Module (Zero form factor)"
+    }
+   ],
+   "vendor": "raspberrypi"
+  },
+  {
+   "count": 1,
+   "id": "sensors/raspberrypi/pi_camera_module/pi_camera_module.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "Raspberry Pi camera module clone (AZDelivery)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "ov5647"
+     },
+     "links": {},
+     "name": "Raspberry Pi camera module clone (AZDelivery)"
     }
    ],
    "vendor": "raspberrypi"
@@ -2365,6 +3703,31 @@
    "vendor": "sharp"
   },
   {
+   "count": 1,
+   "id": "misc/adafruit/7seg_backpack/7seg_backpack.yaml",
+   "kind": "misc",
+   "links": {
+    "zephyr": "boards/shields/adafruit_ht16k33/adafruit_ht16k33.overlay"
+   },
+   "name": "Adafruit 4-digit 7-segment LED display + I2C backpack (green)",
+   "notes": null,
+   "urls": [
+    "https://www.adafruit.com/product/878",
+    "https://www.adafruit.com/product/879"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/shields/adafruit_ht16k33/adafruit_ht16k33.overlay"
+     },
+     "name": "Adafruit 4-digit 7-segment LED display + I2C backpack (green)",
+     "zephyr": {}
+    }
+   ],
+   "vendor": "adafruit"
+  },
+  {
    "count": 5,
    "id": "misc/adafruit/dc_barrel_jack_adapters/dc_barrel_jack_adapters.yaml",
    "kind": "misc",
@@ -2420,6 +3783,266 @@
   },
   {
    "count": 1,
+   "id": "misc/arduino/modulino_buttons/modulino_buttons.yaml",
+   "kind": "misc",
+   "links": {
+    "zephyr": "boards/shields/arduino_modulino_buttons/arduino_modulino_buttons.overlay"
+   },
+   "name": "Arduino Modulino Buttons (ABX00110, Qwiic)",
+   "notes": null,
+   "urls": [
+    "https://docs.arduino.cc/hardware/modulino-buttons"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/shields/arduino_modulino_buttons/arduino_modulino_buttons.overlay"
+     },
+     "name": "Arduino Modulino Buttons (ABX00110, Qwiic)",
+     "zephyr": {}
+    }
+   ],
+   "vendor": "arduino"
+  },
+  {
+   "count": 1,
+   "id": "misc/arduino/modulino_buzzer/modulino_buzzer.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Arduino Modulino Buzzer (ABX00108, Qwiic)",
+   "notes": null,
+   "urls": [
+    "https://docs.arduino.cc/hardware/modulino-buzzer"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Arduino Modulino Buzzer (ABX00108, Qwiic)"
+    }
+   ],
+   "vendor": "arduino"
+  },
+  {
+   "count": 1,
+   "id": "misc/arduino/modulino_knob/modulino_knob.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Arduino Modulino Knob (ABX00107, Qwiic rotary encoder)",
+   "notes": null,
+   "urls": [
+    "https://docs.arduino.cc/hardware/modulino-knob"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Arduino Modulino Knob (ABX00107, Qwiic rotary encoder)"
+    }
+   ],
+   "vendor": "arduino"
+  },
+  {
+   "count": 2,
+   "id": "misc/azdelivery/esp_01s/esp_01s.yaml",
+   "kind": "misc",
+   "links": {
+    "zephyr": "boards/shields/esp_8266/esp_8266.overlay"
+   },
+   "name": "AZDelivery ESP8266 ESP-01S WiFi module (with adapter)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "explicit": {
+      "soc": "esp8266"
+     },
+     "links": {
+      "zephyr": "boards/shields/esp_8266/esp_8266.overlay"
+     },
+     "name": "AZDelivery ESP8266 ESP-01S WiFi module (with adapter)",
+     "zephyr": {}
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 1,
+   "id": "misc/azdelivery/ft232_usb_ttl_rs485/ft232_usb_ttl_rs485.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "AZDelivery FT232 USB-to-TTL/RS485 adapter",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "AZDelivery FT232 USB-to-TTL/RS485 adapter"
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 1,
+   "id": "misc/azdelivery/ft232rl_usb_ttl/ft232rl_usb_ttl.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "AZDelivery FT232RL USB-to-TTL serial adapter (3.3/5V)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "AZDelivery FT232RL USB-to-TTL serial adapter (3.3/5V)"
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 3,
+   "id": "misc/azdelivery/ky012_buzzer/ky012_buzzer.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "KY-012 active piezo buzzer module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 3,
+     "links": {},
+     "name": "KY-012 active piezo buzzer module"
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 3,
+   "id": "misc/azdelivery/oled_091/oled_091.yaml",
+   "kind": "misc",
+   "links": {
+    "zephyr": "boards/shields/ssd1306/ssd1306_128x32.overlay"
+   },
+   "name": "AZDelivery 0.91\" OLED 128x32 I2C (SSD1306)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 3,
+     "links": {
+      "zephyr": "boards/shields/ssd1306/ssd1306_128x32.overlay"
+     },
+     "name": "AZDelivery 0.91\" OLED 128x32 I2C (SSD1306)",
+     "zephyr": {}
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 2,
+   "id": "misc/azdelivery/oled_096/oled_096.yaml",
+   "kind": "misc",
+   "links": {
+    "zephyr": "boards/shields/ssd1306/ssd1306_128x64.overlay"
+   },
+   "name": "AZDelivery 0.96\" OLED 128x64 I2C (SSD1306)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "links": {
+      "zephyr": "boards/shields/ssd1306/ssd1306_128x64.overlay"
+     },
+     "name": "AZDelivery 0.96\" OLED 128x64 I2C (SSD1306)",
+     "zephyr": {}
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 3,
+   "id": "misc/azdelivery/oled_13/oled_13.yaml",
+   "kind": "misc",
+   "links": {
+    "zephyr": "boards/shields/ssd1306/ssd1306_128x64.overlay"
+   },
+   "name": "AZDelivery 1.3\" OLED 128x64 I2C (SSD1306)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 3,
+     "links": {
+      "zephyr": "boards/shields/ssd1306/ssd1306_128x64.overlay"
+     },
+     "name": "AZDelivery 1.3\" OLED 128x64 I2C (SSD1306)",
+     "zephyr": {}
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 3,
+   "id": "misc/azdelivery/txs0108e/txs0108e.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "TXS0108E 8-channel logic level converter module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 3,
+     "links": {},
+     "name": "TXS0108E 8-channel logic level converter module"
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 1,
+   "id": "misc/azdelivery/w5500_module/w5500_module.yaml",
+   "kind": "misc",
+   "links": {
+    "zephyr": "boards/shields/arceli_eth_w5500/arceli_eth_w5500.overlay"
+   },
+   "name": "AZDelivery W5500 Ethernet network module (SPI)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/shields/arceli_eth_w5500/arceli_eth_w5500.overlay"
+     },
+     "name": "AZDelivery W5500 Ethernet network module (SPI)",
+     "zephyr": {}
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 1,
+   "id": "misc/azdelivery/ws2812b_ring/ws2812b_ring.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "AZDelivery WS2812B 12-LED ring (38 mm)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "AZDelivery WS2812B 12-LED ring (38 mm)"
+    }
+   ],
+   "vendor": "azdelivery"
+  },
+  {
+   "count": 1,
    "id": "misc/berrybase/step_down_psu_5a/step_down_psu_5a.yaml",
    "kind": "misc",
    "links": {},
@@ -2437,6 +4060,302 @@
   },
   {
    "count": 1,
+   "id": "misc/geekworm/x630_hdmi_csi/x630_hdmi_csi.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Geekworm X630 HDMI-to-CSI-2 capture module (TC358743)",
+   "notes": null,
+   "urls": [
+    "https://wiki.geekworm.com/X630"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Geekworm X630 HDMI-to-CSI-2 capture module (TC358743)"
+    }
+   ],
+   "vendor": "geekworm"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/active_buzzer_module/active_buzzer_module.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Active buzzer module (PC/auto)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Active buzzer module (PC/auto)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 5,
+   "id": "misc/generic/ams1117_module/ams1117_module.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "AMS1117 3.3 V step-down LDO power module (PEMENOL)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 5,
+     "links": {},
+     "name": "AMS1117 3.3 V step-down LDO power module (PEMENOL)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 6,
+   "id": "misc/generic/drv8825/drv8825.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "DRV8825 stepper motor driver module (with heatsink)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 6,
+     "links": {},
+     "name": "DRV8825 stepper motor driver module (with heatsink)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/ds1307_rtc/ds1307_rtc.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "DS1307 RTC module (Tiny RTC, I2C + battery holder)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "DS1307 RTC module (Tiny RTC, I2C + battery holder)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 5,
+   "id": "misc/generic/ec11_encoder_module/ec11_encoder_module.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "EC11 rotary encoder module set (WayinTop)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 5,
+     "links": {},
+     "name": "EC11 rotary encoder module set (WayinTop)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 2,
+   "id": "misc/generic/joystick_5d_module/joystick_5d_module.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "5-way navigation joystick button module (ANGEEK)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "5-way navigation joystick button module (ANGEEK)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/jtag_swd_adapter/jtag_swd_adapter.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "JTAG-to-SWD adapter PCB (20-pin to 10-pin, DollaTek)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "JTAG-to-SWD adapter PCB (20-pin to 10-pin, DollaTek)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/ky040_encoder/ky040_encoder.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "KY-040 rotary encoder module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "KY-040 rotary encoder module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/lipo_voltage_buzzer/lipo_voltage_buzzer.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "LiPo voltage checker buzzer module (1S-8S)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "LiPo voltage checker buzzer module (1S-8S)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 2,
+   "id": "misc/generic/mb102_psu/mb102_psu.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "MB102 breadboard power supply module 3.3/5 V",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "MB102 breadboard power supply module 3.3/5 V"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 10,
+   "id": "misc/generic/microusb_dip_adapters/microusb_dip_adapters.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Micro-USB to DIP 5-pin adapter boards (WayinTop)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 10,
+     "links": {},
+     "name": "Micro-USB to DIP 5-pin adapter boards (WayinTop)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 2,
+   "id": "misc/generic/mosfet_trigger_module/mosfet_trigger_module.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "MOSFET trigger switch driver module 15 A (Milageto)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "MOSFET trigger switch driver module 15 A (Milageto)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/pca9685/pca9685.yaml",
+   "kind": "misc",
+   "links": {
+    "zephyr": "boards/shields/adafruit_pca9685/adafruit_pca9685.overlay"
+   },
+   "name": "PCA9685 16-channel 12-bit PWM servo driver module (I2C)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/shields/adafruit_pca9685/adafruit_pca9685.overlay"
+     },
+     "name": "PCA9685 16-channel 12-bit PWM servo driver module (I2C)",
+     "zephyr": {}
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 2,
+   "id": "misc/generic/pcf8574/pcf8574.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "PCF8574 I2C GPIO expander module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "PCF8574 I2C GPIO expander module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/pd_decoy_trigger/pd_decoy_trigger.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "PD/QC/AFC fast-charge decoy trigger module (DollaTek)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "PD/QC/AFC fast-charge decoy trigger module (DollaTek)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/pl2303_usb_ttl/pl2303_usb_ttl.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "PL2303HX USB-to-TTL UART cable module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "PL2303HX USB-to-TTL UART cable module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
    "id": "misc/generic/red_laser_module/red_laser_module.yaml",
    "kind": "misc",
    "links": {},
@@ -2448,6 +4367,210 @@
      "count": 1,
      "links": {},
      "name": "Red laser module 5mW"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/relay_module_2ch/relay_module_2ch.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "2-channel 5 V relay module (Arduino)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "2-channel 5 V relay module (Arduino)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/relay_module_8ch/relay_module_8ch.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "8-channel 5 V relay module (Arduino)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "8-channel 5 V relay module (Arduino)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/rs232_rs485/rs232_rs485.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "RS232-to-RS485/RS422 converter module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "RS232-to-RS485/RS422 converter module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 5,
+   "id": "misc/generic/rs485_module/rs485_module.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "TTL-to-RS485 converter module (JZK)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 5,
+     "links": {},
+     "name": "TTL-to-RS485 converter module (JZK)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 2,
+   "id": "misc/generic/sn65hvd230_can/sn65hvd230_can.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "SN65HVD230 CAN-bus transceiver module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "SN65HVD230 CAN-bus transceiver module"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 3,
+   "id": "misc/generic/step_down_buck_module/step_down_buck_module.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "PEMENOL DC-DC step-down buck module (9/12/24V to 5V)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 3,
+     "links": {},
+     "name": "PEMENOL DC-DC step-down buck module (9/12/24V to 5V)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/tb6612fng/tb6612fng.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "TB6612FNG dual DC motor driver module (iHaospace)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "TB6612FNG dual DC motor driver module (iHaospace)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/tft_24_ili9341/tft_24_ili9341.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "DollaTek 2.4\" TFT SPI display module (ILI9341)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "DollaTek 2.4\" TFT SPI display module (ILI9341)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/tmc2209/tmc2209.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "TMC2209 stepper motor driver module (WANGCL)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "TMC2209 stepper motor driver module (WANGCL)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 2,
+   "id": "misc/generic/usb_c_pd_trigger/usb_c_pd_trigger.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "USB-C PD 2.0/3.0 trigger/power module (SNOWINSPRING)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "USB-C PD 2.0/3.0 trigger/power module (SNOWINSPRING)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/usb_isolator_module/usb_isolator_module.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "USB isolator module (ADuM3160/4160, ICQUANZX)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "USB isolator module (ADuM3160/4160, ICQUANZX)"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/usb_isolator_repeater/usb_isolator_repeater.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "USB 2.0 isolator repeater module (3 kV)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "USB 2.0 isolator repeater module (3 kV)"
     }
    ],
    "vendor": "generic"
@@ -2515,6 +4638,25 @@
     }
    ],
    "vendor": "mikroe"
+  },
+  {
+   "count": 4,
+   "id": "misc/minew/ms88sf2/ms88sf2.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Minew MS88SF2 Bluetooth LE module",
+   "notes": null,
+   "urls": [
+    "https://www.minew.com/products/ms88sf2"
+   ],
+   "variants": [
+    {
+     "count": 4,
+     "links": {},
+     "name": "Minew MS88SF2 Bluetooth LE module"
+    }
+   ],
+   "vendor": "minew"
   },
   {
    "count": 1,
@@ -2586,6 +4728,23 @@
   },
   {
    "count": 2,
+   "id": "misc/pololu/drv8801/drv8801.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Pololu DRV8801 brushed DC motor driver",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "Pololu DRV8801 brushed DC motor driver"
+    }
+   ],
+   "vendor": "pololu"
+  },
+  {
+   "count": 2,
    "id": "misc/pololu/drv8833_carrier/drv8833_carrier.yaml",
    "kind": "misc",
    "links": {},
@@ -2637,6 +4796,40 @@
     }
    ],
    "vendor": "pololu"
+  },
+  {
+   "count": 1,
+   "id": "misc/sainsmart/lcd_2004_i2c/lcd_2004_i2c.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "SainSmart 2004 20x4 character LCD + I2C backpack",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "SainSmart 2004 20x4 character LCD + I2C backpack"
+    }
+   ],
+   "vendor": "sainsmart"
+  },
+  {
+   "count": 2,
+   "id": "misc/sainsmart/nrf24l01/nrf24l01.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "NRF24L01+ 2.4 GHz wireless transceiver module (SainSmart)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "NRF24L01+ 2.4 GHz wireless transceiver module (SainSmart)"
+    }
+   ],
+   "vendor": "sainsmart"
   },
   {
    "count": 1,
@@ -2708,6 +4901,42 @@
     }
    ],
    "vendor": "sparkfun"
+  },
+  {
+   "count": 1,
+   "id": "misc/waveshare/epaper_213_flexible/epaper_213_flexible.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Waveshare 2.13\" flexible e-paper raw panel (212x104)",
+   "notes": null,
+   "urls": [
+    "https://www.waveshare.com/wiki/2.13inch_e-Paper_(Flexible)"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Waveshare 2.13\" flexible e-paper raw panel (212x104)"
+    }
+   ],
+   "vendor": "waveshare"
+  },
+  {
+   "count": 2,
+   "id": "misc/waveshare/rs485_isolated/rs485_isolated.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Waveshare TTL-to-RS485 isolated converter module",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "Waveshare TTL-to-RS485 isolated converter module"
+    }
+   ],
+   "vendor": "waveshare"
   }
  ],
  "features": [
@@ -2750,7 +4979,9 @@
   "pwm",
   "qspi",
   "retained_mem",
+  "rtc",
   "sdhc",
+  "serial",
   "spi",
   "uart",
   "usb_device",

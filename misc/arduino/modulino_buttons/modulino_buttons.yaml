@@ -1,0 +1,9 @@
+census:
+  type: misc
+  full_name: Arduino Modulino Buttons (ABX00110, Qwiic)
+  # Qwiic/I2C Modulino family
+  count: 1
+  zephyr: boards/shields/arduino_modulino_buttons/arduino_modulino_buttons.overlay
+  urls:
+    - https://docs.arduino.cc/hardware/modulino-buttons
+# purchased: 2026-08-23 303-7474034-7665925

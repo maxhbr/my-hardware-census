@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: USB isolator module (ADuM3160/4160, ICQUANZX)
+  # ADuM-based USB isolator
+  count: 1
+# purchased: 2021-05-19 304-6247710-5353150

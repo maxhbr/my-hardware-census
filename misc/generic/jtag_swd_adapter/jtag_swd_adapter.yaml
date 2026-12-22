@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: JTAG-to-SWD adapter PCB (20-pin to 10-pin, DollaTek)
+  # passive adapter PCB 2.54mm->2.0/1.27mm
+  count: 1
+# purchased: 2021-04-09 304-3672644-4549935

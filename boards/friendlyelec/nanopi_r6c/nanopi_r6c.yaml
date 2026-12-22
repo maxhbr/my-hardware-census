@@ -1,0 +1,10 @@
+# RK3588S SBC, metal case
+# purchased: 2023-11-18 Amazon 305-7595380-3930720
+census:
+  type: board
+  full_name: FriendlyElec NanoPi R6C (RK3588S SBC, metal case)
+  soc: rk3588s
+  urls:
+    - http://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6C
+  linux: arch/arm64/boot/dts/rockchip/rk3588s-nanopi-r6c.dts
+  count: 1

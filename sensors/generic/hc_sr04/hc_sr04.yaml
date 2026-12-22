@@ -1,0 +1,5 @@
+census:
+  type: sensor
+  full_name: HC-SR04 ultrasonic distance sensor module
+  count: 1
+# purchased: 2014-03-02 028-4237291-0915508

@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: DollaTek 2.4" TFT SPI display module (ILI9341)
+  # 240x320 SPI
+  count: 1
+# purchased: 2021-03-02 303-7039685-5581926

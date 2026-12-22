@@ -1,0 +1,10 @@
+census:
+  type: misc
+  full_name: Adafruit 4-digit 7-segment LED display + I2C backpack (green)
+  # HT16K33-based
+  count: 1
+  zephyr: boards/shields/adafruit_ht16k33/adafruit_ht16k33.overlay
+  urls:
+    - https://www.adafruit.com/product/878
+    - https://www.adafruit.com/product/879
+# purchased: 2014-03-25 028-5001262-9129905

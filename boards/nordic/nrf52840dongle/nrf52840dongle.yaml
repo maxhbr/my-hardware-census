@@ -1,0 +1,7 @@
+# purchased: 2021-04-05 Amazon 304-1360051-7756323
+# purchased: 2022-01-06 Amazon 306-1574802-4421946
+census:
+  type: board
+  full_name: Nordic nRF52840 Dongle
+  zephyr: boards/nordic/nrf52840dongle/nrf52840dongle_nrf52840.yaml
+  count: 3

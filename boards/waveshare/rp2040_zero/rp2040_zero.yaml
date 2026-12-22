@@ -1,0 +1,8 @@
+# IBest clone of the Waveshare RP2040-Zero; micropython has no RP2040_ZERO board in this checkout
+# purchased: 2022-08-20 Amazon 306-6636157-5597941
+census:
+  type: board
+  full_name: Waveshare RP2040-Zero (IBest clone)
+  soc: rp2040
+  zephyr: boards/waveshare/rp2040_zero/rp2040_zero.yaml
+  count: 1

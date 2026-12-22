@@ -1,0 +1,5 @@
+census:
+  type: sensor
+  full_name: Microphone / sound detection sensor module
+  count: 1
+# purchased: 2014-04-14 303-7505477-2685158

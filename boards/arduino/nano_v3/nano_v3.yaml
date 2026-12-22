@@ -1,0 +1,8 @@
+# count 2: unit 1 SainSmart clone (2014-03-24, Amazon 028-7573132-7373152), unit 2 generic clone (2014-08-17)
+# purchased: 2014-03-24 Amazon 028-7573132-7373152
+census:
+  type: board
+  full_name: SainSmart Nano V3 (Arduino Nano clone)
+  soc: atmega328p
+  riot: boards/arduino-nano/doc.md
+  count: 2

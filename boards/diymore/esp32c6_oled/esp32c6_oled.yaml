@@ -1,0 +1,7 @@
+# XIAO-style ESP32-C6 board with onboard 1.3" OLED
+# purchased: 2026-07-11 Amazon 303-0608281-0135522
+census:
+  type: board
+  full_name: diymore ESP32-C6 board with 1.3" OLED (XIAO-style)
+  soc: esp32c6
+  count: 1

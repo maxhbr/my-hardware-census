@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: PEMENOL DC-DC step-down buck module (9/12/24V to 5V)
+  # 3-pack; fixed 5V output
+  count: 3
+# purchased: 2021-03-04 302-3220080-5356349

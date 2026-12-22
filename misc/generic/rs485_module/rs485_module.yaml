@@ -1,0 +1,6 @@
+census:
+  type: misc
+  full_name: TTL-to-RS485 converter module (JZK)
+  # 5-pack; MAX485-based
+  count: 5
+# purchased: 2025-10-13 305-0707799-9205950

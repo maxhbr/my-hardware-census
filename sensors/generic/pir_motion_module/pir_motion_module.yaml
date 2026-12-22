@@ -1,0 +1,6 @@
+census:
+  type: sensor
+  full_name: PIR motion sensor module
+  count: 5
+# 5-pack; HC-SR501-style PIR
+# purchased: 2014-03-27 028-8640954-9819550

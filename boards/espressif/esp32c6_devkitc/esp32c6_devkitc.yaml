@@ -1,0 +1,8 @@
+# generic clone of the ESP32-C6-DevKitC-1 (ESP32-C6-WROOM-1, dual USB-C)
+# purchased: 2025-02-22 Amazon 305-3143175-1979545
+census:
+  type: board
+  full_name: ESP32-C6 DevKitC-style clone (WROOM-1, dual USB-C)
+  soc: esp32c6
+  zephyr: boards/espressif/esp32c6_devkitc/esp32c6_devkitc_hpcore.yaml
+  count: 1

@@ -1,0 +1,7 @@
+census:
+  type: misc
+  full_name: AZDelivery 1.3" OLED 128x64 I2C (SSD1306)
+  # 3-pack
+  count: 3
+  zephyr: boards/shields/ssd1306/ssd1306_128x64.overlay
+# purchased: 2021-05-26 304-5521274-7243512
