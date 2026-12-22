@@ -39,16 +39,39 @@ Search in this order:
    `socs`; the per-board `<board>.yaml` gives supported features, ram,
    flash, toolchains.
 2. **PlatformIO docs**: `submodules/platformio-docs/docs/hardware/boards/<platform>/<board>.md`
-3. **Internet**: vendor product page, Wikipedia, community docs — as a
+3. **MicroPython**: `submodules/micropython/ports/*/boards/` — grep for
+   name fragments in the board directories (`mpconfigboard.h`/`board.json`
+   and `pins.csv` hold the metadata). Covers hobby/vendor boards Zephyr
+   lacks.
+4. **RIOT**: `submodules/riot/boards/` — grep for name fragments in
+   `*/periph_conf.h`, `*/doc.md` and `Makefile.dep` (newer RIOT has no
+   board.h).
+5. **NuttX**: `submodules/nuttx/boards/<arch>/<family>/<board>/` — grep
+   in `scripts/*/*defconfig` and `src/` (vendor EVBs especially).
+6. **Linux**: `submodules/linux/arch/arm/boot/dts/` (vendor subdirs like
+   `st/`) and `arch/arm64/boot/dts/<vendor>/` — the board device tree.
+   Heavy fallback only, and note mainline coverage of hobby devboards is
+   sparse (mostly SoC EVBs like disco/eval boards; Nucleos are absent).
+7. **Internet**: vendor product page, Wikipedia, community docs — as a
    fallback or to confirm.
+
+If the user gives a USB VID:PID (or `lsusb` output), look it up in
+`data/usb.ids` first — it often pins down the exact board or its
+interface chip.
 
 Record the canonical links as paths relative to the respective submodule
 root, e.g.:
 
 - `zephyr: boards/st/disco_l475_iot1/disco_l475_iot1.yaml`
 - `platformio-docs: docs/hardware/boards/ststm32/disco-l475vg-iot01a.md`
+- `micropython: ports/stm32/boards/NUCLEO_F446RE/mpconfigboard.h`
+- `riot: boards/nucleo-f446re/periph_conf.h`
+- `nuttx: boards/arm/stm32f4/nucleo-f446re/src/nucleo-f446re.h`
+- `linux: arch/arm/boot/dts/st/stm32f429-disco.dts`
 
-Omit a link key if that source has no entry.
+Omit a link key if that source has no entry. Do not chase links in every
+source — the first source that identifies the board plus one confirmation
+is enough.
 
 ### 4. Create the entry
 

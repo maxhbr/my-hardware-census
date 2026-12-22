@@ -45,13 +45,24 @@ Sensors have no central registry like boards do. Search in this order:
    `st,hts221.yaml`) names the vendor and part and describes the interface.
 2. **Zephyr drivers**: `submodules/zephyr/drivers/sensor/` — confirms the
    driver and part support.
-3. **PlatformIO docs**: `submodules/platformio-docs/docs/` (rarely has
+3. **RIOT drivers**: `submodules/riot/drivers/<sensor>/` — one directory
+   per sensor (`include/<sensor>_params.h`, driver docstring). This is the
+   closest thing to a sensor registry: it confirms the interface and
+   measured quantities.
+4. **Linux devicetree bindings**:
+   `submodules/linux/Documentation/devicetree/bindings/iio/` (also
+   `.../input/`, `.../hwmon/`) — canonical compatible strings for almost
+   every sensor part. Heavy fallback only.
+5. **PlatformIO docs**: `submodules/platformio-docs/docs/` (rarely has
    sensor entries)
-4. **Internet**: vendor datasheet, product page — to confirm and to get the
+6. **Internet**: vendor datasheet, product page — to confirm and to get the
    full part name and measured quantities.
 
-Record the most useful Zephyr link as a path relative to the submodule
-root, e.g. `zephyr: dts/bindings/sensor/st,hts221.yaml`.
+Record the most useful links as paths relative to the submodule root, e.g.
+`zephyr: dts/bindings/sensor/st,hts221.yaml`,
+`riot: drivers/hts221/include/hts221_params.h`,
+`linux: Documentation/devicetree/bindings/iio/humidity/st,hts221.yaml`.
+Omit a link key if that source has no entry.
 
 ### 4. Create the entry
 
