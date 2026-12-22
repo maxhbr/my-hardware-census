@@ -45,6 +45,10 @@ Allowed link keys and their path bases (path relative to the submodule root):
 - `nuttx:` — submodules/nuttx
 - `linux:` — submodules/linux 
 
+Entries may also carry:
+
+- `urls:` — a list of relevant URLs (vendor product page, wiki, documentation) that are not covered by one of the submodule link keys above
+
 ### There should be an INBOX
 
 There is one directory ./INBOX/ that contains hints and ideas that are not yet fully understood and added to the database.

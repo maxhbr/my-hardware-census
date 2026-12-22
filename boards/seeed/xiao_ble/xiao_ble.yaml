@@ -1,6 +1,8 @@
 census:
   type: board
   full_name: XIAO BLE (Sense)
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/seeed/xiao_ble/doc/index.html
   zephyr: boards/seeed/xiao_ble/xiao_ble.yaml
   micropython: ports/nrf/boards/SEEED_XIAO_NRF52/mpconfigboard.h
   riot: boards/seeedstudio-xiao-nrf52840/doc.md
