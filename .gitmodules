@@ -1,0 +1,21 @@
+[submodule "submodules/zephyr"]
+	path = submodules/zephyr
+	url = https://github.com/zephyrproject-rtos/zephyr/
+[submodule "submodules/platformio-docs"]
+	path = submodules/platformio-docs
+	url = https://github.com/platformio/platformio-docs
+[submodule "submodules/micropython"]
+	path = submodules/micropython
+	url = https://github.com/micropython/micropython.git
+	shallow = true
+[submodule "submodules/riot"]
+	path = submodules/riot
+	url = https://github.com/RIOT-OS/RIOT.git
+	shallow = true
+[submodule "submodules/nuttx"]
+	path = submodules/nuttx
+	url = https://github.com/apache/nuttx.git
+	shallow = true
+[submodule "submodules/linux"]
+	path = submodules/linux
+	url = https://github.com/torvalds/linux.git
