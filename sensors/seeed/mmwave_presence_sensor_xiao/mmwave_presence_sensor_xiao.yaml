@@ -1,0 +1,4 @@
+census:
+  type: sensor
+  full_name: Seeed 24GHz mmWave Human Static Presence Sensor for XIAO (SKU 101010001)
+  count: 1

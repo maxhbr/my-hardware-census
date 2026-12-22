@@ -1,0 +1,11 @@
+census:
+  type: board
+  full_name: Seeeduino XIAO
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/seeed/seeeduino_xiao/doc/index.html
+  zephyr: boards/seeed/seeeduino_xiao/seeeduino_xiao.yaml
+  micropython: ports/samd/boards/SEEED_XIAO_SAMD21/mpconfigboard.h
+  riot: boards/seeeduino_xiao/doc.md
+  nuttx: boards/arm/samd2l2/xiao-seeeduino
+  platformio-docs: docs/hardware/boards/atmelsam/seeed-xiao.md
+  count: 3

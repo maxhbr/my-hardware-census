@@ -1,0 +1,10 @@
+census:
+  type: shield
+  full_name: reel board link board BASE
+  # Expansion/adapter board for the PHYTEC reel board (passive, NOTM.2
+  # connector). Not a shield in Zephyr; documented in the reel board docs.
+  # Zephyr only has the related link_board_eth shield
+  # (boards/shields/link_board_eth/).
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/phytec/reel_board/doc/index.html
+  count: 1

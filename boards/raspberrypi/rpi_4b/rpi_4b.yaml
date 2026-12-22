@@ -1,0 +1,9 @@
+census:
+  type: board
+  full_name: Raspberry Pi 4 Model B (4GB)
+  soc: bcm2711
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/raspberrypi/rpi_4b/doc/index.html
+  zephyr: boards/raspberrypi/rpi_4b/rpi_4b.yaml
+  linux: arch/arm/boot/dts/broadcom/bcm2711-rpi-4-b.dts
+  count: 1

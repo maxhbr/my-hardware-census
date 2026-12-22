@@ -1,0 +1,5 @@
+census:
+  type: misc
+  full_name: Adafruit HUZZAH ESP8266 WiFi breakout
+  soc: esp8266
+  count: 1

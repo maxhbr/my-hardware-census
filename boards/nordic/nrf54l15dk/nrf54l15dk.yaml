@@ -1,0 +1,8 @@
+census:
+  type: board
+  full_name: nRF54L15 DK
+  zephyr: boards/nordic/nrf54l15dk/nrf54l15dk_nrf54l15_cpuapp.yaml
+  riot: boards/nrf54l15dk/doc.md
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/nordic/nrf54l15dk/doc/index.html
+  count: 2

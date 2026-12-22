@@ -1,0 +1,8 @@
+# Zephyr supports the base XIAO MG24; the Sense variant (IMU+mic) has no dedicated yaml.
+census:
+  type: board
+  full_name: XIAO MG24 Sense
+  zephyr: boards/seeed/xiao_mg24/xiao_mg24.yaml
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/seeed/xiao_mg24/doc/index.html
+  count: 1

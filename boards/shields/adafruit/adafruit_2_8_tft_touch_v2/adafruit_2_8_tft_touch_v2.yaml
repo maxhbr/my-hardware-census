@@ -1,0 +1,7 @@
+census:
+  type: shield
+  full_name: Adafruit 2.8" TFT Touch Shield for Arduino v2
+  zephyr: boards/shields/adafruit_2_8_tft_touch_v2/adafruit_2_8_tft_touch_v2.overlay
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/shields/adafruit_2_8_tft_touch_v2/doc/index.html
+  count: 2

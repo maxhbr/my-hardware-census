@@ -1,0 +1,11 @@
+census:
+  type: board
+  full_name: Seeed Studio XIAO ESP32-C6
+  zephyr: boards/seeed/xiao_esp32c6/xiao_esp32c6_hpcore.yaml
+  micropython: ports/esp32/boards/SEEED_XIAO_ESP32C6/mpconfigboard.h
+  riot: boards/seeedstudio-xiao-esp32c6/doc.md
+  nuttx: boards/risc-v/esp32c6/esp32c6-xiao
+  platformio-docs: docs/hardware/boards/espressif32/seeed-xiao-esp32c6.md
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/seeed/xiao_esp32c6/doc/index.html
+  count: 3

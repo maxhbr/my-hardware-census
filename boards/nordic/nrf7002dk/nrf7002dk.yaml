@@ -1,0 +1,7 @@
+census:
+  type: board
+  full_name: nRF7002 DK
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/nordic/nrf7002dk/doc/index.html
+  zephyr: boards/nordic/nrf7002dk/nrf7002dk_nrf5340_cpuapp.yaml
+  count: 1

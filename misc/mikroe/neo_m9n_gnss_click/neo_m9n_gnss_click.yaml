@@ -1,0 +1,5 @@
+census:
+  type: misc
+  full_name: Mikroe u-blox NEO-M9N GNSS click (mikroBUS)
+  soc: NEO-M9N
+  count: 1

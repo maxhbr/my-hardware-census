@@ -1,0 +1,8 @@
+census:
+  type: shield
+  full_name: Mikroe Click shield for Arduino (MIKROE-3238, 2x mikroBUS sockets)
+  zephyr: boards/shields/arduino_uno_click/arduino_uno_click.overlay
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/shields/arduino_uno_click/doc/index.html
+    - https://www.mikroe.com/arduino-uno-click-shield
+  count: 2

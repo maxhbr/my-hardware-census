@@ -1,0 +1,8 @@
+census:
+  type: board
+  full_name: STM32H7B3I-DK
+  zephyr: boards/st/stm32h7b3i_dk/stm32h7b3i_dk.yaml
+  micropython: ports/stm32/boards/STM32H7B3I_DK/mpconfigboard.h
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/st/stm32h7b3i_dk/doc/index.html
+  count: 1

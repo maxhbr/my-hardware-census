@@ -1,0 +1,8 @@
+census:
+  type: board
+  full_name: M5Stamp C3U
+  # Mouser order 28499652, M5Stack SKU K056; the Mouser item title is
+  # truncated ("M5Stack added a new ...") — identified as the Stamp C3U
+  # by SKU, price (EUR 6.23) and category (wireless dev board)
+  soc: esp32c3
+  count: 2

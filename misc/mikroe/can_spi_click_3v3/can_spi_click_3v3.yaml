@@ -1,0 +1,8 @@
+census:
+  type: misc
+  full_name: Mikroe CAN-SPI click 3.3V (mikroBUS)
+  soc: mcp2515
+  zephyr: boards/shields/mikroe_mcp251x_click/mikroe_can_spi_click.overlay
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/shields/mikroe_mcp251x_click/doc/index.html
+  count: 1

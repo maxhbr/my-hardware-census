@@ -1,0 +1,9 @@
+census:
+  type: board
+  full_name: Adafruit Trinket M0
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/adafruit/trinket_m0/doc/index.html
+  zephyr: boards/adafruit/trinket_m0/adafruit_trinket_m0.yaml
+  micropython: ports/samd/boards/ADAFRUIT_TRINKET_M0/mpconfigboard.h
+  platformio-docs: docs/hardware/boards/atmelsam/adafruit-trinket-m0.md
+  count: 1

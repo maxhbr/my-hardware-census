@@ -1,0 +1,9 @@
+census:
+  type: board
+  full_name: Adafruit Feather STM32F405 Express
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/adafruit/feather_stm32f405/doc/index.html
+  zephyr: boards/adafruit/feather_stm32f405/adafruit_feather_stm32f405.yaml
+  micropython: ports/stm32/boards/ADAFRUIT_F405_EXPRESS/mpconfigboard.h
+  platformio-docs: docs/hardware/boards/ststm32/adafruit-feather-f405.md
+  count: 2

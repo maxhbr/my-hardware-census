@@ -1,0 +1,9 @@
+census:
+  type: board
+  full_name: WIZnet W5500-EVB-Pico
+  zephyr: boards/wiznet/w5500_evb_pico/w5500_evb_pico.yaml
+  micropython: ports/rp2/boards/W5500_EVB_PICO/mpconfigboard.h
+  nuttx: boards/arm/rp2040/w5500-evb-pico
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/wiznet/w5500_evb_pico/doc/index.html
+  count: 1

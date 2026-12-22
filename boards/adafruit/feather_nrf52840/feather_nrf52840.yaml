@@ -1,0 +1,9 @@
+census:
+  type: board
+  full_name: Adafruit Feather nRF52840 Express
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/adafruit/feather_nrf52840/doc/index.html
+  zephyr: boards/adafruit/feather_nrf52840/adafruit_feather_nrf52840.yaml
+  riot: boards/adafruit-feather-nrf52840-express/doc.md
+  platformio-docs: docs/hardware/boards/nordicnrf52/adafruit-feather-nrf52840.md
+  count: 1

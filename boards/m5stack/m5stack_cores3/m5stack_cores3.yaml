@@ -1,0 +1,8 @@
+census:
+  type: board
+  full_name: M5Stack CoreS3
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/m5stack/m5stack_cores3/doc/index.html
+  zephyr: boards/m5stack/m5stack_cores3/m5stack_cores3_procpu.yaml
+  platformio-docs: docs/hardware/boards/espressif32/m5stack-cores3.md
+  count: 1

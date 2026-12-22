@@ -1,0 +1,9 @@
+census:
+  type: board
+  full_name: Seeed Studio XIAO RP2350
+  zephyr: boards/seeed/xiao_rp2350/xiao_rp2350_rp2350a_m33_0.yaml
+  micropython: ports/rp2/boards/SEEED_XIAO_RP2350/mpconfigboard.h
+  nuttx: boards/arm/rp23xx/xiao-rp2350
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/seeed/xiao_rp2350/doc/index.html
+  count: 1

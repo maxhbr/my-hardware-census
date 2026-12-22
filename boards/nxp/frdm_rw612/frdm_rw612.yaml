@@ -1,0 +1,7 @@
+census:
+  type: board
+  full_name: NXP FRDM-RW612
+  zephyr: boards/nxp/frdm_rw612/frdm_rw612.yaml
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/nxp/frdm_rw612/doc/index.html
+  count: 1

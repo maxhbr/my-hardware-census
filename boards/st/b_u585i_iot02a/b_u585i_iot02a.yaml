@@ -1,0 +1,11 @@
+census:
+  type: board
+  full_name: B-U585I-IOT02A Discovery kit
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/st/b_u585i_iot02a/doc/index.html
+  # this Zephyr revision carries no per-board .yaml, only board.yml
+  zephyr: boards/st/b_u585i_iot02a/board.yml
+  riot: boards/b-u585i-iot02a/doc.md
+  nuttx: boards/arm/stm32u5/b-u585i-iot02a
+  platformio-docs: docs/hardware/boards/ststm32/disco-b-u585i-iot02a.md
+  count: 1

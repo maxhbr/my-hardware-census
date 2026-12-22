@@ -1,0 +1,5 @@
+census:
+  type: misc
+  full_name: Pololu DRV8833 dual motor driver breakout carrier
+  soc: drv8833
+  count: 2

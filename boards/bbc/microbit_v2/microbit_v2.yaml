@@ -1,0 +1,9 @@
+census:
+  type: board
+  full_name: BBC micro:bit V2
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/bbc/microbit_v2/doc/index.html
+  zephyr: boards/bbc/microbit_v2/bbc_microbit_v2.yaml
+  riot: boards/microbit-v2/doc.md
+  platformio-docs: docs/hardware/boards/nordicnrf52/bbcmicrobit-v2.md
+  count: 1

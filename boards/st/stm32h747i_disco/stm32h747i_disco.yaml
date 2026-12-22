@@ -1,0 +1,10 @@
+census:
+  type: board
+  full_name: STM32H747I-DISCO
+  zephyr: boards/st/stm32h747i_disco/stm32h747i_disco_stm32h747xx_m7.yaml
+  micropython: ports/stm32/boards/STM32H747I_DISCO/mpconfigboard.h
+  nuttx: boards/arm/stm32h7/stm32h747i-disco
+  platformio-docs: docs/hardware/boards/ststm32/disco-h747xi.md
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/st/stm32h747i_disco/doc/index.html
+  count: 1

@@ -1,0 +1,5 @@
+census:
+  type: shield
+  full_name: Adafruit WINC1500 WiFi Shield (Arduino)
+  soc: atwinc1500
+  count: 1

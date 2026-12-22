@@ -1,6 +1,1162 @@
 {
  "entries": [
   {
+   "count": 1,
+   "id": "boards/adafruit/feather_nrf52840/feather_nrf52840.yaml",
+   "kind": "board",
+   "links": {
+    "platformio-docs": "docs/hardware/boards/nordicnrf52/adafruit-feather-nrf52840.md",
+    "riot": "boards/adafruit-feather-nrf52840-express/doc.md",
+    "zephyr": "boards/adafruit/feather_nrf52840/adafruit_feather_nrf52840.yaml"
+   },
+   "name": "Adafruit Feather nRF52840 Express",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/adafruit/feather_nrf52840/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "platformio-docs": "docs/hardware/boards/nordicnrf52/adafruit-feather-nrf52840.md",
+      "riot": "boards/adafruit-feather-nrf52840-express/doc.md",
+      "zephyr": "boards/adafruit/feather_nrf52840/adafruit_feather_nrf52840.yaml"
+     },
+     "name": "Adafruit Feather nRF52840 Express",
+     "zephyr": {
+      "arch": "arm",
+      "flash": null,
+      "full_name": "Feather nRF52840 (Express, Sense)",
+      "ram": null,
+      "socs": [
+       "nrf52840"
+      ],
+      "supported": [
+       "adc",
+       "usbd",
+       "bluetooth",
+       "watchdog",
+       "counter",
+       "feather_serial",
+       "feather_i2c",
+       "feather_spi"
+      ]
+     }
+    }
+   ],
+   "vendor": "adafruit"
+  },
+  {
+   "count": 2,
+   "id": "boards/adafruit/feather_stm32f405/feather_stm32f405.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/stm32/boards/ADAFRUIT_F405_EXPRESS/mpconfigboard.h",
+    "platformio-docs": "docs/hardware/boards/ststm32/adafruit-feather-f405.md",
+    "zephyr": "boards/adafruit/feather_stm32f405/adafruit_feather_stm32f405.yaml"
+   },
+   "name": "Adafruit Feather STM32F405 Express",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/adafruit/feather_stm32f405/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 2,
+     "links": {
+      "micropython": "ports/stm32/boards/ADAFRUIT_F405_EXPRESS/mpconfigboard.h",
+      "platformio-docs": "docs/hardware/boards/ststm32/adafruit-feather-f405.md",
+      "zephyr": "boards/adafruit/feather_stm32f405/adafruit_feather_stm32f405.yaml"
+     },
+     "name": "Adafruit Feather STM32F405 Express",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1024,
+      "full_name": "Feather STM32F405 Express",
+      "ram": 128,
+      "socs": [
+       "stm32f405xx"
+      ],
+      "supported": [
+       "i2c",
+       "spi",
+       "feather_serial",
+       "feather_i2c",
+       "feather_spi"
+      ]
+     }
+    }
+   ],
+   "vendor": "adafruit"
+  },
+  {
+   "count": 1,
+   "id": "boards/adafruit/trinket_m0/trinket_m0.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/samd/boards/ADAFRUIT_TRINKET_M0/mpconfigboard.h",
+    "platformio-docs": "docs/hardware/boards/atmelsam/adafruit-trinket-m0.md",
+    "zephyr": "boards/adafruit/trinket_m0/adafruit_trinket_m0.yaml"
+   },
+   "name": "Adafruit Trinket M0",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/adafruit/trinket_m0/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "micropython": "ports/samd/boards/ADAFRUIT_TRINKET_M0/mpconfigboard.h",
+      "platformio-docs": "docs/hardware/boards/atmelsam/adafruit-trinket-m0.md",
+      "zephyr": "boards/adafruit/trinket_m0/adafruit_trinket_m0.yaml"
+     },
+     "name": "Adafruit Trinket M0",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 256,
+      "full_name": "Trinket M0",
+      "ram": 32,
+      "socs": [
+       "samd21e18a"
+      ],
+      "supported": [
+       "adc",
+       "counter",
+       "dma",
+       "gpio",
+       "hwinfo",
+       "pwm",
+       "spi",
+       "uart",
+       "usb_device",
+       "watchdog"
+      ]
+     }
+    }
+   ],
+   "vendor": "adafruit"
+  },
+  {
+   "count": 1,
+   "id": "boards/bbc/microbit_v2/microbit_v2.yaml",
+   "kind": "board",
+   "links": {
+    "platformio-docs": "docs/hardware/boards/nordicnrf52/bbcmicrobit-v2.md",
+    "riot": "boards/microbit-v2/doc.md",
+    "zephyr": "boards/bbc/microbit_v2/bbc_microbit_v2.yaml"
+   },
+   "name": "BBC micro:bit V2",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/bbc/microbit_v2/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "platformio-docs": "docs/hardware/boards/nordicnrf52/bbcmicrobit-v2.md",
+      "riot": "boards/microbit-v2/doc.md",
+      "zephyr": "boards/bbc/microbit_v2/bbc_microbit_v2.yaml"
+     },
+     "name": "BBC micro:bit V2",
+     "zephyr": {
+      "arch": "arm",
+      "flash": null,
+      "full_name": "micro:bit V2",
+      "ram": 128,
+      "socs": [
+       "nrf52833"
+      ],
+      "supported": [
+       "bluetooth",
+       "i2c",
+       "gpio"
+      ]
+     }
+    }
+   ],
+   "vendor": "bbc"
+  },
+  {
+   "count": 1,
+   "id": "boards/beagle/beagleconnect_freedom/beagleconnect_freedom.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/beagle/beagleconnect_freedom/beagleconnect_freedom_cc1352p7_C7.yaml"
+   },
+   "name": "BeagleConnect Freedom",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/beagle/beagleconnect_freedom/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/beagle/beagleconnect_freedom/beagleconnect_freedom_cc1352p7_C7.yaml"
+     },
+     "name": "BeagleConnect Freedom",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 704,
+      "full_name": "BeagleConnect Freedom",
+      "ram": 144,
+      "socs": [
+       "cc1352p",
+       "cc1352p7"
+      ],
+      "supported": [
+       "gpio",
+       "i2c",
+       "spi",
+       "uart",
+       "hwinfo",
+       "adc",
+       "pwm",
+       "flash"
+      ]
+     }
+    }
+   ],
+   "vendor": "beagle"
+  },
+  {
+   "count": 1,
+   "id": "boards/espressif/esp32c3_devkitm/esp32c3_devkitm.yaml",
+   "kind": "board",
+   "links": {
+    "platformio-docs": "docs/hardware/boards/espressif32/esp32-c3-devkitm-1.md",
+    "riot": "boards/esp32c3-devkit/doc.md",
+    "zephyr": "boards/espressif/esp32c3_devkitm/esp32c3_devkitm.yaml"
+   },
+   "name": "ESP32-C3-DevKitM-1",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/espressif/esp32c3_devkitm/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "platformio-docs": "docs/hardware/boards/espressif32/esp32-c3-devkitm-1.md",
+      "riot": "boards/esp32c3-devkit/doc.md",
+      "zephyr": "boards/espressif/esp32c3_devkitm/esp32c3_devkitm.yaml"
+     },
+     "name": "ESP32-C3-DevKitM-1",
+     "zephyr": {
+      "arch": "riscv",
+      "flash": null,
+      "full_name": "ESP32-C3-DevKitM",
+      "ram": null,
+      "socs": [
+       "esp32c3"
+      ],
+      "supported": [
+       "adc",
+       "gpio",
+       "i2c",
+       "i2s",
+       "watchdog",
+       "uart",
+       "dma",
+       "pwm",
+       "spi",
+       "counter",
+       "entropy",
+       "crypto",
+       "retained_mem",
+       "netif:wifi"
+      ]
+     }
+    }
+   ],
+   "vendor": "espressif"
+  },
+  {
+   "count": 1,
+   "id": "boards/espressif/esp32h2_devkitm/esp32h2_devkitm.yaml",
+   "kind": "board",
+   "links": {
+    "nuttx": "boards/risc-v/esp32h2/esp32h2-devkit",
+    "platformio-docs": "docs/hardware/boards/espressif32/esp32-h2-devkitm-1.md",
+    "riot": "boards/esp32h2-devkit/doc.md",
+    "zephyr": "boards/espressif/esp32h2_devkitm/esp32h2_devkitm.yaml"
+   },
+   "name": "ESP32-H2-DevKitM-1 (N4S)",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/espressif/esp32h2_devkitm/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "nuttx": "boards/risc-v/esp32h2/esp32h2-devkit",
+      "platformio-docs": "docs/hardware/boards/espressif32/esp32-h2-devkitm-1.md",
+      "riot": "boards/esp32h2-devkit/doc.md",
+      "zephyr": "boards/espressif/esp32h2_devkitm/esp32h2_devkitm.yaml"
+     },
+     "name": "ESP32-H2-DevKitM-1 (N4S)",
+     "zephyr": {
+      "arch": "riscv",
+      "flash": null,
+      "full_name": "ESP32-H2-DevKitM",
+      "ram": null,
+      "socs": [
+       "esp32h2"
+      ],
+      "supported": [
+       "adc",
+       "gpio",
+       "watchdog",
+       "uart",
+       "dma",
+       "pwm",
+       "spi",
+       "counter",
+       "entropy",
+       "i2c",
+       "i2s",
+       "netif:openthread",
+       "crypto",
+       "retained_mem",
+       "pulse_io"
+      ]
+     }
+    }
+   ],
+   "vendor": "espressif"
+  },
+  {
+   "count": 2,
+   "id": "boards/espressif/esp32s3_box3/esp32s3_box3.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/espressif/esp32s3_box3/esp32s3_box3_procpu.yaml"
+   },
+   "name": "ESP32-S3-BOX-3",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/espressif/esp32s3_box3/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 2,
+     "links": {
+      "zephyr": "boards/espressif/esp32s3_box3/esp32s3_box3_procpu.yaml"
+     },
+     "name": "ESP32-S3-BOX-3",
+     "zephyr": {
+      "arch": "xtensa",
+      "flash": null,
+      "full_name": "ESP32-S3-BOX-3",
+      "ram": null,
+      "socs": [
+       "esp32s3"
+      ],
+      "supported": [
+       "gpio",
+       "i2c",
+       "i2s",
+       "uart",
+       "spi",
+       "watchdog",
+       "entropy",
+       "dma"
+      ]
+     }
+    }
+   ],
+   "vendor": "espressif"
+  },
+  {
+   "count": 1,
+   "id": "boards/espressif/esp32s3_devkitc/esp32s3_devkitc.yaml",
+   "kind": "board",
+   "links": {
+    "nuttx": "boards/xtensa/esp32s3/esp32s3-devkit",
+    "platformio-docs": "docs/hardware/boards/espressif32/esp32-s3-devkitc-1.md",
+    "riot": "boards/esp32s3-devkit/doc.md",
+    "zephyr": "boards/espressif/esp32s3_devkitc/esp32s3_devkitc_procpu.yaml"
+   },
+   "name": "ESP32-S3-DevKitC-1 (N32R8V)",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/espressif/esp32s3_devkitc/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "nuttx": "boards/xtensa/esp32s3/esp32s3-devkit",
+      "platformio-docs": "docs/hardware/boards/espressif32/esp32-s3-devkitc-1.md",
+      "riot": "boards/esp32s3-devkit/doc.md",
+      "zephyr": "boards/espressif/esp32s3_devkitc/esp32s3_devkitc_procpu.yaml"
+     },
+     "name": "ESP32-S3-DevKitC-1 (N32R8V)",
+     "zephyr": {
+      "arch": "xtensa",
+      "flash": null,
+      "full_name": "ESP32-S3-DevKitC",
+      "ram": null,
+      "socs": [
+       "esp32s3"
+      ],
+      "supported": [
+       "gpio",
+       "uart",
+       "i2c",
+       "i2s",
+       "spi",
+       "counter",
+       "watchdog",
+       "entropy",
+       "pwm",
+       "dma",
+       "input",
+       "video",
+       "crypto",
+       "retained_mem",
+       "netif:wifi",
+       "pulse_io",
+       "usbh",
+       "usbd"
+      ]
+     }
+    }
+   ],
+   "vendor": "espressif"
+  },
+  {
+   "count": 1,
+   "id": "boards/espressif/esp_wrover_kit/esp_wrover_kit.yaml",
+   "kind": "board",
+   "links": {
+    "nuttx": "boards/xtensa/esp32/esp32-wrover-kit",
+    "platformio-docs": "docs/hardware/boards/espressif32/esp-wrover-kit.md",
+    "riot": "boards/esp32-wrover-kit/doc.md",
+    "zephyr": "boards/espressif/esp_wrover_kit/esp_wrover_kit_procpu.yaml"
+   },
+   "name": "Espressif ESP-WROVER-KIT",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/espressif/esp_wrover_kit/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "nuttx": "boards/xtensa/esp32/esp32-wrover-kit",
+      "platformio-docs": "docs/hardware/boards/espressif32/esp-wrover-kit.md",
+      "riot": "boards/esp32-wrover-kit/doc.md",
+      "zephyr": "boards/espressif/esp_wrover_kit/esp_wrover_kit_procpu.yaml"
+     },
+     "name": "Espressif ESP-WROVER-KIT",
+     "zephyr": {
+      "arch": "xtensa",
+      "flash": null,
+      "full_name": "ESP-WROVER-KIT",
+      "ram": null,
+      "socs": [
+       "esp32"
+      ],
+      "supported": [
+       "adc",
+       "dac",
+       "gpio",
+       "i2c",
+       "watchdog",
+       "uart",
+       "nvs",
+       "pwm",
+       "sdhc",
+       "spi",
+       "counter",
+       "entropy",
+       "crypto",
+       "retained_mem",
+       "netif:wifi"
+      ]
+     }
+    }
+   ],
+   "vendor": "espressif"
+  },
+  {
+   "count": 1,
+   "id": "boards/hardkernel/odroid_c2/odroid_c2.yaml",
+   "kind": "board",
+   "links": {
+    "linux": "arch/arm64/boot/dts/amlogic/meson-gxbb-odroidc2.dts"
+   },
+   "name": "ODROID-C2",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "s905"
+     },
+     "links": {
+      "linux": "arch/arm64/boot/dts/amlogic/meson-gxbb-odroidc2.dts"
+     },
+     "name": "ODROID-C2"
+    }
+   ],
+   "vendor": "hardkernel"
+  },
+  {
+   "count": 1,
+   "id": "boards/m5stack/m5stack_cores3/m5stack_cores3.yaml",
+   "kind": "board",
+   "links": {
+    "platformio-docs": "docs/hardware/boards/espressif32/m5stack-cores3.md",
+    "zephyr": "boards/m5stack/m5stack_cores3/m5stack_cores3_procpu.yaml"
+   },
+   "name": "M5Stack CoreS3",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/m5stack/m5stack_cores3/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "platformio-docs": "docs/hardware/boards/espressif32/m5stack-cores3.md",
+      "zephyr": "boards/m5stack/m5stack_cores3/m5stack_cores3_procpu.yaml"
+     },
+     "name": "M5Stack CoreS3",
+     "zephyr": {
+      "arch": "xtensa",
+      "flash": null,
+      "full_name": "CoreS3",
+      "ram": null,
+      "socs": [
+       "esp32s3"
+      ],
+      "supported": [
+       "gpio",
+       "uart",
+       "i2c",
+       "spi",
+       "can",
+       "counter",
+       "watchdog",
+       "entropy",
+       "pwm",
+       "dma",
+       "pinmux"
+      ]
+     }
+    }
+   ],
+   "vendor": "m5stack"
+  },
+  {
+   "count": 1,
+   "id": "boards/m5stack/m5stickc_plus2/m5stickc_plus2.yaml",
+   "kind": "board",
+   "links": {
+    "platformio-docs": "docs/hardware/boards/espressif32/m5stack-stickc-plus2.md"
+   },
+   "name": "M5StickC PLUS2",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp32"
+     },
+     "links": {
+      "platformio-docs": "docs/hardware/boards/espressif32/m5stack-stickc-plus2.md"
+     },
+     "name": "M5StickC PLUS2"
+    }
+   ],
+   "vendor": "m5stack"
+  },
+  {
+   "count": 2,
+   "id": "boards/m5stack/stamp_c3/stamp_c3.yaml",
+   "kind": "board",
+   "links": {
+    "platformio-docs": "docs/hardware/boards/espressif32/m5stack-stamp-c3.md",
+    "zephyr": "boards/m5stack/stamp_c3/stamp_c3.yaml"
+   },
+   "name": "M5Stamp C3",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/m5stack/stamp_c3/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 2,
+     "links": {
+      "platformio-docs": "docs/hardware/boards/espressif32/m5stack-stamp-c3.md",
+      "zephyr": "boards/m5stack/stamp_c3/stamp_c3.yaml"
+     },
+     "name": "M5Stamp C3",
+     "zephyr": {
+      "arch": "riscv",
+      "flash": null,
+      "full_name": "STAMP-C3",
+      "ram": null,
+      "socs": [
+       "esp32c3"
+      ],
+      "supported": [
+       "gpio",
+       "i2c",
+       "spi",
+       "uart",
+       "watchdog"
+      ]
+     }
+    }
+   ],
+   "vendor": "m5stack"
+  },
+  {
+   "count": 2,
+   "id": "boards/m5stack/stamp_c3u/stamp_c3u.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "M5Stamp C3U",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "explicit": {
+      "soc": "esp32c3"
+     },
+     "links": {},
+     "name": "M5Stamp C3U"
+    }
+   ],
+   "vendor": "m5stack"
+  },
+  {
+   "count": 2,
+   "id": "boards/nordic/nrf54l15dk/nrf54l15dk.yaml",
+   "kind": "board",
+   "links": {
+    "riot": "boards/nrf54l15dk/doc.md",
+    "zephyr": "boards/nordic/nrf54l15dk/nrf54l15dk_nrf54l15_cpuapp.yaml"
+   },
+   "name": "nRF54L15 DK",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/nordic/nrf54l15dk/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 2,
+     "links": {
+      "riot": "boards/nrf54l15dk/doc.md",
+      "zephyr": "boards/nordic/nrf54l15dk/nrf54l15dk_nrf54l15_cpuapp.yaml"
+     },
+     "name": "nRF54L15 DK",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 712,
+      "full_name": "nRF54L15 DK",
+      "ram": 255,
+      "socs": [
+       "nrf54l05",
+       "nrf54l10",
+       "nrf54l15"
+      ],
+      "supported": [
+       "adc",
+       "counter",
+       "dmic",
+       "gpio",
+       "i2c",
+       "i2s",
+       "pwm",
+       "retained_mem",
+       "spi",
+       "watchdog"
+      ]
+     }
+    }
+   ],
+   "vendor": "nordic"
+  },
+  {
+   "count": 1,
+   "id": "boards/nordic/nrf7002dk/nrf7002dk.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/nordic/nrf7002dk/nrf7002dk_nrf5340_cpuapp.yaml"
+   },
+   "name": "nRF7002 DK",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/nordic/nrf7002dk/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/nordic/nrf7002dk/nrf7002dk_nrf5340_cpuapp.yaml"
+     },
+     "name": "nRF7002 DK",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1024,
+      "full_name": "nRF7002 DK",
+      "ram": 448,
+      "socs": [
+       "nrf5340"
+      ],
+      "supported": [
+       "gpio",
+       "i2c",
+       "i2s",
+       "pwm",
+       "watchdog",
+       "usbd",
+       "usb_device",
+       "netif:openthread",
+       "netif:wifi"
+      ]
+     }
+    }
+   ],
+   "vendor": "nordic"
+  },
+  {
+   "count": 1,
+   "id": "boards/nordic/nrf7002ek/nrf7002ek.yaml",
+   "kind": "board",
+   "links": {},
+   "name": "nRF7002 EK",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "nrf7002"
+     },
+     "links": {},
+     "name": "nRF7002 EK"
+    }
+   ],
+   "vendor": "nordic"
+  },
+  {
+   "count": 1,
+   "id": "boards/nxp/frdm_rw612/frdm_rw612.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/nxp/frdm_rw612/frdm_rw612.yaml"
+   },
+   "name": "NXP FRDM-RW612",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/nxp/frdm_rw612/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/nxp/frdm_rw612/frdm_rw612.yaml"
+     },
+     "name": "NXP FRDM-RW612",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 65536,
+      "full_name": "FRDM-RW612",
+      "ram": 960,
+      "socs": [
+       "rw612"
+      ],
+      "supported": [
+       "gpio",
+       "arduino_gpio",
+       "arduino_i2c",
+       "arduino_spi",
+       "dma",
+       "spi",
+       "i2c",
+       "i2s",
+       "entropy",
+       "usb_device",
+       "watchdog",
+       "counter",
+       "pwm",
+       "hwinfo",
+       "adc",
+       "dac",
+       "netif:eth",
+       "netif:openthread",
+       "comparator",
+       "wuc"
+      ]
+     }
+    }
+   ],
+   "vendor": "nxp"
+  },
+  {
+   "count": 1,
+   "id": "boards/phytec/reel_board/reel_board.yaml",
+   "kind": "board",
+   "links": {
+    "platformio-docs": "docs/hardware/boards/nordicnrf52/reel-board.md",
+    "riot": "boards/reel/doc.md",
+    "zephyr": "boards/phytec/reel_board/reel_board_1.yaml"
+   },
+   "name": "reel board (phyNODE nRF52840)",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/phytec/reel_board/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "platformio-docs": "docs/hardware/boards/nordicnrf52/reel-board.md",
+      "riot": "boards/reel/doc.md",
+      "zephyr": "boards/phytec/reel_board/reel_board_1.yaml"
+     },
+     "name": "reel board (phyNODE nRF52840)",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1024,
+      "full_name": "reel board",
+      "ram": 512,
+      "socs": [
+       "nrf52840"
+      ],
+      "supported": [
+       "i2c",
+       "spi",
+       "gpio",
+       "usb_device",
+       "bluetooth",
+       "pwm",
+       "arduino_i2c",
+       "arduino_spi",
+       "arduino_gpio"
+      ]
+     }
+    }
+   ],
+   "vendor": "phytec"
+  },
+  {
+   "count": 1,
+   "id": "boards/pjrc/teensy40/teensy40.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/mimxrt/boards/TEENSY40/mpconfigboard.h",
+    "platformio-docs": "docs/hardware/boards/teensy/teensy40.md",
+    "zephyr": "boards/pjrc/teensy4/teensy40.yaml"
+   },
+   "name": "Teensy 4.0",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/pjrc/teensy4/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "micropython": "ports/mimxrt/boards/TEENSY40/mpconfigboard.h",
+      "platformio-docs": "docs/hardware/boards/teensy/teensy40.md",
+      "zephyr": "boards/pjrc/teensy4/teensy40.yaml"
+     },
+     "name": "Teensy 4.0",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 2048,
+      "ram": 768,
+      "supported": [
+       "counter",
+       "gpio",
+       "usb_device"
+      ]
+     }
+    }
+   ],
+   "vendor": "pjrc"
+  },
+  {
+   "count": 1,
+   "id": "boards/pjrc/teensy41/teensy41.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/mimxrt/boards/TEENSY41/mpconfigboard.h",
+    "platformio-docs": "docs/hardware/boards/teensy/teensy41.md",
+    "zephyr": "boards/pjrc/teensy4/teensy41.yaml"
+   },
+   "name": "Teensy 4.1",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/pjrc/teensy4/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "micropython": "ports/mimxrt/boards/TEENSY41/mpconfigboard.h",
+      "platformio-docs": "docs/hardware/boards/teensy/teensy41.md",
+      "zephyr": "boards/pjrc/teensy4/teensy41.yaml"
+     },
+     "name": "Teensy 4.1",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 8192,
+      "ram": 768,
+      "supported": [
+       "counter",
+       "gpio",
+       "sdhc",
+       "usb_device",
+       "netif:eth",
+       "i2c"
+      ]
+     }
+    }
+   ],
+   "vendor": "pjrc"
+  },
+  {
+   "count": 1,
+   "id": "boards/raspberrypi/rpi_4b/rpi_4b.yaml",
+   "kind": "board",
+   "links": {
+    "linux": "arch/arm/boot/dts/broadcom/bcm2711-rpi-4-b.dts",
+    "zephyr": "boards/raspberrypi/rpi_4b/rpi_4b.yaml"
+   },
+   "name": "Raspberry Pi 4 Model B (4GB)",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/raspberrypi/rpi_4b/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "bcm2711"
+     },
+     "links": {
+      "linux": "arch/arm/boot/dts/broadcom/bcm2711-rpi-4-b.dts",
+      "zephyr": "boards/raspberrypi/rpi_4b/rpi_4b.yaml"
+     },
+     "name": "Raspberry Pi 4 Model B (4GB)",
+     "zephyr": {
+      "arch": "arm64",
+      "flash": null,
+      "full_name": "Raspberry Pi 4 Model B (Cortex-A72)",
+      "ram": null,
+      "socs": [
+       "bcm2711"
+      ],
+      "supported": []
+     }
+    }
+   ],
+   "vendor": "raspberrypi"
+  },
+  {
+   "count": 3,
+   "id": "boards/raspberrypi/rpi_pico/rpi_pico.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/rp2/boards/RPI_PICO/mpconfigboard.h",
+    "platformio-docs": "docs/hardware/boards/raspberrypi/pico.md",
+    "riot": "boards/rpi-pico/doc.md",
+    "zephyr": "boards/raspberrypi/rpi_pico/rpi_pico.yaml"
+   },
+   "name": "Raspberry Pi Pico",
+   "notes": null,
+   "urls": [
+    "https://www.raspberrypi.com/products/raspberry-pi-pico/",
+    "https://docs.zephyrproject.org/latest/boards/raspberrypi/rpi_pico/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 3,
+     "links": {
+      "micropython": "ports/rp2/boards/RPI_PICO/mpconfigboard.h",
+      "platformio-docs": "docs/hardware/boards/raspberrypi/pico.md",
+      "riot": "boards/rpi-pico/doc.md",
+      "zephyr": "boards/raspberrypi/rpi_pico/rpi_pico.yaml"
+     },
+     "name": "Raspberry Pi Pico",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 2048,
+      "full_name": "Raspberry Pi Pico",
+      "ram": 264,
+      "socs": [
+       "rp2040"
+      ],
+      "supported": [
+       "pico_gpio",
+       "pico_i2c",
+       "pico_spi",
+       "pico_serial",
+       "uart",
+       "gpio",
+       "adc",
+       "i2c",
+       "spi",
+       "hwinfo",
+       "watchdog",
+       "pwm",
+       "flash",
+       "dma",
+       "counter",
+       "clock",
+       "usbd"
+      ]
+     }
+    }
+   ],
+   "vendor": "raspberrypi"
+  },
+  {
+   "count": 1,
+   "id": "boards/raspberrypi/rpi_zero/rpi_zero.yaml",
+   "kind": "board",
+   "links": {
+    "linux": "arch/arm/boot/dts/broadcom/bcm2835-rpi-zero.dts"
+   },
+   "name": "Raspberry Pi Zero",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "bcm2835"
+     },
+     "links": {
+      "linux": "arch/arm/boot/dts/broadcom/bcm2835-rpi-zero.dts"
+     },
+     "name": "Raspberry Pi Zero"
+    }
+   ],
+   "vendor": "raspberrypi"
+  },
+  {
+   "count": 2,
+   "id": "boards/raspberrypi/rpi_zero_w/rpi_zero_w.yaml",
+   "kind": "board",
+   "links": {
+    "linux": "arch/arm/boot/dts/broadcom/bcm2835-rpi-zero-w.dts"
+   },
+   "name": "Raspberry Pi Zero W",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "explicit": {
+      "soc": "bcm2835"
+     },
+     "links": {
+      "linux": "arch/arm/boot/dts/broadcom/bcm2835-rpi-zero-w.dts"
+     },
+     "name": "Raspberry Pi Zero W"
+    }
+   ],
+   "vendor": "raspberrypi"
+  },
+  {
+   "count": 3,
+   "id": "boards/seeed/seeeduino_xiao/seeeduino_xiao.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/samd/boards/SEEED_XIAO_SAMD21/mpconfigboard.h",
+    "nuttx": "boards/arm/samd2l2/xiao-seeeduino",
+    "platformio-docs": "docs/hardware/boards/atmelsam/seeed-xiao.md",
+    "riot": "boards/seeeduino_xiao/doc.md",
+    "zephyr": "boards/seeed/seeeduino_xiao/seeeduino_xiao.yaml"
+   },
+   "name": "Seeeduino XIAO",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/seeed/seeeduino_xiao/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 3,
+     "links": {
+      "micropython": "ports/samd/boards/SEEED_XIAO_SAMD21/mpconfigboard.h",
+      "nuttx": "boards/arm/samd2l2/xiao-seeeduino",
+      "platformio-docs": "docs/hardware/boards/atmelsam/seeed-xiao.md",
+      "riot": "boards/seeeduino_xiao/doc.md",
+      "zephyr": "boards/seeed/seeeduino_xiao/seeeduino_xiao.yaml"
+     },
+     "name": "Seeeduino XIAO",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 256,
+      "full_name": "Seeeduino XIAO",
+      "ram": 32,
+      "socs": [
+       "samd21g18a"
+      ],
+      "supported": [
+       "dma",
+       "dac",
+       "gpio",
+       "hwinfo",
+       "i2c",
+       "spi",
+       "uart",
+       "usb_device",
+       "watchdog",
+       "xiao_adc",
+       "xiao_gpio",
+       "xiao_i2c",
+       "xiao_serial",
+       "xiao_spi"
+      ]
+     }
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 2,
+   "id": "boards/seeed/wio_terminal/wio_terminal.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/samd/boards/SEEED_WIO_TERMINAL/mpconfigboard.h",
+    "platformio-docs": "docs/hardware/boards/atmelsam/seeed-wio-terminal.md"
+   },
+   "name": "Seeed Studio Wio Terminal",
+   "notes": null,
+   "urls": [
+    "https://www.seeedstudio.com/Wio-Terminal-p-4509.html"
+   ],
+   "variants": [
+    {
+     "count": 2,
+     "explicit": {
+      "soc": "samd51"
+     },
+     "links": {
+      "micropython": "ports/samd/boards/SEEED_WIO_TERMINAL/mpconfigboard.h",
+      "platformio-docs": "docs/hardware/boards/atmelsam/seeed-wio-terminal.md"
+     },
+     "name": "Seeed Studio Wio Terminal"
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
    "count": 10,
    "id": "boards/seeed/xiao_ble/xiao_ble.yaml",
    "kind": "board",
@@ -92,6 +1248,912 @@
   },
   {
    "count": 3,
+   "id": "boards/seeed/xiao_esp32c6/xiao_esp32c6.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/esp32/boards/SEEED_XIAO_ESP32C6/mpconfigboard.h",
+    "nuttx": "boards/risc-v/esp32c6/esp32c6-xiao",
+    "platformio-docs": "docs/hardware/boards/espressif32/seeed-xiao-esp32c6.md",
+    "riot": "boards/seeedstudio-xiao-esp32c6/doc.md",
+    "zephyr": "boards/seeed/xiao_esp32c6/xiao_esp32c6_hpcore.yaml"
+   },
+   "name": "Seeed Studio XIAO ESP32-C6",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/seeed/xiao_esp32c6/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 3,
+     "links": {
+      "micropython": "ports/esp32/boards/SEEED_XIAO_ESP32C6/mpconfigboard.h",
+      "nuttx": "boards/risc-v/esp32c6/esp32c6-xiao",
+      "platformio-docs": "docs/hardware/boards/espressif32/seeed-xiao-esp32c6.md",
+      "riot": "boards/seeedstudio-xiao-esp32c6/doc.md",
+      "zephyr": "boards/seeed/xiao_esp32c6/xiao_esp32c6_hpcore.yaml"
+     },
+     "name": "Seeed Studio XIAO ESP32-C6",
+     "zephyr": {
+      "arch": "riscv",
+      "flash": null,
+      "full_name": "XIAO ESP32C6",
+      "ram": null,
+      "socs": [
+       "esp32c6"
+      ],
+      "supported": [
+       "gpio",
+       "watchdog",
+       "uart",
+       "dma",
+       "spi",
+       "entropy",
+       "i2c",
+       "xiao_gpio",
+       "xiao_i2c",
+       "xiao_serial",
+       "xiao_spi",
+       "netif:openthread"
+      ]
+     }
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 2,
+   "id": "boards/seeed/xiao_esp32s3/xiao_esp32s3.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/esp32/boards/SEEED_XIAO_ESP32S3/mpconfigboard.h",
+    "nuttx": "boards/xtensa/esp32s3/esp32s3-xiao",
+    "platformio-docs": "docs/hardware/boards/espressif32/seeed-xiao-esp32s3.md",
+    "riot": "boards/seeedstudio-xiao-esp32s3/doc.md",
+    "zephyr": "boards/seeed/xiao_esp32s3/xiao_esp32s3_procpu.yaml"
+   },
+   "name": "Seeed Studio XIAO ESP32S3 (Sense)",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/seeed/xiao_esp32s3/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "micropython": "ports/esp32/boards/SEEED_XIAO_ESP32S3/mpconfigboard.h",
+      "nuttx": "boards/xtensa/esp32s3/esp32s3-xiao",
+      "platformio-docs": "docs/hardware/boards/espressif32/seeed-xiao-esp32s3.md",
+      "riot": "boards/seeedstudio-xiao-esp32s3/doc.md",
+      "zephyr": "boards/seeed/xiao_esp32s3/xiao_esp32s3_procpu.yaml"
+     },
+     "name": "XIAO ESP32S3",
+     "zephyr": {
+      "arch": "xtensa",
+      "flash": null,
+      "full_name": "XIAO ESP32S3",
+      "ram": null,
+      "socs": [
+       "esp32s3"
+      ],
+      "supported": [
+       "gpio",
+       "uart",
+       "i2c",
+       "spi",
+       "can",
+       "counter",
+       "watchdog",
+       "entropy",
+       "pwm",
+       "dma",
+       "xiao_adc",
+       "xiao_gpio",
+       "xiao_i2c",
+       "xiao_serial",
+       "xiao_spi"
+      ]
+     }
+    },
+    {
+     "count": 1,
+     "links": {
+      "micropython": "ports/esp32/boards/SEEED_XIAO_ESP32S3/mpconfigboard.h",
+      "nuttx": "boards/xtensa/esp32s3/esp32s3-xiao",
+      "platformio-docs": "docs/hardware/boards/espressif32/seeed-xiao-esp32s3.md",
+      "riot": "boards/seeedstudio-xiao-esp32s3/doc.md",
+      "zephyr": "boards/seeed/xiao_esp32s3/xiao_esp32s3_procpu_sense.yaml"
+     },
+     "name": "XIAO ESP32S3 Sense",
+     "zephyr": {
+      "arch": "xtensa",
+      "flash": null,
+      "full_name": "XIAO ESP32S3",
+      "ram": null,
+      "socs": [
+       "esp32s3"
+      ],
+      "supported": [
+       "gpio",
+       "uart",
+       "i2c",
+       "spi",
+       "can",
+       "counter",
+       "watchdog",
+       "entropy",
+       "pwm",
+       "dma",
+       "xiao_adc",
+       "xiao_gpio",
+       "xiao_i2c",
+       "xiao_serial",
+       "xiao_spi"
+      ]
+     }
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 1,
+   "id": "boards/seeed/xiao_mg24/xiao_mg24.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/seeed/xiao_mg24/xiao_mg24.yaml"
+   },
+   "name": "XIAO MG24 Sense",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/seeed/xiao_mg24/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/seeed/xiao_mg24/xiao_mg24.yaml"
+     },
+     "name": "XIAO MG24 Sense",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1536,
+      "full_name": "XIAO MG24",
+      "ram": 256,
+      "socs": [
+       "efr32mg24b220f1536im48"
+      ],
+      "supported": [
+       "bluetooth",
+       "gpio",
+       "uart",
+       "dma",
+       "watchdog",
+       "comparator"
+      ]
+     }
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 7,
+   "id": "boards/seeed/xiao_nrf54l15/xiao_nrf54l15.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/seeed/xiao_nrf54l15/xiao_nrf54l15_nrf54l15_cpuapp.yaml"
+   },
+   "name": "XIAO nRF54L15 (Sense)",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/seeed/xiao_nrf54l15/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 6,
+     "links": {
+      "zephyr": "boards/seeed/xiao_nrf54l15/xiao_nrf54l15_nrf54l15_cpuapp.yaml"
+     },
+     "name": "XIAO nRF54L15",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1428,
+      "full_name": "XIAO NRF54L15",
+      "ram": 188,
+      "socs": [
+       "nrf54l15"
+      ],
+      "supported": [
+       "adc",
+       "counter",
+       "dmic",
+       "gpio",
+       "i2c",
+       "pwm",
+       "retained_mem",
+       "spi",
+       "watchdog",
+       "i2s",
+       "xiao_gpio",
+       "xiao_i2c",
+       "xiao_spi",
+       "xiao_serial",
+       "xiao_adc"
+      ]
+     }
+    },
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/seeed/xiao_nrf54l15/xiao_nrf54l15_nrf54l15_cpuapp.yaml"
+     },
+     "name": "XIAO nRF54L15 Sense (Pre-Soldered)",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1428,
+      "full_name": "XIAO NRF54L15",
+      "ram": 188,
+      "socs": [
+       "nrf54l15"
+      ],
+      "supported": [
+       "adc",
+       "counter",
+       "dmic",
+       "gpio",
+       "i2c",
+       "pwm",
+       "retained_mem",
+       "spi",
+       "watchdog",
+       "i2s",
+       "xiao_gpio",
+       "xiao_i2c",
+       "xiao_spi",
+       "xiao_serial",
+       "xiao_adc"
+      ]
+     }
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 3,
+   "id": "boards/seeed/xiao_ra4m1/xiao_ra4m1.yaml",
+   "kind": "board",
+   "links": {
+    "nuttx": "boards/arm/ra4/xiao-ra4m1",
+    "zephyr": "boards/seeed/xiao_ra4m1/xiao_ra4m1.yaml"
+   },
+   "name": "Seeed Studio XIAO RA4M1",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/seeed/xiao_ra4m1/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 3,
+     "links": {
+      "nuttx": "boards/arm/ra4/xiao-ra4m1",
+      "zephyr": "boards/seeed/xiao_ra4m1/xiao_ra4m1.yaml"
+     },
+     "name": "Seeed Studio XIAO RA4M1",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 256,
+      "full_name": "XIAO RA4M1",
+      "ram": 32,
+      "socs": [
+       "r7fa4m1ab3cne"
+      ],
+      "supported": [
+       "gpio",
+       "uart",
+       "watchdog"
+      ]
+     }
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 2,
+   "id": "boards/seeed/xiao_rp2040/xiao_rp2040.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/rp2/boards/SEEED_XIAO_RP2040/mpconfigboard.h",
+    "nuttx": "boards/arm/rp2040/seeed-xiao-rp2040",
+    "zephyr": "boards/seeed/xiao_rp2040/xiao_rp2040.yaml"
+   },
+   "name": "Seeed Studio XIAO RP2040",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/seeed/xiao_rp2040/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 2,
+     "links": {
+      "micropython": "ports/rp2/boards/SEEED_XIAO_RP2040/mpconfigboard.h",
+      "nuttx": "boards/arm/rp2040/seeed-xiao-rp2040",
+      "zephyr": "boards/seeed/xiao_rp2040/xiao_rp2040.yaml"
+     },
+     "name": "Seeed Studio XIAO RP2040",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 2048,
+      "full_name": "XIAO RP2040",
+      "ram": 264,
+      "socs": [
+       "rp2040"
+      ],
+      "supported": [
+       "uart",
+       "gpio",
+       "adc",
+       "i2c",
+       "spi",
+       "hwinfo",
+       "watchdog",
+       "pwm",
+       "flash",
+       "dma",
+       "counter",
+       "clock",
+       "xiao_gpio",
+       "xiao_i2c",
+       "xiao_serial",
+       "xiao_spi"
+      ]
+     }
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 1,
+   "id": "boards/seeed/xiao_rp2350/xiao_rp2350.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/rp2/boards/SEEED_XIAO_RP2350/mpconfigboard.h",
+    "nuttx": "boards/arm/rp23xx/xiao-rp2350",
+    "zephyr": "boards/seeed/xiao_rp2350/xiao_rp2350_rp2350a_m33_0.yaml"
+   },
+   "name": "Seeed Studio XIAO RP2350",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/seeed/xiao_rp2350/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "micropython": "ports/rp2/boards/SEEED_XIAO_RP2350/mpconfigboard.h",
+      "nuttx": "boards/arm/rp23xx/xiao-rp2350",
+      "zephyr": "boards/seeed/xiao_rp2350/xiao_rp2350_rp2350a_m33_0.yaml"
+     },
+     "name": "Seeed Studio XIAO RP2350",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1024,
+      "full_name": "XIAO RP2350",
+      "ram": 520,
+      "socs": [
+       "rp2350a"
+      ],
+      "supported": [
+       "adc",
+       "clock",
+       "counter",
+       "crypto",
+       "dma",
+       "entropy",
+       "flash",
+       "gpio",
+       "hwinfo",
+       "i2c",
+       "pwm",
+       "spi",
+       "uart",
+       "usbd",
+       "watchdog",
+       "xiao_gpio",
+       "xiao_i2c",
+       "xiao_serial",
+       "xiao_spi"
+      ]
+     }
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 2,
+   "id": "boards/shields/adafruit/adafruit_2_8_tft_touch_v2/adafruit_2_8_tft_touch_v2.yaml",
+   "kind": "shield",
+   "links": {
+    "zephyr": "boards/shields/adafruit_2_8_tft_touch_v2/adafruit_2_8_tft_touch_v2.overlay"
+   },
+   "name": "Adafruit 2.8\" TFT Touch Shield for Arduino v2",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/shields/adafruit_2_8_tft_touch_v2/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 2,
+     "links": {
+      "zephyr": "boards/shields/adafruit_2_8_tft_touch_v2/adafruit_2_8_tft_touch_v2.overlay"
+     },
+     "name": "Adafruit 2.8\" TFT Touch Shield for Arduino v2",
+     "zephyr": {}
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/adafruit/featherwing_doubler/featherwing_doubler.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "Adafruit FeatherWing Doubler",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Adafruit FeatherWing Doubler"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/adafruit/featherwing_proto/featherwing_proto.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "Adafruit FeatherWing Proto",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Adafruit FeatherWing Proto"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/adafruit/featherwing_tripler/featherwing_tripler.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "Adafruit FeatherWing Tripler Mini Kit",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Adafruit FeatherWing Tripler Mini Kit"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/adafruit/mini_color_tft_joystick_featherwing/mini_color_tft_joystick_featherwing.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "Adafruit Mini Color TFT + Joystick FeatherWing",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Adafruit Mini Color TFT + Joystick FeatherWing"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/adafruit/winc1500_wifi_shield/winc1500_wifi_shield.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "Adafruit WINC1500 WiFi Shield (Arduino)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "atwinc1500"
+     },
+     "links": {},
+     "name": "Adafruit WINC1500 WiFi Shield (Arduino)"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 2,
+   "id": "boards/shields/mikroe/arduino_uno_click/arduino_uno_click.yaml",
+   "kind": "shield",
+   "links": {
+    "zephyr": "boards/shields/arduino_uno_click/arduino_uno_click.overlay"
+   },
+   "name": "Mikroe Click shield for Arduino (MIKROE-3238, 2x mikroBUS sockets)",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/shields/arduino_uno_click/doc/index.html",
+    "https://www.mikroe.com/arduino-uno-click-shield"
+   ],
+   "variants": [
+    {
+     "count": 2,
+     "links": {
+      "zephyr": "boards/shields/arduino_uno_click/arduino_uno_click.overlay"
+     },
+     "name": "Mikroe Click shield for Arduino (MIKROE-3238, 2x mikroBUS sockets)",
+     "zephyr": {}
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/phytec/link_board_base/link_board_base.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "reel board link board BASE",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/phytec/reel_board/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "reel board link board BASE"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/shields/seeed/base_shield_v2/base_shield_v2.yaml",
+   "kind": "shield",
+   "links": {},
+   "name": "Seeed Base Shield V2 (Arduino, Grove)",
+   "notes": null,
+   "urls": [
+    "https://wiki.seeedstudio.com/Base_Shield_V2/"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Seeed Base Shield V2 (Arduino, Grove)"
+    }
+   ],
+   "vendor": "shields"
+  },
+  {
+   "count": 1,
+   "id": "boards/silabs/sltb010a/sltb010a.yaml",
+   "kind": "board",
+   "links": {
+    "platformio-docs": "docs/hardware/boards/siliconlabsefm32/tb-sense-12.md",
+    "zephyr": "boards/silabs/dev_kits/sltb010a/sltb010a_2.yaml"
+   },
+   "name": "Thunderboard Sense 2 (SLTB010A)",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/silabs/dev_kits/sltb010a/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "platformio-docs": "docs/hardware/boards/siliconlabsefm32/tb-sense-12.md",
+      "zephyr": "boards/silabs/dev_kits/sltb010a/sltb010a_2.yaml"
+     },
+     "name": "Thunderboard Sense 2 (SLTB010A)",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 512,
+      "ram": 32,
+      "supported": [
+       "bluetooth",
+       "counter",
+       "gpio",
+       "uart",
+       "i2c",
+       "dma",
+       "pwm",
+       "spi",
+       "watchdog"
+      ]
+     }
+    }
+   ],
+   "vendor": "silabs"
+  },
+  {
+   "count": 1,
+   "id": "boards/sparkfun/sparkfun_pro_micro_rp2040/sparkfun_pro_micro_rp2040.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/rp2/boards/SPARKFUN_PROMICRO/mpconfigboard.h",
+    "zephyr": "boards/sparkfun/pro_micro_rp2040/sparkfun_pro_micro_rp2040.yaml"
+   },
+   "name": "SparkFun Pro Micro RP2040",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/sparkfun/pro_micro_rp2040/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "micropython": "ports/rp2/boards/SPARKFUN_PROMICRO/mpconfigboard.h",
+      "zephyr": "boards/sparkfun/pro_micro_rp2040/sparkfun_pro_micro_rp2040.yaml"
+     },
+     "name": "SparkFun Pro Micro RP2040",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 16384,
+      "full_name": "Pro Micro RP2040",
+      "ram": 264,
+      "socs": [
+       "rp2040"
+      ],
+      "supported": [
+       "uart",
+       "gpio",
+       "adc",
+       "i2c",
+       "spi",
+       "hwinfo",
+       "watchdog",
+       "pwm",
+       "flash",
+       "dma",
+       "counter",
+       "clock"
+      ]
+     }
+    }
+   ],
+   "vendor": "sparkfun"
+  },
+  {
+   "count": 1,
+   "id": "boards/st/b_u585i_iot02a/b_u585i_iot02a.yaml",
+   "kind": "board",
+   "links": {
+    "nuttx": "boards/arm/stm32u5/b-u585i-iot02a",
+    "platformio-docs": "docs/hardware/boards/ststm32/disco-b-u585i-iot02a.md",
+    "riot": "boards/b-u585i-iot02a/doc.md",
+    "zephyr": "boards/st/b_u585i_iot02a/board.yml"
+   },
+   "name": "B-U585I-IOT02A Discovery kit",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/st/b_u585i_iot02a/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "nuttx": "boards/arm/stm32u5/b-u585i-iot02a",
+      "platformio-docs": "docs/hardware/boards/ststm32/disco-b-u585i-iot02a.md",
+      "riot": "boards/b-u585i-iot02a/doc.md",
+      "zephyr": "boards/st/b_u585i_iot02a/board.yml"
+     },
+     "name": "B-U585I-IOT02A Discovery kit",
+     "zephyr": {
+      "arch": null,
+      "flash": null,
+      "full_name": "B-U585I-IOT02A Discovery kit",
+      "ram": null,
+      "socs": [
+       "stm32u585xx"
+      ],
+      "supported": []
+     }
+    }
+   ],
+   "vendor": "st"
+  },
+  {
+   "count": 1,
+   "id": "boards/st/nucleo_h745zi_q/nucleo_h745zi_q.yaml",
+   "kind": "board",
+   "links": {
+    "platformio-docs": "docs/hardware/boards/ststm32/nucleo-h745zi-q.md",
+    "zephyr": "boards/st/nucleo_h745zi_q/nucleo_h745zi_q_stm32h745xx_m7.yaml"
+   },
+   "name": "NUCLEO-H745ZI-Q",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/st/nucleo_h745zi_q/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "platformio-docs": "docs/hardware/boards/ststm32/nucleo-h745zi-q.md",
+      "zephyr": "boards/st/nucleo_h745zi_q/nucleo_h745zi_q_stm32h745xx_m7.yaml"
+     },
+     "name": "NUCLEO-H745ZI-Q",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1024,
+      "full_name": "Nucleo H745ZI-Q",
+      "ram": 512,
+      "socs": [
+       "stm32h745xx"
+      ],
+      "supported": [
+       "arduino_gpio",
+       "arduino_i2c",
+       "arduino_serial",
+       "arduino_spi",
+       "ptp_clock",
+       "uart",
+       "gpio",
+       "counter",
+       "i2c",
+       "pwm",
+       "can",
+       "netif:eth",
+       "spi",
+       "usb_device"
+      ]
+     }
+    }
+   ],
+   "vendor": "st"
+  },
+  {
+   "count": 1,
+   "id": "boards/st/stm32h747i_disco/stm32h747i_disco.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/stm32/boards/STM32H747I_DISCO/mpconfigboard.h",
+    "nuttx": "boards/arm/stm32h7/stm32h747i-disco",
+    "platformio-docs": "docs/hardware/boards/ststm32/disco-h747xi.md",
+    "zephyr": "boards/st/stm32h747i_disco/stm32h747i_disco_stm32h747xx_m7.yaml"
+   },
+   "name": "STM32H747I-DISCO",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/st/stm32h747i_disco/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "micropython": "ports/stm32/boards/STM32H747I_DISCO/mpconfigboard.h",
+      "nuttx": "boards/arm/stm32h7/stm32h747i-disco",
+      "platformio-docs": "docs/hardware/boards/ststm32/disco-h747xi.md",
+      "zephyr": "boards/st/stm32h747i_disco/stm32h747i_disco_stm32h747xx_m7.yaml"
+     },
+     "name": "STM32H747I-DISCO",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 1024,
+      "full_name": "STM32H747I Discovery",
+      "ram": 512,
+      "socs": [
+       "stm32h747xx"
+      ],
+      "supported": [
+       "arduino_gpio",
+       "gpio",
+       "arduino_spi",
+       "ptp_clock",
+       "sdhc",
+       "spi",
+       "netif:eth",
+       "qspi",
+       "memc",
+       "usb_device"
+      ]
+     }
+    }
+   ],
+   "vendor": "st"
+  },
+  {
+   "count": 1,
+   "id": "boards/st/stm32h7b3i_dk/stm32h7b3i_dk.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/stm32/boards/STM32H7B3I_DK/mpconfigboard.h",
+    "zephyr": "boards/st/stm32h7b3i_dk/stm32h7b3i_dk.yaml"
+   },
+   "name": "STM32H7B3I-DK",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/st/stm32h7b3i_dk/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "micropython": "ports/stm32/boards/STM32H7B3I_DK/mpconfigboard.h",
+      "zephyr": "boards/st/stm32h7b3i_dk/stm32h7b3i_dk.yaml"
+     },
+     "name": "STM32H7B3I-DK",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 2048,
+      "full_name": "STM32H7B3I Discovery kit",
+      "ram": 256,
+      "socs": [
+       "stm32h7b3xxq"
+      ],
+      "supported": [
+       "arduino_gpio",
+       "uart",
+       "gpio",
+       "i2c",
+       "memc",
+       "backup_sram",
+       "display",
+       "can"
+      ]
+     }
+    }
+   ],
+   "vendor": "st"
+  },
+  {
+   "count": 1,
+   "id": "boards/ti/cc3235sf_launchxl/cc3235sf_launchxl.yaml",
+   "kind": "board",
+   "links": {
+    "zephyr": "boards/ti/cc3235sf_launchxl/cc3235sf_launchxl.yaml"
+   },
+   "name": "SimpleLink CC3235SF LaunchPad (LAUNCHXL-CC3235SF)",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/ti/cc3235sf_launchxl/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "zephyr": "boards/ti/cc3235sf_launchxl/cc3235sf_launchxl.yaml"
+     },
+     "name": "SimpleLink CC3235SF LaunchPad (LAUNCHXL-CC3235SF)",
+     "zephyr": {
+      "arch": "arm",
+      "flash": null,
+      "full_name": "CC3235SF LaunchXL",
+      "ram": null,
+      "socs": [
+       "cc3235sf"
+      ],
+      "supported": [
+       "netif:wifi",
+       "i2c",
+       "gpio",
+       "adc",
+       "watchdog"
+      ]
+     }
+    }
+   ],
+   "vendor": "ti"
+  },
+  {
+   "count": 3,
    "id": "boards/wemos/c3_mini/c3_mini.yaml",
    "kind": "board",
    "links": {
@@ -119,20 +2181,584 @@
     }
    ],
    "vendor": "wemos"
+  },
+  {
+   "count": 1,
+   "id": "boards/wiznet/w5500_evb_pico/w5500_evb_pico.yaml",
+   "kind": "board",
+   "links": {
+    "micropython": "ports/rp2/boards/W5500_EVB_PICO/mpconfigboard.h",
+    "nuttx": "boards/arm/rp2040/w5500-evb-pico",
+    "zephyr": "boards/wiznet/w5500_evb_pico/w5500_evb_pico.yaml"
+   },
+   "name": "WIZnet W5500-EVB-Pico",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/wiznet/w5500_evb_pico/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "links": {
+      "micropython": "ports/rp2/boards/W5500_EVB_PICO/mpconfigboard.h",
+      "nuttx": "boards/arm/rp2040/w5500-evb-pico",
+      "zephyr": "boards/wiznet/w5500_evb_pico/w5500_evb_pico.yaml"
+     },
+     "name": "WIZnet W5500-EVB-Pico",
+     "zephyr": {
+      "arch": "arm",
+      "flash": 2048,
+      "full_name": "W5500-EVB-Pico",
+      "ram": 264,
+      "socs": [
+       "rp2040"
+      ],
+      "supported": [
+       "pico_gpio",
+       "pico_i2c",
+       "pico_spi",
+       "pico_serial",
+       "uart",
+       "gpio",
+       "adc",
+       "i2c",
+       "spi",
+       "hwinfo",
+       "watchdog",
+       "pwm",
+       "flash",
+       "dma",
+       "counter",
+       "clock"
+      ]
+     }
+    }
+   ],
+   "vendor": "wiznet"
+  },
+  {
+   "count": 1,
+   "id": "sensors/adafruit/capacitive_touch_breakout/capacitive_touch_breakout.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "Adafruit capacitive touch sensor breakout (momentary, basic CapSense pad)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Adafruit capacitive touch sensor breakout (momentary, basic CapSense pad)"
+    }
+   ],
+   "vendor": "adafruit"
+  },
+  {
+   "count": 1,
+   "id": "sensors/osram/sfh_203_fa/sfh_203_fa.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "Osram SFH 203 FA photodiode (single component)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "SFH 203 FA"
+     },
+     "links": {},
+     "name": "Osram SFH 203 FA photodiode (single component)"
+    }
+   ],
+   "vendor": "osram"
+  },
+  {
+   "count": 1,
+   "id": "sensors/quectel/l76k_xiao/l76k_xiao.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "Quectel L76K GNSS module (Seeed breakout for XIAO)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "L76K"
+     },
+     "links": {},
+     "name": "Quectel L76K GNSS module (Seeed breakout for XIAO)"
+    }
+   ],
+   "vendor": "quectel"
+  },
+  {
+   "count": 1,
+   "id": "sensors/raspberrypi/noir_camera_zero/noir_camera_zero.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "Raspberry Pi NoIR Camera Module (Zero form factor)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Raspberry Pi NoIR Camera Module (Zero form factor)"
+    }
+   ],
+   "vendor": "raspberrypi"
+  },
+  {
+   "count": 1,
+   "id": "sensors/seeed/mmwave_presence_module_lite/mmwave_presence_module_lite.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "Seeed 24GHz mmWave Human Static Presence Module Lite (FMCW, SKU 101991030)",
+   "notes": "2 more units ordered at Mouser but cancelled by Mouser - not counted",
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Seeed 24GHz mmWave Human Static Presence Module Lite (FMCW, SKU 101991030)"
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 1,
+   "id": "sensors/seeed/mmwave_presence_sensor_xiao/mmwave_presence_sensor_xiao.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "Seeed 24GHz mmWave Human Static Presence Sensor for XIAO (SKU 101010001)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Seeed 24GHz mmWave Human Static Presence Sensor for XIAO (SKU 101010001)"
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 1,
+   "id": "sensors/sharp/ga1a12s202/ga1a12s202.yaml",
+   "kind": "sensor",
+   "links": {},
+   "name": "Sharp GA1A12S202 log-scale analog light sensor breakout",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "GA1A12S202"
+     },
+     "links": {},
+     "name": "Sharp GA1A12S202 log-scale analog light sensor breakout"
+    }
+   ],
+   "vendor": "sharp"
+  },
+  {
+   "count": 5,
+   "id": "misc/adafruit/dc_barrel_jack_adapters/dc_barrel_jack_adapters.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "DC barrel jack adapter set (female 2.1mm jack to screw terminal, male barrel to screw terminal, breadboard-compatible)",
+   "notes": "1x female 2.1mm jack to screw terminal, 1x male barrel to screw terminal, 3x breadboard-compatible",
+   "urls": [],
+   "variants": [
+    {
+     "count": 5,
+     "links": {},
+     "name": "DC barrel jack adapter set (female 2.1mm jack to screw terminal, male barrel to screw terminal, breadboard-compatible)"
+    }
+   ],
+   "vendor": "adafruit"
+  },
+  {
+   "count": 1,
+   "id": "misc/adafruit/huzzah_esp8266/huzzah_esp8266.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Adafruit HUZZAH ESP8266 WiFi breakout",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "esp8266"
+     },
+     "links": {},
+     "name": "Adafruit HUZZAH ESP8266 WiFi breakout"
+    }
+   ],
+   "vendor": "adafruit"
+  },
+  {
+   "count": 1,
+   "id": "misc/adafruit/pi_t_cobbler/pi_t_cobbler.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Adafruit Pi T-Cobbler breakout kit (Raspberry Pi GPIO)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Adafruit Pi T-Cobbler breakout kit (Raspberry Pi GPIO)"
+    }
+   ],
+   "vendor": "adafruit"
+  },
+  {
+   "count": 1,
+   "id": "misc/berrybase/step_down_psu_5a/step_down_psu_5a.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Generic step-down PSU module 4-38V to 1.25-36V/5A with screw terminals (berrybase)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Generic step-down PSU module 4-38V to 1.25-36V/5A with screw terminals (berrybase)"
+    }
+   ],
+   "vendor": "berrybase"
+  },
+  {
+   "count": 1,
+   "id": "misc/generic/red_laser_module/red_laser_module.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Red laser module 5mW",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Red laser module 5mW"
+    }
+   ],
+   "vendor": "generic"
+  },
+  {
+   "count": 1,
+   "id": "misc/mikroe/can_spi_click_3v3/can_spi_click_3v3.yaml",
+   "kind": "misc",
+   "links": {
+    "zephyr": "boards/shields/mikroe_mcp251x_click/mikroe_can_spi_click.overlay"
+   },
+   "name": "Mikroe CAN-SPI click 3.3V (mikroBUS)",
+   "notes": null,
+   "urls": [
+    "https://docs.zephyrproject.org/latest/boards/shields/mikroe_mcp251x_click/doc/index.html"
+   ],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "mcp2515"
+     },
+     "links": {
+      "zephyr": "boards/shields/mikroe_mcp251x_click/mikroe_can_spi_click.overlay"
+     },
+     "name": "Mikroe CAN-SPI click 3.3V (mikroBUS)",
+     "zephyr": {}
+    }
+   ],
+   "vendor": "mikroe"
+  },
+  {
+   "count": 1,
+   "id": "misc/mikroe/neo_m9n_gnss_click/neo_m9n_gnss_click.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Mikroe u-blox NEO-M9N GNSS click (mikroBUS)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "explicit": {
+      "soc": "NEO-M9N"
+     },
+     "links": {},
+     "name": "Mikroe u-blox NEO-M9N GNSS click (mikroBUS)"
+    }
+   ],
+   "vendor": "mikroe"
+  },
+  {
+   "count": 1,
+   "id": "misc/mikroe/wifi_7_click/wifi_7_click.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Mikroe WiFi 7 click (mikroBUS)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Mikroe WiFi 7 click (mikroBUS)"
+    }
+   ],
+   "vendor": "mikroe"
+  },
+  {
+   "count": 1,
+   "id": "misc/omc-stepperonline/dm320t/dm320t.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "OMC/Stepperonline DM320T digital stepper driver",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "OMC/Stepperonline DM320T digital stepper driver"
+    }
+   ],
+   "vendor": "omc-stepperonline"
+  },
+  {
+   "count": 1,
+   "id": "misc/piborg/triborg/triborg.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "PiBorg TriBorg GPIO stacker (Raspberry Pi)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "PiBorg TriBorg GPIO stacker (Raspberry Pi)"
+    }
+   ],
+   "vendor": "piborg"
+  },
+  {
+   "count": 1,
+   "id": "misc/pine64/pinecil_breakout/pinecil_breakout.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Pinecil breakout board (for Pinecil soldering iron, eleshop)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Pinecil breakout board (for Pinecil soldering iron, eleshop)"
+    }
+   ],
+   "vendor": "pine64"
+  },
+  {
+   "count": 1,
+   "id": "misc/pololu/d15v35f5s3/d15v35f5s3.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Pololu D15V35F5S3 step-down voltage regulator",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Pololu D15V35F5S3 step-down voltage regulator"
+    }
+   ],
+   "vendor": "pololu"
+  },
+  {
+   "count": 2,
+   "id": "misc/pololu/drv8833_carrier/drv8833_carrier.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Pololu DRV8833 dual motor driver breakout carrier",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "explicit": {
+      "soc": "drv8833"
+     },
+     "links": {},
+     "name": "Pololu DRV8833 dual motor driver breakout carrier"
+    }
+   ],
+   "vendor": "pololu"
+  },
+  {
+   "count": 2,
+   "id": "misc/pololu/s10v2f12/s10v2f12.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Pololu S10V2F12 step-up/down voltage regulator",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "Pololu S10V2F12 step-up/down voltage regulator"
+    }
+   ],
+   "vendor": "pololu"
+  },
+  {
+   "count": 1,
+   "id": "misc/pololu/u3v12f5/u3v12f5.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Pololu U3V12F5 step-up voltage regulator",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Pololu U3V12F5 step-up voltage regulator"
+    }
+   ],
+   "vendor": "pololu"
+  },
+  {
+   "count": 1,
+   "id": "misc/seeed/bus_servo_driver_xiao/bus_servo_driver_xiao.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Seeed Bus Servo Driver Board for XIAO (SKU 105990190)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Seeed Bus Servo Driver Board for XIAO (SKU 105990190)"
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 1,
+   "id": "misc/seeed/rs485_breakout_xiao/rs485_breakout_xiao.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Seeed RS485 Breakout Board for XIAO (SKU 113991354)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 1,
+     "links": {},
+     "name": "Seeed RS485 Breakout Board for XIAO (SKU 113991354)"
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 3,
+   "id": "misc/seeed/wio_sx1262_xiao/wio_sx1262_xiao.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "Seeed Wio-SX1262 LoRa module for XIAO (SKU 113010003)",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 3,
+     "explicit": {
+      "soc": "sx1262"
+     },
+     "links": {},
+     "name": "Seeed Wio-SX1262 LoRa module for XIAO (SKU 113010003)"
+    }
+   ],
+   "vendor": "seeed"
+  },
+  {
+   "count": 2,
+   "id": "misc/sparkfun/red_smd_led_light_bar/red_smd_led_light_bar.yaml",
+   "kind": "misc",
+   "links": {},
+   "name": "SparkFun red SMD LED light bar",
+   "notes": null,
+   "urls": [],
+   "variants": [
+    {
+     "count": 2,
+     "links": {},
+     "name": "SparkFun red SMD LED light bar"
+    }
+   ],
+   "vendor": "sparkfun"
   }
  ],
  "features": [
   "adc",
+  "arduino_gpio",
+  "arduino_i2c",
+  "arduino_serial",
+  "arduino_spi",
+  "backup_sram",
   "bluetooth",
+  "can",
+  "clock",
+  "comparator",
   "counter",
+  "crypto",
+  "dac",
+  "display",
+  "dma",
+  "dmic",
+  "entropy",
+  "feather_i2c",
+  "feather_serial",
+  "feather_spi",
+  "flash",
   "gpio",
+  "hwinfo",
   "i2c",
   "i2s",
+  "input",
+  "memc",
   "netif",
+  "nvs",
+  "pico_gpio",
+  "pico_i2c",
+  "pico_serial",
+  "pico_spi",
+  "pinmux",
+  "ptp_clock",
+  "pulse_io",
   "pwm",
+  "qspi",
+  "retained_mem",
+  "sdhc",
   "spi",
+  "uart",
+  "usb_device",
   "usbd",
+  "usbh",
+  "video",
   "watchdog",
+  "wuc",
   "xiao_adc",
   "xiao_gpio",
   "xiao_i2c",

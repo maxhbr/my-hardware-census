@@ -1,0 +1,10 @@
+census:
+  type: board
+  full_name: Seeed Studio Wio Terminal
+  # ATSAMD51P19 + Realtek RTL8720DN (Wi-Fi/BLE) co-processor
+  soc: samd51
+  urls:
+    - https://www.seeedstudio.com/Wio-Terminal-p-4509.html
+  micropython: ports/samd/boards/SEEED_WIO_TERMINAL/mpconfigboard.h
+  platformio-docs: docs/hardware/boards/atmelsam/seeed-wio-terminal.md
+  count: 2

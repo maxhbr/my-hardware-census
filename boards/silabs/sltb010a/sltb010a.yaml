@@ -1,0 +1,9 @@
+census:
+  type: board
+  full_name: Thunderboard Sense 2 (SLTB010A)
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/silabs/dev_kits/sltb010a/doc/index.html
+  # revision 2 = BRD4184B PCB (board.yml default; rev 0 is the early BRD4184A)
+  zephyr: boards/silabs/dev_kits/sltb010a/sltb010a_2.yaml
+  platformio-docs: docs/hardware/boards/siliconlabsefm32/tb-sense-12.md
+  count: 1

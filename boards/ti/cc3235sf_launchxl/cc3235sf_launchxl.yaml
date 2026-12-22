@@ -1,0 +1,7 @@
+census:
+  type: board
+  full_name: SimpleLink CC3235SF LaunchPad (LAUNCHXL-CC3235SF)
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/ti/cc3235sf_launchxl/doc/index.html
+  zephyr: boards/ti/cc3235sf_launchxl/cc3235sf_launchxl.yaml
+  count: 1

@@ -1,0 +1,11 @@
+census:
+  type: board
+  full_name: Raspberry Pi Pico
+  urls:
+    - https://www.raspberrypi.com/products/raspberry-pi-pico/
+    - https://docs.zephyrproject.org/latest/boards/raspberrypi/rpi_pico/doc/index.html
+  zephyr: boards/raspberrypi/rpi_pico/rpi_pico.yaml
+  micropython: ports/rp2/boards/RPI_PICO/mpconfigboard.h
+  riot: boards/rpi-pico/doc.md
+  platformio-docs: docs/hardware/boards/raspberrypi/pico.md
+  count: 3

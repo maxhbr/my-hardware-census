@@ -1,0 +1,12 @@
+census:
+  type: board
+  full_name: XIAO nRF54L15 (Sense)
+  zephyr: boards/seeed/xiao_nrf54l15/xiao_nrf54l15_nrf54l15_cpuapp.yaml
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/seeed/xiao_nrf54l15/doc/index.html
+  count: 7
+  variants:
+    - name: XIAO nRF54L15
+      count: 6
+    - name: XIAO nRF54L15 Sense (Pre-Soldered)
+      count: 1

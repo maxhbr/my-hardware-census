@@ -1,0 +1,7 @@
+census:
+  type: board
+  full_name: ESP32-S3-BOX-3
+  zephyr: boards/espressif/esp32s3_box3/esp32s3_box3_procpu.yaml
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/espressif/esp32s3_box3/doc/index.html
+  count: 2

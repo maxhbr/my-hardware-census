@@ -1,0 +1,5 @@
+census:
+  type: sensor
+  full_name: Sharp GA1A12S202 log-scale analog light sensor breakout
+  soc: GA1A12S202
+  count: 1

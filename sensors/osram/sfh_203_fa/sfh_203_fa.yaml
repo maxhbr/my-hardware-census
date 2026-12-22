@@ -1,0 +1,5 @@
+census:
+  type: sensor
+  full_name: Osram SFH 203 FA photodiode (single component)
+  soc: SFH 203 FA
+  count: 1

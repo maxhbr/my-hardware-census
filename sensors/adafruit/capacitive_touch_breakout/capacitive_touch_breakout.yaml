@@ -1,0 +1,4 @@
+census:
+  type: sensor
+  full_name: Adafruit capacitive touch sensor breakout (momentary, basic CapSense pad)
+  count: 1

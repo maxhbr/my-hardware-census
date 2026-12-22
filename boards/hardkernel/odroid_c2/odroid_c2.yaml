@@ -1,0 +1,6 @@
+census:
+  type: board
+  full_name: ODROID-C2
+  soc: s905
+  linux: arch/arm64/boot/dts/amlogic/meson-gxbb-odroidc2.dts
+  count: 1

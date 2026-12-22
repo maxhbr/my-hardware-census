@@ -1,0 +1,9 @@
+census:
+  type: board
+  full_name: ESP32-C3-DevKitM-1
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/espressif/esp32c3_devkitm/doc/index.html
+  zephyr: boards/espressif/esp32c3_devkitm/esp32c3_devkitm.yaml
+  riot: boards/esp32c3-devkit/doc.md
+  platformio-docs: docs/hardware/boards/espressif32/esp32-c3-devkitm-1.md
+  count: 1

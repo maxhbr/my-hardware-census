@@ -1,0 +1,10 @@
+census:
+  type: board
+  full_name: NUCLEO-H745ZI-Q
+  # Dual-core board: zephyr yaml per core (M7 default), M4 variant:
+  # boards/st/nucleo_h745zi_q/nucleo_h745zi_q_stm32h745xx_m4.yaml
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/st/nucleo_h745zi_q/doc/index.html
+  zephyr: boards/st/nucleo_h745zi_q/nucleo_h745zi_q_stm32h745xx_m7.yaml
+  platformio-docs: docs/hardware/boards/ststm32/nucleo-h745zi-q.md
+  count: 1

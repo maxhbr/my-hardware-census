@@ -1,0 +1,6 @@
+census:
+  type: board
+  full_name: Raspberry Pi Zero W
+  soc: bcm2835
+  linux: arch/arm/boot/dts/broadcom/bcm2835-rpi-zero-w.dts
+  count: 2

@@ -1,0 +1,5 @@
+census:
+  type: sensor
+  full_name: Seeed 24GHz mmWave Human Static Presence Module Lite (FMCW, SKU 101991030)
+  count: 1
+  notes: 2 more units ordered at Mouser but cancelled by Mouser - not counted

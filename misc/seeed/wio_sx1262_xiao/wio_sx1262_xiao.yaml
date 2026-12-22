@@ -1,0 +1,5 @@
+census:
+  type: misc
+  full_name: Seeed Wio-SX1262 LoRa module for XIAO (SKU 113010003)
+  soc: sx1262
+  count: 3

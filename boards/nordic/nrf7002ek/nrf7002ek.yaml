@@ -1,0 +1,6 @@
+# Wi-Fi companion IC eval kit; not supported in Zephyr (only the nRF7002 DK is).
+census:
+  type: board
+  full_name: nRF7002 EK
+  soc: nrf7002
+  count: 1

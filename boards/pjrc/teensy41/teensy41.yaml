@@ -1,0 +1,9 @@
+census:
+  type: board
+  full_name: Teensy 4.1
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/pjrc/teensy4/doc/index.html
+  zephyr: boards/pjrc/teensy4/teensy41.yaml
+  micropython: ports/mimxrt/boards/TEENSY41/mpconfigboard.h
+  platformio-docs: docs/hardware/boards/teensy/teensy41.md
+  count: 1

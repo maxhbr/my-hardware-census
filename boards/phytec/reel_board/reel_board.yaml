@@ -1,0 +1,11 @@
+census:
+  type: board
+  full_name: reel board (phyNODE nRF52840)
+  # Zephyr also has the v2 hardware revision:
+  # boards/phytec/reel_board/reel_board_nrf52840_2.yaml
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/phytec/reel_board/doc/index.html
+  zephyr: boards/phytec/reel_board/reel_board_1.yaml
+  riot: boards/reel/doc.md
+  platformio-docs: docs/hardware/boards/nordicnrf52/reel-board.md
+  count: 1

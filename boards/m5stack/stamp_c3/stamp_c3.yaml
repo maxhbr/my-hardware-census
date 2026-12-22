@@ -1,0 +1,8 @@
+census:
+  type: board
+  full_name: M5Stamp C3
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/m5stack/stamp_c3/doc/index.html
+  zephyr: boards/m5stack/stamp_c3/stamp_c3.yaml
+  platformio-docs: docs/hardware/boards/espressif32/m5stack-stamp-c3.md
+  count: 2

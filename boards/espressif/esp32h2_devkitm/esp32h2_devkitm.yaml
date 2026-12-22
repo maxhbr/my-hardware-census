@@ -1,0 +1,10 @@
+census:
+  type: board
+  full_name: ESP32-H2-DevKitM-1 (N4S)
+  zephyr: boards/espressif/esp32h2_devkitm/esp32h2_devkitm.yaml
+  riot: boards/esp32h2-devkit/doc.md
+  nuttx: boards/risc-v/esp32h2/esp32h2-devkit
+  platformio-docs: docs/hardware/boards/espressif32/esp32-h2-devkitm-1.md
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/espressif/esp32h2_devkitm/doc/index.html
+  count: 1

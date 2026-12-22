@@ -1,0 +1,17 @@
+census:
+  type: board
+  full_name: Seeed Studio XIAO ESP32S3 (Sense)
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/seeed/xiao_esp32s3/doc/index.html
+  zephyr: boards/seeed/xiao_esp32s3/xiao_esp32s3_procpu.yaml
+  micropython: ports/esp32/boards/SEEED_XIAO_ESP32S3/mpconfigboard.h
+  riot: boards/seeedstudio-xiao-esp32s3/doc.md
+  nuttx: boards/xtensa/esp32s3/esp32s3-xiao
+  platformio-docs: docs/hardware/boards/espressif32/seeed-xiao-esp32s3.md
+  count: 2
+  variants:
+    - name: XIAO ESP32S3
+      count: 1
+    - name: XIAO ESP32S3 Sense
+      zephyr: boards/seeed/xiao_esp32s3/xiao_esp32s3_procpu_sense.yaml
+      count: 1

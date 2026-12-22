@@ -1,0 +1,11 @@
+# Bought as ESP-WROVER-KIT-VE.
+census:
+  type: board
+  full_name: Espressif ESP-WROVER-KIT
+  zephyr: boards/espressif/esp_wrover_kit/esp_wrover_kit_procpu.yaml
+  riot: boards/esp32-wrover-kit/doc.md
+  nuttx: boards/xtensa/esp32/esp32-wrover-kit
+  platformio-docs: docs/hardware/boards/espressif32/esp-wrover-kit.md
+  urls:
+    - https://docs.zephyrproject.org/latest/boards/espressif/esp_wrover_kit/doc/index.html
+  count: 1

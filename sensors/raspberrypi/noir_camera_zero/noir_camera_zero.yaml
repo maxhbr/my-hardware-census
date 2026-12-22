@@ -1,0 +1,4 @@
+census:
+  type: sensor
+  full_name: Raspberry Pi NoIR Camera Module (Zero form factor)
+  count: 1
