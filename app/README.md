@@ -6,9 +6,12 @@ A static web app that shows the census entries in a filterable table.
 - **Filter by kind** — board / shield / sensor / misc buttons
 - **Filter by supported features** — feature chips (AND-combined), derived
   from the Zephyr board metadata
+- **Filter by interconnects** — dashed chips (AND-combined) for standardized
+  mounting connectors (e.g. `arduino-header-r3`, `mikro-bus`); see the
+  "Interconnects" section in the top-level README for the vocabulary
 - **Details pane** — click a row to expand variants, owned counts,
-  supported features and documentation links (Zephyr, PlatformIO,
-  MicroPython, RIOT, NuttX, Linux, plus any recorded URLs)
+  supported features, interconnects and documentation links (Zephyr,
+  PlatformIO, MicroPython, RIOT, NuttX, Linux, plus any recorded URLs)
 
 ## Layout
 

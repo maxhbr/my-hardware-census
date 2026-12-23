@@ -10,9 +10,11 @@
 const state = {
   entries: [],
   features: [],
+  interconnects: [],
   query: "",
   kind: "all",
   featuresOn: new Set(), // required features (AND)
+  interOn: new Set(), // required interconnects (AND)
   sort: { key: "name", dir: 1 },
   open: new Set(), // expanded entry ids
 };
@@ -87,6 +89,7 @@ function matches(e) {
       e.id,
       ...entrySocs(e),
       ...entryFeatures(e),
+      ...e.interconnects,
     ].join(" ").toLowerCase();
     if (!hay.includes(q)) return false;
   }
@@ -94,6 +97,11 @@ function matches(e) {
   if (state.featuresOn.size) {
     const feats = new Set(entryFeatures(e));
     for (const f of state.featuresOn) if (!feats.has(f)) return false;
+  }
+
+  if (state.interOn.size) {
+    const ic = new Set(e.interconnects || []);
+    for (const i of state.interOn) if (!ic.has(i)) return false;
   }
   return true;
 }
@@ -268,6 +276,18 @@ function detailsRow(e) {
     grid.appendChild(featSec);
   }
 
+  // 4. interconnects (from the census yaml)
+  if ((e.interconnects || []).length) {
+    const icSec = el("div");
+    icSec.appendChild(el("h3", null, "Interconnects"));
+    const tags = el("div", "feature-tags");
+    for (const i of e.interconnects) {
+      tags.appendChild(el("span", "feature-tag", i));
+    }
+    icSec.appendChild(tags);
+    grid.appendChild(icSec);
+  }
+
   box.appendChild(grid);
   td.appendChild(box);
   tr.appendChild(td);
@@ -309,12 +329,42 @@ function initFilters() {
     ff.appendChild(chip);
   }
 
+  const inf = $("#interconnect-filter");
+  if (inf) {
+    for (const i of state.interconnects) {
+      const chip = el("span", "feature-chip interconnect-chip", i);
+      chip.title = "Filter by interconnect: " + i;
+      chip.addEventListener("click", () => {
+        if (state.interOn.has(i)) {
+          state.interOn.delete(i);
+          chip.classList.remove("on");
+        } else {
+          state.interOn.add(i);
+          chip.classList.add("on");
+        }
+        updateInterconnectClear();
+        render();
+      });
+      inf.appendChild(chip);
+    }
+    $("#interconnect-clear").addEventListener("click", () => {
+      state.interOn.clear();
+      inf.querySelectorAll(".feature-chip").forEach((c) => c.classList.remove("on"));
+      updateInterconnectClear();
+      render();
+    });
+  }
+
   $("#feature-clear").addEventListener("click", () => {
     state.featuresOn.clear();
-    document.querySelectorAll(".feature-chip").forEach((c) => c.classList.remove("on"));
+    document.querySelectorAll("#feature-filter .feature-chip").forEach((c) => c.classList.remove("on"));
     updateFeatureClear();
     render();
   });
+}
+
+function updateInterconnectClear() {
+  $("#interconnect-clear").classList.toggle("visible", state.interOn.size > 0);
 }
 
 function updateFeatureClear() {
@@ -342,6 +392,7 @@ fetch("census.json")
   .then((bundle) => {
     state.entries = bundle.entries;
     state.features = bundle.features;
+    state.interconnects = bundle.interconnects || [];
     initFilters();
     initSort();
     render();

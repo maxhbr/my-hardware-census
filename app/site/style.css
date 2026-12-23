@@ -122,6 +122,10 @@ header .sub {
   border-color: var(--accent-2);
 }
 
+.interconnect-chip {
+  border-style: dashed;
+}
+
 .feature-clear {
   color: var(--warn);
   font-size: 11px;

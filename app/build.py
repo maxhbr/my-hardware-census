@@ -119,6 +119,7 @@ def main():
                 or (yml.relative_to(base).parts[0] if yml.relative_to(base).parts else None),
                 "count": census.get("count"),
                 "urls": census.get("urls") or [],
+                "interconnects": census.get("interconnects") or [],
                 "links": {
                     k: v for k, v in census.items() if k in LINK_LABELS and v
                 },
@@ -178,9 +179,16 @@ def main():
                 feats.add(f.split(":")[0])
     features = sorted(feats)
 
+    # collect the union of interconnects for the filter
+    iconns = set()
+    for e in entries:
+        iconns.update(e.get("interconnects") or [])
+    interconnects = sorted(iconns)
+
     bundle = {
         "generated_at": None,  # set below; non-deterministic for reproducibility
         "features": features,
+        "interconnects": interconnects,
         "entries": entries,
     }
     # write deterministic JSON (no timestamp: keeps builds reproducible)
