@@ -5,4 +5,6 @@ census:
     - https://www.raspberrypi.com/products/raspberry-pi-zero/
   soc: bcm2835
   linux: arch/arm/boot/dts/broadcom/bcm2835-rpi-zero.dts
+  interconnects:
+    - raspberrypi-40pins-header
   count: 1

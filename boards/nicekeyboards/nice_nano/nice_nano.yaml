@@ -11,6 +11,8 @@ census:
     - https://nicekeyboards.com/nice-nano/
     - https://docs.splitkb.com/product-guides/nice-nano/flashing
     - https://github.com/zmkfirmware/zmk/tree/main/app/boards/nicekeyboards/nice_nano
+  interconnects:
+    - sparkfun,pro-micro-gpio
   count: 17
 # mail-evidenced count is 17 (handoff said 18; the difference is likely the
 # cancelled order #12082). Zephyr upstream has NO nice_nano board (PR #80100

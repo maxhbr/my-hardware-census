@@ -4,4 +4,6 @@ census:
   urls:
     - https://docs.zephyrproject.org/latest/boards/ti/cc3235sf_launchxl/doc/index.html
   zephyr: boards/ti/cc3235sf_launchxl/cc3235sf_launchxl.yaml
+  interconnects:
+    - ti,boosterpack-header
   count: 1

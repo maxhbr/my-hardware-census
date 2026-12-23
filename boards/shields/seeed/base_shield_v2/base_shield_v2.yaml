@@ -3,4 +3,7 @@ census:
   full_name: Seeed Base Shield V2 (Arduino, Grove)
   urls:
     - https://wiki.seeedstudio.com/Base_Shield_V2/
+  interconnects:
+    - arduino-header-r3
+    - grove-header
   count: 1

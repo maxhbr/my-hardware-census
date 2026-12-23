@@ -6,4 +6,6 @@ census:
   urls:
     - https://www.az-delivery.de/products/esp32-d1-r32-board
   soc: esp32
+  interconnects:
+    - arduino-header-r3
   count: 1

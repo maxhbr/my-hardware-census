@@ -3,4 +3,6 @@ census:
   full_name: Adafruit FeatherWing Proto
   urls:
     - https://www.adafruit.com/product/2884
+  interconnects:
+    - adafruit-feather-header
   count: 1

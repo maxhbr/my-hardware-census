@@ -8,4 +8,6 @@ census:
   riot: boards/seeeduino_xiao/doc.md
   nuttx: boards/arm/samd2l2/xiao-seeeduino
   platformio-docs: docs/hardware/boards/atmelsam/seeed-xiao.md
+  interconnects:
+    - seeed,xiao-gpio
   count: 3

@@ -5,4 +5,6 @@ census:
   zephyr: boards/seeed/xiao_mg24/xiao_mg24.yaml
   urls:
     - https://docs.zephyrproject.org/latest/boards/seeed/xiao_mg24/doc/index.html
+  interconnects:
+    - seeed,xiao-gpio
   count: 1

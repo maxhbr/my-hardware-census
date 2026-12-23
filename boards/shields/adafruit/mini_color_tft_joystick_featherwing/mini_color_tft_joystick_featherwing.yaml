@@ -3,4 +3,6 @@ census:
   full_name: Adafruit Mini Color TFT + Joystick FeatherWing
   urls:
     - https://www.adafruit.com/product/3321
+  interconnects:
+    - adafruit-feather-header
   count: 1

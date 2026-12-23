@@ -6,4 +6,7 @@ census:
   nuttx: boards/arm/rp23xx/xiao-rp2350
   urls:
     - https://docs.zephyrproject.org/latest/boards/seeed/xiao_rp2350/doc/index.html
+  interconnects:
+    - seeed,xiao-gpio
+    - seeed,xiao-expand
   count: 1

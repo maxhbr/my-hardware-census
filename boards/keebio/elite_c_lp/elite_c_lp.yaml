@@ -7,6 +7,8 @@ census:
   urls:
     - https://keeb.io/products/elite-c-low-profile-version-usb-c-pro-micro-replacement-atmega32u4
     - https://docs.splitkb.com/product-guides/elite-c/pinout
+  interconnects:
+    - sparkfun,pro-micro-gpio
   count: 1
 # B-stock = 2.0mm PCB instead of 1.6mm (cosmetic). Zephyr has no AVR/ATmega
 # support; QMK is the reference firmware

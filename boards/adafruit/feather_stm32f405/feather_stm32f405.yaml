@@ -6,4 +6,6 @@ census:
   zephyr: boards/adafruit/feather_stm32f405/adafruit_feather_stm32f405.yaml
   micropython: ports/stm32/boards/ADAFRUIT_F405_EXPRESS/mpconfigboard.h
   platformio-docs: docs/hardware/boards/ststm32/adafruit-feather-f405.md
+  interconnects:
+    - adafruit-feather-header
   count: 2

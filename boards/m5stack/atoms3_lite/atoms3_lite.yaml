@@ -8,5 +8,7 @@ census:
   urls:
     - https://docs.m5stack.com/en/core/AtomS3-Lite
     - https://docs.zephyrproject.org/latest/boards/m5stack/m5stack_atoms3_lite/doc/index.html
+  interconnects:
+    - grove-header
   count: 1
 # separate Zephyr/MP board from the full AtomS3 (which has the 0.85" LCD)

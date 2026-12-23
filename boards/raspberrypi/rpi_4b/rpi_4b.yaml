@@ -6,4 +6,6 @@ census:
     - https://docs.zephyrproject.org/latest/boards/raspberrypi/rpi_4b/doc/index.html
   zephyr: boards/raspberrypi/rpi_4b/rpi_4b.yaml
   linux: arch/arm/boot/dts/broadcom/bcm2711-rpi-4-b.dts
+  interconnects:
+    - raspberrypi-40pins-header
   count: 1

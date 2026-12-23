@@ -8,6 +8,8 @@ census:
   micropython: ports/rp2/boards/RPI_PICO/mpconfigboard.h
   riot: boards/rpi-pico/doc.md
   platformio-docs: docs/hardware/boards/raspberrypi/pico.md
+  interconnects:
+    - raspberrypi,pico-header
   count: 3
   # 2x BerryBase order 204821 (2021-04-09) + 1x Reichelt I-142586 (2022-04-28)
   # (the handoff's +1 overlap came from a never-ordered 2022 AliExpress cart

@@ -6,4 +6,6 @@ census:
   nuttx: boards/arm/rp2040/w5500-evb-pico
   urls:
     - https://docs.zephyrproject.org/latest/boards/wiznet/w5500_evb_pico/doc/index.html
+  interconnects:
+    - raspberrypi,pico-header
   count: 1

@@ -7,4 +7,8 @@ census:
   platformio-docs: docs/hardware/boards/ststm32/disco-h747xi.md
   urls:
     - https://docs.zephyrproject.org/latest/boards/st/stm32h747i_disco/doc/index.html
+  interconnects:
+    - arduino-header-r3
+    - st,stmod-plus-connector
+    - digilent,pmod
   count: 1

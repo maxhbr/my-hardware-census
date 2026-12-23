@@ -2,4 +2,6 @@ census:
   type: sensor
   full_name: Quectel L76K GNSS module (Seeed breakout for XIAO)
   soc: L76K
+  interconnects:
+    - seeed,xiao-gpio
   count: 1

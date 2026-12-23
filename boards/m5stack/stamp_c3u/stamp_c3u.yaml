@@ -5,6 +5,8 @@ census:
   urls:
     - https://docs.m5stack.com/en/core/Stamp-C3U_Mate
   # no Zephyr board: local checkout has stamp_c3 but no stamp_c3u variant
+  interconnects:
+    - m5stack-stamp-socket
   count: 2
   # Mouser order 29542995 (2023-07-18, 2x EUR 5.97): M5Stack SKU K122 =
   # Stamp-C3U Mate (per docs.m5stack.com/en/core/Stamp-C3U_Mate); the Mouser

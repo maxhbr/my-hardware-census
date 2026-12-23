@@ -4,4 +4,6 @@ census:
   urls:
     - https://docs.zephyrproject.org/latest/boards/nordic/nrf7002dk/doc/index.html
   zephyr: boards/nordic/nrf7002dk/nrf7002dk_nrf5340_cpuapp.yaml
+  interconnects:
+    - arduino-header-r3
   count: 1

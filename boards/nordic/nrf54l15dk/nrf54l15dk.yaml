@@ -5,4 +5,6 @@ census:
   riot: boards/nrf54l15dk/doc.md
   urls:
     - https://docs.zephyrproject.org/latest/boards/nordic/nrf54l15dk/doc/index.html
+  interconnects:
+    - nordic,expansion-board-header
   count: 2

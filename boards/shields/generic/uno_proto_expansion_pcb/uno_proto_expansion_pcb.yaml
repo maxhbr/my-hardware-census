@@ -2,6 +2,8 @@
 census:
   type: shield
   full_name: EPMK UNO prototype expansion PCB
+  interconnects:
+    - arduino-header-r3
   count: 10
 # 10-pack
 # purchased: 2022-01-02 304-2421518-4201946

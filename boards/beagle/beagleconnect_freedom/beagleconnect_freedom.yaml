@@ -5,4 +5,6 @@ census:
     - https://docs.zephyrproject.org/latest/boards/beagle/beagleconnect_freedom/doc/index.html
   # production revision C7 uses the CC1352P7 (pre-production C5 used CC1352P)
   zephyr: boards/beagle/beagleconnect_freedom/beagleconnect_freedom_cc1352p7_C7.yaml
+  interconnects:
+    - mikro-bus
   count: 1

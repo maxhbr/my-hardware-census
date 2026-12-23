@@ -7,4 +7,6 @@ census:
     - https://docs.arduino.cc/hardware/nano/
   soc: atmega328p
   riot: boards/arduino-nano/doc.md
+  interconnects:
+    - arduino-nano-header
   count: 2

@@ -8,4 +8,6 @@ census:
     - https://store.arduino.cc/products/arduino-uno-rev3
   soc: atmega328p
   riot: boards/arduino-uno/doc.md
+  interconnects:
+    - arduino-header-r3
   count: 1

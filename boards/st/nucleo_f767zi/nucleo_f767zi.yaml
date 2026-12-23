@@ -8,4 +8,7 @@ census:
   zephyr: boards/st/nucleo_f767zi/nucleo_f767zi.yaml
   micropython: ports/stm32/boards/NUCLEO_F767ZI/mpconfigboard.h
   riot: boards/nucleo-f767zi/doc.md
+  interconnects:
+    - arduino-header-r3
+    - st-morpho-header
   count: 1

@@ -5,4 +5,6 @@ census:
   full_name: LOLIN D1 mini Relay Shield
   urls:
     - https://www.wemos.cc/en/latest/d1_mini_shield/relay.html
+  interconnects:
+    - d1-mini-header
   count: 1

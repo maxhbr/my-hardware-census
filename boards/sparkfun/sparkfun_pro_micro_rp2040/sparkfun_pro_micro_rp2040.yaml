@@ -5,4 +5,6 @@ census:
     - https://docs.zephyrproject.org/latest/boards/sparkfun/pro_micro_rp2040/doc/index.html
   zephyr: boards/sparkfun/pro_micro_rp2040/sparkfun_pro_micro_rp2040.yaml
   micropython: ports/rp2/boards/SPARKFUN_PROMICRO/mpconfigboard.h
+  interconnects:
+    - sparkfun,pro-micro-gpio
   count: 1

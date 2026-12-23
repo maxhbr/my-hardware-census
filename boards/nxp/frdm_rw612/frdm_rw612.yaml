@@ -4,4 +4,7 @@ census:
   zephyr: boards/nxp/frdm_rw612/frdm_rw612.yaml
   urls:
     - https://docs.zephyrproject.org/latest/boards/nxp/frdm_rw612/doc/index.html
+  interconnects:
+    - arduino-header-r3
+    - mikro-bus
   count: 1

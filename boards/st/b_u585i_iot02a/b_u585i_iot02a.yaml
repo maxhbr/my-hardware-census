@@ -8,4 +8,8 @@ census:
   riot: boards/b-u585i-iot02a/doc.md
   nuttx: boards/arm/stm32u5/b-u585i-iot02a
   platformio-docs: docs/hardware/boards/ststm32/disco-b-u585i-iot02a.md
+  interconnects:
+    - arduino-header-r3
+    - st,stmod-plus-connector
+    - digilent,pmod
   count: 1

@@ -5,4 +5,7 @@ census:
   urls:
     - https://docs.zephyrproject.org/latest/boards/shields/arduino_uno_click/doc/index.html
     - https://www.mikroe.com/arduino-uno-click-shield
+  interconnects:
+    - arduino-header-r3
+    - mikro-bus
   count: 2

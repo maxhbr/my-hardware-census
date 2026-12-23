@@ -5,4 +5,6 @@ census:
   nuttx: boards/arm/ra4/xiao-ra4m1
   urls:
     - https://docs.zephyrproject.org/latest/boards/seeed/xiao_ra4m1/doc/index.html
+  interconnects:
+    - seeed,xiao-gpio
   count: 3

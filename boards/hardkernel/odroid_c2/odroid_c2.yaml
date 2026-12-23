@@ -6,4 +6,6 @@ census:
     - https://www.hardkernel.com/shop/odroid-c2/
   soc: s905
   linux: arch/arm64/boot/dts/amlogic/meson-gxbb-odroidc2.dts
+  interconnects:
+    - raspberrypi-40pins-header
   count: 1

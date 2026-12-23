@@ -3,6 +3,8 @@ census:
   full_name: 'AZDelivery 2.4" TFT LCD touch shield (ILI9341 + XPT2046)'
   urls:
     - https://www.az-delivery.de/products/2-4-tft-lcd-touch-display
+  interconnects:
+    - arduino-header-r3
   count: 1
 # UNO footprint 2.4" 240x320 TFT touch shield
 # purchased: 2023-12-20 305-3256276-8799546

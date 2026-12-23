@@ -5,6 +5,8 @@ census:
   full_name: W5100 Ethernet shield (Arduino UNO/Mega)
   soc: w5100
   linux: Documentation/devicetree/bindings/net/wiznet,w5100.yaml
+  interconnects:
+    - arduino-header-r3
   count: 1
 # Wiznet W5100 ethernet shield (classic 2014-era)
 # wiznet provider alternative - use generic

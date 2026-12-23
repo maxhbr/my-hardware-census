@@ -5,4 +5,7 @@ census:
   micropython: ports/stm32/boards/STM32H7B3I_DK/mpconfigboard.h
   urls:
     - https://docs.zephyrproject.org/latest/boards/st/stm32h7b3i_dk/doc/index.html
+  interconnects:
+    - arduino-header-r3
+    - st,stmod-plus-connector
   count: 1

@@ -6,4 +6,6 @@ census:
   zephyr: boards/bbc/microbit_v2/bbc_microbit_v2.yaml
   riot: boards/microbit-v2/doc.md
   platformio-docs: docs/hardware/boards/nordicnrf52/bbcmicrobit-v2.md
+  interconnects:
+    - microbit,edge-connector
   count: 1

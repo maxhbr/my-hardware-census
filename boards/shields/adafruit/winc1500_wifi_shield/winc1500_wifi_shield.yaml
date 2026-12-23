@@ -4,4 +4,6 @@ census:
   urls:
     - https://www.adafruit.com/product/3653
   soc: atwinc1500
+  interconnects:
+    - arduino-header-r3
   count: 1

@@ -4,4 +4,7 @@ census:
   zephyr: boards/shields/adafruit_2_8_tft_touch_v2/adafruit_2_8_tft_touch_v2.overlay
   urls:
     - https://docs.zephyrproject.org/latest/boards/shields/adafruit_2_8_tft_touch_v2/doc/index.html
+  interconnects:
+    - arduino-header-r3
+    - arduino-nano-header
   count: 2

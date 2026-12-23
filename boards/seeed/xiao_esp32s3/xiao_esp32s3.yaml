@@ -8,6 +8,8 @@ census:
   riot: boards/seeedstudio-xiao-esp32s3/doc.md
   nuttx: boards/xtensa/esp32s3/esp32s3-xiao
   platformio-docs: docs/hardware/boards/espressif32/seeed-xiao-esp32s3.md
+  interconnects:
+    - seeed,xiao-gpio
   count: 2
   variants:
     - name: XIAO ESP32S3

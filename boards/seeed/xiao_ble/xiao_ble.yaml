@@ -6,6 +6,8 @@ census:
   zephyr: boards/seeed/xiao_ble/xiao_ble.yaml
   micropython: ports/nrf/boards/SEEED_XIAO_NRF52/mpconfigboard.h
   riot: boards/seeedstudio-xiao-nrf52840/doc.md
+  interconnects:
+    - seeed,xiao-gpio
   count: 17
   variants:
     - name: XIAO BLE

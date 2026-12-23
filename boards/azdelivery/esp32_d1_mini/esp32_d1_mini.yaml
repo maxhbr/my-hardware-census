@@ -6,4 +6,6 @@ census:
   urls:
     - https://www.az-delivery.de/products/esp32-d1-mini
   soc: esp32
+  interconnects:
+    - d1-mini-header
   count: 1

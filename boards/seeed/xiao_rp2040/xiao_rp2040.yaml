@@ -6,4 +6,6 @@ census:
   nuttx: boards/arm/rp2040/seeed-xiao-rp2040
   urls:
     - https://docs.zephyrproject.org/latest/boards/seeed/xiao_rp2040/doc/index.html
+  interconnects:
+    - seeed,xiao-gpio
   count: 2

@@ -4,6 +4,8 @@ census:
   zephyr: boards/seeed/xiao_nrf54l15/xiao_nrf54l15_nrf54l15_cpuapp.yaml
   urls:
     - https://docs.zephyrproject.org/latest/boards/seeed/xiao_nrf54l15/doc/index.html
+  interconnects:
+    - seeed,xiao-gpio
   count: 7
   variants:
     - name: XIAO nRF54L15

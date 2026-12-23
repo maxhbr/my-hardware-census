@@ -7,4 +7,6 @@ census:
     - https://www.az-delivery.de/products/d1-mini
   soc: esp8266
   micropython: ports/esp8266/boards/ESP8266_GENERIC/mpconfigboard.h
+  interconnects:
+    - d1-mini-header
   count: 1

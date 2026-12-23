@@ -7,4 +7,7 @@ census:
     - https://docs.zephyrproject.org/latest/boards/st/nucleo_h745zi_q/doc/index.html
   zephyr: boards/st/nucleo_h745zi_q/nucleo_h745zi_q_stm32h745xx_m7.yaml
   platformio-docs: docs/hardware/boards/ststm32/nucleo-h745zi-q.md
+  interconnects:
+    - arduino-header-r3
+    - st-morpho-header
   count: 1

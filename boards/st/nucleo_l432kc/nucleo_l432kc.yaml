@@ -8,4 +8,6 @@ census:
   zephyr: boards/st/nucleo_l432kc/nucleo_l432kc.yaml
   micropython: ports/stm32/boards/NUCLEO_L432KC/mpconfigboard.h
   riot: boards/nucleo-l432kc/doc.md
+  interconnects:
+    - arduino-nano-header
   count: 1

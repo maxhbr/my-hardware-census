@@ -7,4 +7,6 @@ census:
     - https://www.sainsmart.com/products/leonardo-r3-atmega32u4-arduino-compatible
   soc: atmega32u4
   riot: boards/arduino-leonardo/doc.md
+  interconnects:
+    - arduino-header-r3
   count: 1

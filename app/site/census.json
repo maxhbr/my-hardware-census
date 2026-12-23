@@ -3,6 +3,9 @@
   {
    "count": 1,
    "id": "boards/adafruit/feather_nrf52840/feather_nrf52840.yaml",
+   "interconnects": [
+    "adafruit-feather-header"
+   ],
    "kind": "board",
    "links": {
     "platformio-docs": "docs/hardware/boards/nordicnrf52/adafruit-feather-nrf52840.md",
@@ -49,6 +52,9 @@
   {
    "count": 2,
    "id": "boards/adafruit/feather_stm32f405/feather_stm32f405.yaml",
+   "interconnects": [
+    "adafruit-feather-header"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/stm32/boards/ADAFRUIT_F405_EXPRESS/mpconfigboard.h",
@@ -92,6 +98,7 @@
   {
    "count": 1,
    "id": "boards/adafruit/trinket_m0/trinket_m0.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "micropython": "ports/samd/boards/ADAFRUIT_TRINKET_M0/mpconfigboard.h",
@@ -140,6 +147,9 @@
   {
    "count": 1,
    "id": "boards/arduino/nano_33_ble_sense/nano_33_ble_sense.yaml",
+   "interconnects": [
+    "arduino-nano-header"
+   ],
    "kind": "board",
    "links": {
     "zephyr": "boards/arduino/nano_33_ble/arduino_nano_33_ble_nrf52840_sense_rev1.yaml"
@@ -183,6 +193,9 @@
   {
    "count": 2,
    "id": "boards/arduino/nano_v3/nano_v3.yaml",
+   "interconnects": [
+    "arduino-nano-header"
+   ],
    "kind": "board",
    "links": {
     "riot": "boards/arduino-nano/doc.md"
@@ -209,6 +222,9 @@
   {
    "count": 1,
    "id": "boards/arduino/uno_r3/uno_r3.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "board",
    "links": {
     "riot": "boards/arduino-uno/doc.md"
@@ -236,6 +252,9 @@
   {
    "count": 1,
    "id": "boards/azdelivery/d1_mini/d1_mini.yaml",
+   "interconnects": [
+    "d1-mini-header"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/esp8266/boards/ESP8266_GENERIC/mpconfigboard.h"
@@ -262,6 +281,9 @@
   {
    "count": 1,
    "id": "boards/azdelivery/esp32_d1_mini/esp32_d1_mini.yaml",
+   "interconnects": [
+    "d1-mini-header"
+   ],
    "kind": "board",
    "links": {},
    "name": "AZDelivery ESP32 D1 Mini (Wemos D1 mini ESP32 clone)",
@@ -284,6 +306,7 @@
   {
    "count": 1,
    "id": "boards/azdelivery/esp32_devkitc_v4/esp32_devkitc_v4.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "zephyr": "boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml"
@@ -338,6 +361,7 @@
   {
    "count": 2,
    "id": "boards/azdelivery/esp32_nodemcu/esp32_nodemcu.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "zephyr": "boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml"
@@ -392,6 +416,9 @@
   {
    "count": 1,
    "id": "boards/azdelivery/esp32_nodemcu_d1_r32/esp32_nodemcu_d1_r32.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "board",
    "links": {},
    "name": "AZDelivery ESP32 NodeMCU D1 R32 (Wemos D1 R32 form factor)",
@@ -414,6 +441,7 @@
   {
    "count": 1,
    "id": "boards/azdelivery/nodemcu_v2/nodemcu_v2.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "micropython": "ports/esp8266/boards/ESP8266_GENERIC/mpconfigboard.h",
@@ -442,6 +470,9 @@
   {
    "count": 1,
    "id": "boards/bbc/microbit_v2/microbit_v2.yaml",
+   "interconnects": [
+    "microbit,edge-connector"
+   ],
    "kind": "board",
    "links": {
     "platformio-docs": "docs/hardware/boards/nordicnrf52/bbcmicrobit-v2.md",
@@ -483,6 +514,9 @@
   {
    "count": 1,
    "id": "boards/beagle/beagleconnect_freedom/beagleconnect_freedom.yaml",
+   "interconnects": [
+    "mikro-bus"
+   ],
    "kind": "board",
    "links": {
     "zephyr": "boards/beagle/beagleconnect_freedom/beagleconnect_freedom_cc1352p7_C7.yaml"
@@ -526,6 +560,7 @@
   {
    "count": 4,
    "id": "boards/digistump/digispark/digispark.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {},
    "name": "Digispark ATtiny85 dev board (micro-USB)",
@@ -548,6 +583,9 @@
   {
    "count": 1,
    "id": "boards/diymore/esp32c6_oled/esp32c6_oled.yaml",
+   "interconnects": [
+    "seeed,xiao-gpio"
+   ],
    "kind": "board",
    "links": {},
    "name": "diymore ESP32-C6 board with 1.3\" OLED (XIAO-style)",
@@ -568,6 +606,7 @@
   {
    "count": 2,
    "id": "boards/espressif/esp32_devkitc/esp32_devkitc.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "zephyr": "boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml"
@@ -655,6 +694,7 @@
   {
    "count": 1,
    "id": "boards/espressif/esp32c3_devkitm/esp32c3_devkitm.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "platformio-docs": "docs/hardware/boards/espressif32/esp32-c3-devkitm-1.md",
@@ -707,6 +747,7 @@
   {
    "count": 1,
    "id": "boards/espressif/esp32c6_devkitc/esp32c6_devkitc.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "zephyr": "boards/espressif/esp32c6_devkitc/esp32c6_devkitc_hpcore.yaml"
@@ -760,6 +801,7 @@
   {
    "count": 1,
    "id": "boards/espressif/esp32h2_devkitm/esp32h2_devkitm.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "nuttx": "boards/risc-v/esp32h2/esp32h2-devkit",
@@ -815,6 +857,7 @@
   {
    "count": 2,
    "id": "boards/espressif/esp32s3_box3/esp32s3_box3.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "zephyr": "boards/espressif/esp32s3_box3/esp32s3_box3_procpu.yaml"
@@ -857,6 +900,7 @@
   {
    "count": 1,
    "id": "boards/espressif/esp32s3_devkitc/esp32s3_devkitc.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "nuttx": "boards/xtensa/esp32s3/esp32s3-devkit",
@@ -915,6 +959,7 @@
   {
    "count": 1,
    "id": "boards/espressif/esp_wrover_kit/esp_wrover_kit.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "nuttx": "boards/xtensa/esp32/esp32-wrover-kit",
@@ -970,6 +1015,7 @@
   {
    "count": 1,
    "id": "boards/flipper/flipper_zero_wifi_devboard/flipper_zero_wifi_devboard.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {},
    "name": "Flipper Zero WiFi Devboard (ESP32-S2)",
@@ -992,6 +1038,7 @@
   {
    "count": 1,
    "id": "boards/friendlyelec/nanopi_r6c/nanopi_r6c.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "linux": "arch/arm64/boot/dts/rockchip/rk3588s-nanopi-r6c.dts"
@@ -1018,6 +1065,7 @@
   {
    "count": 1,
    "id": "boards/generic/esp32_cam/esp32_cam.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {},
    "name": "ESP32-CAM kit (KeeYees; incl. OV2640 camera + FT232 USB-TTL)",
@@ -1040,6 +1088,7 @@
   {
    "count": 4,
    "id": "boards/generic/esp32c3_supermini/esp32c3_supermini.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "zephyr": "boards/others/esp32c3_supermini/esp32c3_supermini.yaml"
@@ -1087,6 +1136,9 @@
   {
    "count": 4,
    "id": "boards/generic/pro_micro_clone/pro_micro_clone.yaml",
+   "interconnects": [
+    "sparkfun,pro-micro-gpio"
+   ],
    "kind": "board",
    "links": {},
    "name": "SP-Cow Pro Micro clone (ATmega32U4, micro-USB)",
@@ -1109,6 +1161,7 @@
   {
    "count": 1,
    "id": "boards/generic/stm32h750_dev/stm32h750_dev.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {},
    "name": "MiOYOOW STM32H750VBT6 dev board (Cortex-M7, TF slot)",
@@ -1129,6 +1182,7 @@
   {
    "count": 1,
    "id": "boards/generic/w801/w801.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {},
    "name": "WinnerMicro W801 board (XT804, WiFi 4 + BLE 4.2)",
@@ -1155,6 +1209,7 @@
   {
    "count": 1,
    "id": "boards/guition/esp32p4_c6_dev/esp32p4_c6_dev.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {},
    "name": "GUITION ESP32-P4 + ESP32-C6 dev board (JC-ESP32P4-M3-DEV)",
@@ -1177,6 +1232,9 @@
   {
    "count": 1,
    "id": "boards/hardkernel/odroid_c2/odroid_c2.yaml",
+   "interconnects": [
+    "raspberrypi-40pins-header"
+   ],
    "kind": "board",
    "links": {
     "linux": "arch/arm64/boot/dts/amlogic/meson-gxbb-odroidc2.dts"
@@ -1204,6 +1262,9 @@
   {
    "count": 1,
    "id": "boards/keebio/elite_c_lp/elite_c_lp.yaml",
+   "interconnects": [
+    "sparkfun,pro-micro-gpio"
+   ],
    "kind": "board",
    "links": {},
    "name": "Keebio Elite-C V4 Low Profile (ATmega32U4)",
@@ -1227,6 +1288,7 @@
   {
    "count": 1,
    "id": "boards/lilygo/ttgo_t_display/ttgo_t_display.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {},
    "name": "LilyGO TTGO T-Display (ESP32 + 1.14\" LCD)",
@@ -1249,6 +1311,7 @@
   {
    "count": 1,
    "id": "boards/luckfox/pico_mini_rv1103/pico_mini_rv1103.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {},
    "name": "Luckfox Pico Mini (RV1103, 64MB)",
@@ -1273,6 +1336,9 @@
   {
    "count": 1,
    "id": "boards/m5stack/atoms3_lite/atoms3_lite.yaml",
+   "interconnects": [
+    "grove-header"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/esp32/boards/M5STACK_ATOMS3_LITE/mpconfigboard.h",
@@ -1321,6 +1387,10 @@
   {
    "count": 1,
    "id": "boards/m5stack/m5stack_cores3/m5stack_cores3.yaml",
+   "interconnects": [
+    "m5stack,mbus-header",
+    "grove-header"
+   ],
    "kind": "board",
    "links": {
     "platformio-docs": "docs/hardware/boards/espressif32/m5stack-cores3.md",
@@ -1368,6 +1438,7 @@
   {
    "count": 1,
    "id": "boards/m5stack/m5stickc_plus2/m5stickc_plus2.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "platformio-docs": "docs/hardware/boards/espressif32/m5stack-stickc-plus2.md"
@@ -1394,6 +1465,9 @@
   {
    "count": 2,
    "id": "boards/m5stack/stamp_c3/stamp_c3.yaml",
+   "interconnects": [
+    "m5stack-stamp-socket"
+   ],
    "kind": "board",
    "links": {
     "platformio-docs": "docs/hardware/boards/espressif32/m5stack-stamp-c3.md",
@@ -1435,6 +1509,9 @@
   {
    "count": 2,
    "id": "boards/m5stack/stamp_c3u/stamp_c3u.yaml",
+   "interconnects": [
+    "m5stack-stamp-socket"
+   ],
    "kind": "board",
    "links": {},
    "name": "M5Stamp C3U",
@@ -1457,6 +1534,7 @@
   {
    "count": 1,
    "id": "boards/minew/ms88sf2_eval_kit/ms88sf2_eval_kit.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {},
    "name": "MinewSemi MS88EX2 development kit (MS88SF2, nRF52840)",
@@ -1479,6 +1557,7 @@
   {
    "count": 1,
    "id": "boards/minewsemi/me54be01/me54be01.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {},
    "name": "MinewSemi ME54BE01 development board (nRF54L15)",
@@ -1502,6 +1581,9 @@
   {
    "count": 17,
    "id": "boards/nicekeyboards/nice_nano/nice_nano.yaml",
+   "interconnects": [
+    "sparkfun,pro-micro-gpio"
+   ],
    "kind": "board",
    "links": {
     "zephyr": "boards/others/promicro_nrf52840/promicro_nrf52840.yaml"
@@ -1550,6 +1632,7 @@
   {
    "count": 3,
    "id": "boards/nordic/nrf52840dongle/nrf52840dongle.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "zephyr": "boards/nordic/nrf52840dongle/nrf52840dongle_nrf52840.yaml"
@@ -1594,6 +1677,9 @@
   {
    "count": 2,
    "id": "boards/nordic/nrf54l15dk/nrf54l15dk.yaml",
+   "interconnects": [
+    "nordic,expansion-board-header"
+   ],
    "kind": "board",
    "links": {
     "riot": "boards/nrf54l15dk/doc.md",
@@ -1642,6 +1728,9 @@
   {
    "count": 1,
    "id": "boards/nordic/nrf7002dk/nrf7002dk.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "board",
    "links": {
     "zephyr": "boards/nordic/nrf7002dk/nrf7002dk_nrf5340_cpuapp.yaml"
@@ -1685,6 +1774,7 @@
   {
    "count": 1,
    "id": "boards/nordic/nrf7002ek/nrf7002ek.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {},
    "name": "nRF7002 EK",
@@ -1707,6 +1797,10 @@
   {
    "count": 1,
    "id": "boards/nxp/frdm_rw612/frdm_rw612.yaml",
+   "interconnects": [
+    "arduino-header-r3",
+    "mikro-bus"
+   ],
    "kind": "board",
    "links": {
     "zephyr": "boards/nxp/frdm_rw612/frdm_rw612.yaml"
@@ -1761,6 +1855,9 @@
   {
    "count": 1,
    "id": "boards/phytec/reel_board/reel_board.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "board",
    "links": {
     "platformio-docs": "docs/hardware/boards/nordicnrf52/reel-board.md",
@@ -1808,6 +1905,7 @@
   {
    "count": 1,
    "id": "boards/pjrc/teensy40/teensy40.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "micropython": "ports/mimxrt/boards/TEENSY40/mpconfigboard.h",
@@ -1845,6 +1943,7 @@
   {
    "count": 1,
    "id": "boards/pjrc/teensy41/teensy41.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "micropython": "ports/mimxrt/boards/TEENSY41/mpconfigboard.h",
@@ -1885,6 +1984,9 @@
   {
    "count": 1,
    "id": "boards/raspberrypi/rpi_4b/rpi_4b.yaml",
+   "interconnects": [
+    "raspberrypi-40pins-header"
+   ],
    "kind": "board",
    "links": {
     "linux": "arch/arm/boot/dts/broadcom/bcm2711-rpi-4-b.dts",
@@ -1923,6 +2025,9 @@
   {
    "count": 3,
    "id": "boards/raspberrypi/rpi_pico/rpi_pico.yaml",
+   "interconnects": [
+    "raspberrypi,pico-header"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/rp2/boards/RPI_PICO/mpconfigboard.h",
@@ -1981,6 +2086,9 @@
   {
    "count": 1,
    "id": "boards/raspberrypi/rpi_zero/rpi_zero.yaml",
+   "interconnects": [
+    "raspberrypi-40pins-header"
+   ],
    "kind": "board",
    "links": {
     "linux": "arch/arm/boot/dts/broadcom/bcm2835-rpi-zero.dts"
@@ -2007,6 +2115,9 @@
   {
    "count": 2,
    "id": "boards/raspberrypi/rpi_zero_w/rpi_zero_w.yaml",
+   "interconnects": [
+    "raspberrypi-40pins-header"
+   ],
    "kind": "board",
    "links": {
     "linux": "arch/arm/boot/dts/broadcom/bcm2835-rpi-zero-w.dts"
@@ -2033,6 +2144,9 @@
   {
    "count": 1,
    "id": "boards/sainsmart/due/due.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "board",
    "links": {
     "riot": "boards/arduino-due/doc.md"
@@ -2059,6 +2173,9 @@
   {
    "count": 1,
    "id": "boards/sainsmart/leonardo/leonardo.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "board",
    "links": {
     "riot": "boards/arduino-leonardo/doc.md"
@@ -2085,6 +2202,9 @@
   {
    "count": 1,
    "id": "boards/sainsmart/mega_2560/mega_2560.yaml",
+   "interconnects": [
+    "arduino-mega-header"
+   ],
    "kind": "board",
    "links": {
     "riot": "boards/arduino-mega2560/doc.md"
@@ -2111,6 +2231,9 @@
   {
    "count": 3,
    "id": "boards/seeed/seeeduino_xiao/seeeduino_xiao.yaml",
+   "interconnects": [
+    "seeed,xiao-gpio"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/samd/boards/SEEED_XIAO_SAMD21/mpconfigboard.h",
@@ -2167,6 +2290,10 @@
   {
    "count": 2,
    "id": "boards/seeed/wio_terminal/wio_terminal.yaml",
+   "interconnects": [
+    "raspberrypi-40pins-header",
+    "grove-header"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/samd/boards/SEEED_WIO_TERMINAL/mpconfigboard.h",
@@ -2195,6 +2322,9 @@
   {
    "count": 17,
    "id": "boards/seeed/xiao_ble/xiao_ble.yaml",
+   "interconnects": [
+    "seeed,xiao-gpio"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/nrf/boards/SEEED_XIAO_NRF52/mpconfigboard.h",
@@ -2285,6 +2415,9 @@
   {
    "count": 3,
    "id": "boards/seeed/xiao_esp32c6/xiao_esp32c6.yaml",
+   "interconnects": [
+    "seeed,xiao-gpio"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/esp32/boards/SEEED_XIAO_ESP32C6/mpconfigboard.h",
@@ -2339,6 +2472,9 @@
   {
    "count": 2,
    "id": "boards/seeed/xiao_esp32s3/xiao_esp32s3.yaml",
+   "interconnects": [
+    "seeed,xiao-gpio"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/esp32/boards/SEEED_XIAO_ESP32S3/mpconfigboard.h",
@@ -2433,6 +2569,9 @@
   {
    "count": 1,
    "id": "boards/seeed/xiao_mg24/xiao_mg24.yaml",
+   "interconnects": [
+    "seeed,xiao-gpio"
+   ],
    "kind": "board",
    "links": {
     "zephyr": "boards/seeed/xiao_mg24/xiao_mg24.yaml"
@@ -2473,6 +2612,9 @@
   {
    "count": 7,
    "id": "boards/seeed/xiao_nrf54l15/xiao_nrf54l15.yaml",
+   "interconnects": [
+    "seeed,xiao-gpio"
+   ],
    "kind": "board",
    "links": {
     "zephyr": "boards/seeed/xiao_nrf54l15/xiao_nrf54l15_nrf54l15_cpuapp.yaml"
@@ -2555,6 +2697,9 @@
   {
    "count": 3,
    "id": "boards/seeed/xiao_ra4m1/xiao_ra4m1.yaml",
+   "interconnects": [
+    "seeed,xiao-gpio"
+   ],
    "kind": "board",
    "links": {
     "nuttx": "boards/arm/ra4/xiao-ra4m1",
@@ -2594,6 +2739,9 @@
   {
    "count": 2,
    "id": "boards/seeed/xiao_rp2040/xiao_rp2040.yaml",
+   "interconnects": [
+    "seeed,xiao-gpio"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/rp2/boards/SEEED_XIAO_RP2040/mpconfigboard.h",
@@ -2648,6 +2796,10 @@
   {
    "count": 1,
    "id": "boards/seeed/xiao_rp2350/xiao_rp2350.yaml",
+   "interconnects": [
+    "seeed,xiao-gpio",
+    "seeed,xiao-expand"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/rp2/boards/SEEED_XIAO_RP2350/mpconfigboard.h",
@@ -2705,6 +2857,10 @@
   {
    "count": 2,
    "id": "boards/shields/adafruit/adafruit_2_8_tft_touch_v2/adafruit_2_8_tft_touch_v2.yaml",
+   "interconnects": [
+    "arduino-header-r3",
+    "arduino-nano-header"
+   ],
    "kind": "shield",
    "links": {
     "zephyr": "boards/shields/adafruit_2_8_tft_touch_v2/adafruit_2_8_tft_touch_v2.overlay"
@@ -2729,6 +2885,9 @@
   {
    "count": 1,
    "id": "boards/shields/adafruit/featherwing_doubler/featherwing_doubler.yaml",
+   "interconnects": [
+    "adafruit-feather-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "Adafruit FeatherWing Doubler",
@@ -2748,6 +2907,9 @@
   {
    "count": 1,
    "id": "boards/shields/adafruit/featherwing_proto/featherwing_proto.yaml",
+   "interconnects": [
+    "adafruit-feather-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "Adafruit FeatherWing Proto",
@@ -2767,6 +2929,9 @@
   {
    "count": 1,
    "id": "boards/shields/adafruit/featherwing_tripler/featherwing_tripler.yaml",
+   "interconnects": [
+    "adafruit-feather-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "Adafruit FeatherWing Tripler Mini Kit",
@@ -2786,6 +2951,9 @@
   {
    "count": 1,
    "id": "boards/shields/adafruit/mini_color_tft_joystick_featherwing/mini_color_tft_joystick_featherwing.yaml",
+   "interconnects": [
+    "adafruit-feather-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "Adafruit Mini Color TFT + Joystick FeatherWing",
@@ -2805,6 +2973,9 @@
   {
    "count": 1,
    "id": "boards/shields/adafruit/winc1500_wifi_shield/winc1500_wifi_shield.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "shield",
    "links": {},
    "name": "Adafruit WINC1500 WiFi Shield (Arduino)",
@@ -2827,6 +2998,9 @@
   {
    "count": 1,
    "id": "boards/shields/azdelivery/cnc_shield_v3/cnc_shield_v3.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "shield",
    "links": {},
    "name": "AZDelivery CNC Shield V3 (for A4988/DRV8825)",
@@ -2846,6 +3020,9 @@
   {
    "count": 5,
    "id": "boards/shields/azdelivery/d1_mini_proto_shield/d1_mini_proto_shield.yaml",
+   "interconnects": [
+    "d1-mini-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "AZDelivery D1 Mini prototyping shield",
@@ -2865,6 +3042,9 @@
   {
    "count": 1,
    "id": "boards/shields/azdelivery/tft_touch_shield/tft_touch_shield.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "shield",
    "links": {},
    "name": "AZDelivery 2.4\" TFT LCD touch shield (ILI9341 + XPT2046)",
@@ -2884,6 +3064,9 @@
   {
    "count": 1,
    "id": "boards/shields/generic/cnc_ramps_shield/cnc_ramps_shield.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "shield",
    "links": {},
    "name": "Youmile CNC/RAMPS-style stepper control shield (UNO)",
@@ -2901,6 +3084,9 @@
   {
    "count": 1,
    "id": "boards/shields/generic/ethernet_w5100_shield/ethernet_w5100_shield.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "shield",
    "links": {
     "linux": "Documentation/devicetree/bindings/net/wiznet,w5100.yaml"
@@ -2925,6 +3111,7 @@
   {
    "count": 10,
    "id": "boards/shields/generic/mini_proto_shield_pcb/mini_proto_shield_pcb.yaml",
+   "interconnects": [],
    "kind": "shield",
    "links": {},
    "name": "EPMK mini prototype shield PCB (solderable)",
@@ -2942,6 +3129,9 @@
   {
    "count": 5,
    "id": "boards/shields/generic/stepper_extension_shield/stepper_extension_shield.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "shield",
    "links": {},
    "name": "DollaTek stepper-driver extension shield (for A4988/DRV8825)",
@@ -2959,6 +3149,9 @@
   {
    "count": 10,
    "id": "boards/shields/generic/uno_proto_expansion_pcb/uno_proto_expansion_pcb.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "shield",
    "links": {},
    "name": "EPMK UNO prototype expansion PCB",
@@ -2976,6 +3169,9 @@
   {
    "count": 3,
    "id": "boards/shields/generic/uno_proto_shield/uno_proto_shield.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "shield",
    "links": {},
    "name": "WINGONEER UNO prototype shield PCB",
@@ -2993,6 +3189,9 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/battery/battery.yaml",
+   "interconnects": [
+    "d1-mini-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "LOLIN D1 mini Battery Shield",
@@ -3012,6 +3211,9 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/dc_power/dc_power.yaml",
+   "interconnects": [
+    "d1-mini-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "LOLIN D1 mini DC Power Shield",
@@ -3031,6 +3233,9 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/matrix_led/matrix_led.yaml",
+   "interconnects": [
+    "d1-mini-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "LOLIN D1 mini Matrix LED Shield (8x8)",
@@ -3050,6 +3255,9 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/motor_hr8833/motor_hr8833.yaml",
+   "interconnects": [
+    "d1-mini-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "LOLIN D1 mini Motor Shield (HR8833)",
@@ -3069,6 +3277,9 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/one_button/one_button.yaml",
+   "interconnects": [
+    "d1-mini-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "LOLIN D1 mini 1-Button Shield",
@@ -3088,6 +3299,9 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/relay/relay.yaml",
+   "interconnects": [
+    "d1-mini-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "LOLIN D1 mini Relay Shield",
@@ -3107,6 +3321,9 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/tripler_base/tripler_base.yaml",
+   "interconnects": [
+    "d1-mini-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "LOLIN D1 mini Tripler Base",
@@ -3126,6 +3343,10 @@
   {
    "count": 2,
    "id": "boards/shields/mikroe/arduino_uno_click/arduino_uno_click.yaml",
+   "interconnects": [
+    "arduino-header-r3",
+    "mikro-bus"
+   ],
    "kind": "shield",
    "links": {
     "zephyr": "boards/shields/arduino_uno_click/arduino_uno_click.overlay"
@@ -3151,6 +3372,7 @@
   {
    "count": 1,
    "id": "boards/shields/phytec/link_board_base/link_board_base.yaml",
+   "interconnects": [],
    "kind": "shield",
    "links": {},
    "name": "reel board link board BASE",
@@ -3170,6 +3392,10 @@
   {
    "count": 1,
    "id": "boards/shields/seeed/base_shield_v2/base_shield_v2.yaml",
+   "interconnects": [
+    "arduino-header-r3",
+    "grove-header"
+   ],
    "kind": "shield",
    "links": {},
    "name": "Seeed Base Shield V2 (Arduino, Grove)",
@@ -3189,6 +3415,9 @@
   {
    "count": 1,
    "id": "boards/shields/waveshare/e_paper_driver_shield/e_paper_driver_shield.yaml",
+   "interconnects": [
+    "arduino-header-r3"
+   ],
    "kind": "shield",
    "links": {
     "zephyr": "boards/shields/waveshare_epaper/shield.yml"
@@ -3218,6 +3447,9 @@
   {
    "count": 1,
    "id": "boards/silabs/sltb010a/sltb010a.yaml",
+   "interconnects": [
+    "silabs,exp-header"
+   ],
    "kind": "board",
    "links": {
     "platformio-docs": "docs/hardware/boards/siliconlabsefm32/tb-sense-12.md",
@@ -3259,6 +3491,7 @@
   {
    "count": 4,
    "id": "boards/sipeed/longan_nano/longan_nano.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "riot": "boards/sipeed-longan-nano-tft/doc.md",
@@ -3299,6 +3532,9 @@
   {
    "count": 1,
    "id": "boards/sparkfun/sparkfun_pro_micro_rp2040/sparkfun_pro_micro_rp2040.yaml",
+   "interconnects": [
+    "sparkfun,pro-micro-gpio"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/rp2/boards/SPARKFUN_PROMICRO/mpconfigboard.h",
@@ -3347,6 +3583,11 @@
   {
    "count": 1,
    "id": "boards/st/b_u585i_iot02a/b_u585i_iot02a.yaml",
+   "interconnects": [
+    "arduino-header-r3",
+    "st,stmod-plus-connector",
+    "digilent,pmod"
+   ],
    "kind": "board",
    "links": {
     "nuttx": "boards/arm/stm32u5/b-u585i-iot02a",
@@ -3386,6 +3627,10 @@
   {
    "count": 1,
    "id": "boards/st/nucleo_f767zi/nucleo_f767zi.yaml",
+   "interconnects": [
+    "arduino-header-r3",
+    "st-morpho-header"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/stm32/boards/NUCLEO_F767ZI/mpconfigboard.h",
@@ -3443,6 +3688,10 @@
   {
    "count": 1,
    "id": "boards/st/nucleo_h745zi_q/nucleo_h745zi_q.yaml",
+   "interconnects": [
+    "arduino-header-r3",
+    "st-morpho-header"
+   ],
    "kind": "board",
    "links": {
     "platformio-docs": "docs/hardware/boards/ststm32/nucleo-h745zi-q.md",
@@ -3493,6 +3742,9 @@
   {
    "count": 1,
    "id": "boards/st/nucleo_l432kc/nucleo_l432kc.yaml",
+   "interconnects": [
+    "arduino-nano-header"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/stm32/boards/NUCLEO_L432KC/mpconfigboard.h",
@@ -3540,6 +3792,11 @@
   {
    "count": 1,
    "id": "boards/st/stm32h747i_disco/stm32h747i_disco.yaml",
+   "interconnects": [
+    "arduino-header-r3",
+    "st,stmod-plus-connector",
+    "digilent,pmod"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/stm32/boards/STM32H747I_DISCO/mpconfigboard.h",
@@ -3590,6 +3847,10 @@
   {
    "count": 1,
    "id": "boards/st/stm32h7b3i_dk/stm32h7b3i_dk.yaml",
+   "interconnects": [
+    "arduino-header-r3",
+    "st,stmod-plus-connector"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/stm32/boards/STM32H7B3I_DK/mpconfigboard.h",
@@ -3634,6 +3895,9 @@
   {
    "count": 1,
    "id": "boards/ti/cc3235sf_launchxl/cc3235sf_launchxl.yaml",
+   "interconnects": [
+    "ti,boosterpack-header"
+   ],
    "kind": "board",
    "links": {
     "zephyr": "boards/ti/cc3235sf_launchxl/cc3235sf_launchxl.yaml"
@@ -3673,6 +3937,7 @@
   {
    "count": 1,
    "id": "boards/waveshare/esp32c6_mini/esp32c6_mini.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {},
    "name": "Waveshare ESP32-C6 Mini Development Board (ESP32-C6FH4)",
@@ -3695,6 +3960,7 @@
   {
    "count": 1,
    "id": "boards/waveshare/rp2040_zero/rp2040_zero.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "zephyr": "boards/waveshare/rp2040_zero/rp2040_zero.yaml"
@@ -3746,6 +4012,7 @@
   {
    "count": 1,
    "id": "boards/weact/esp32c6_mini/esp32c6_mini.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "zephyr": "boards/weact/esp32c6_mini/weact_esp32c6_mini_hpcore.yaml"
@@ -3794,6 +4061,7 @@
   {
    "count": 1,
    "id": "boards/weact/esp32s3_mini/esp32s3_mini.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "zephyr": "boards/weact/esp32s3_mini/weact_esp32s3_mini_procpu.yaml"
@@ -3842,6 +4110,7 @@
   {
    "count": 4,
    "id": "boards/weact/rp2350b_core/rp2350b_core.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "micropython": "ports/rp2/boards/WEACTSTUDIO_RP2350B_CORE/mpconfigboard.h",
@@ -3894,6 +4163,7 @@
   {
    "count": 1,
    "id": "boards/weact/stm32wb55_core/stm32wb55_core.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "zephyr": "boards/weact/stm32wb55_core/weact_stm32wb55_core.yaml"
@@ -3942,6 +4212,7 @@
   {
    "count": 8,
    "id": "boards/wemos/c3_mini/c3_mini.yaml",
+   "interconnects": [],
    "kind": "board",
    "links": {
     "micropython": "ports/esp32/boards/LOLIN_C3_MINI/mpconfigboard.h",
@@ -3972,6 +4243,9 @@
   {
    "count": 1,
    "id": "boards/wiznet/w5500_evb_pico/w5500_evb_pico.yaml",
+   "interconnects": [
+    "raspberrypi,pico-header"
+   ],
    "kind": "board",
    "links": {
     "micropython": "ports/rp2/boards/W5500_EVB_PICO/mpconfigboard.h",
@@ -4026,6 +4300,7 @@
   {
    "count": 1,
    "id": "sensors/adafruit/capacitive_touch_breakout/capacitive_touch_breakout.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "Adafruit capacitive touch sensor breakout (momentary, basic CapSense pad)",
@@ -4043,6 +4318,7 @@
   {
    "count": 1,
    "id": "sensors/generic/acs712_module/acs712_module.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "ACS712 20 A current sensor module",
@@ -4060,6 +4336,7 @@
   {
    "count": 1,
    "id": "sensors/generic/bmi160_module/bmi160_module.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {
     "zephyr": "dts/bindings/sensor/bosch,bmi160.yaml"
@@ -4087,6 +4364,7 @@
   {
    "count": 1,
    "id": "sensors/generic/dht11/dht11.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {
     "zephyr": "dts/bindings/sensor/aosong,dht.yaml"
@@ -4114,6 +4392,7 @@
   {
    "count": 1,
    "id": "sensors/generic/gy_neo6mv2/gy_neo6mv2.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "GY-NEO6MV2 GPS module (u-blox NEO-6M)",
@@ -4134,6 +4413,7 @@
   {
    "count": 1,
    "id": "sensors/generic/hall_sensor_module/hall_sensor_module.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "Hall-effect magnetic sensor module",
@@ -4154,6 +4434,7 @@
   {
    "count": 1,
    "id": "sensors/generic/hc_sr04/hc_sr04.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "HC-SR04 ultrasonic distance sensor module",
@@ -4171,6 +4452,7 @@
   {
    "count": 1,
    "id": "sensors/generic/ina219_module/ina219_module.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {
     "zephyr": "dts/bindings/sensor/ti,ina219.yaml"
@@ -4198,6 +4480,7 @@
   {
    "count": 1,
    "id": "sensors/generic/ir_38khz_module/ir_38khz_module.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "38 kHz IR receiver + transmitter module kit (HALJIA)",
@@ -4215,6 +4498,7 @@
   {
    "count": 3,
    "id": "sensors/generic/ld1040_radar/ld1040_radar.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "LD1040 10 GHz mmWave radar motion sensor module",
@@ -4232,6 +4516,7 @@
   {
    "count": 1,
    "id": "sensors/generic/me73ms01_radar_24ghz/me73ms01_radar_24ghz.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "MinewSemi ME73MS01 24GHz mmWave radar module",
@@ -4252,6 +4537,7 @@
   {
    "count": 1,
    "id": "sensors/generic/mpu6050_module/mpu6050_module.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {
     "zephyr": "dts/bindings/sensor/invensense,mpu6050.yaml"
@@ -4279,6 +4565,7 @@
   {
    "count": 5,
    "id": "sensors/generic/pir_motion_module/pir_motion_module.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "PIR motion sensor module",
@@ -4296,6 +4583,7 @@
   {
    "count": 5,
    "id": "sensors/generic/rcwl_0516/rcwl_0516.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "RCWL-0516 microwave radar motion sensor module",
@@ -4313,6 +4601,7 @@
   {
    "count": 1,
    "id": "sensors/generic/sound_sensor_module/sound_sensor_module.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "Microphone / sound detection sensor module",
@@ -4330,6 +4619,7 @@
   {
    "count": 1,
    "id": "sensors/generic/water_level_module/water_level_module.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "Water-level sensor module",
@@ -4347,6 +4637,7 @@
   {
    "count": 1,
    "id": "sensors/osram/sfh_203_fa/sfh_203_fa.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "Osram SFH 203 FA photodiode (single component)",
@@ -4367,6 +4658,9 @@
   {
    "count": 1,
    "id": "sensors/quectel/l76k_xiao/l76k_xiao.yaml",
+   "interconnects": [
+    "seeed,xiao-gpio"
+   ],
    "kind": "sensor",
    "links": {},
    "name": "Quectel L76K GNSS module (Seeed breakout for XIAO)",
@@ -4387,6 +4681,9 @@
   {
    "count": 1,
    "id": "sensors/raspberrypi/noir_camera_zero/noir_camera_zero.yaml",
+   "interconnects": [
+    "raspberrypi,csi-connector"
+   ],
    "kind": "sensor",
    "links": {},
    "name": "Raspberry Pi NoIR Camera Module (Zero form factor)",
@@ -4404,6 +4701,9 @@
   {
    "count": 1,
    "id": "sensors/raspberrypi/pi_camera_module/pi_camera_module.yaml",
+   "interconnects": [
+    "raspberrypi,csi-connector"
+   ],
    "kind": "sensor",
    "links": {},
    "name": "Raspberry Pi camera module clone (AZDelivery)",
@@ -4424,6 +4724,7 @@
   {
    "count": 1,
    "id": "sensors/seeed/mmwave_presence_module_lite/mmwave_presence_module_lite.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "Seeed 24GHz mmWave Human Static Presence Module Lite (FMCW, SKU 101991030)",
@@ -4441,6 +4742,9 @@
   {
    "count": 1,
    "id": "sensors/seeed/mmwave_presence_sensor_xiao/mmwave_presence_sensor_xiao.yaml",
+   "interconnects": [
+    "seeed,xiao-gpio"
+   ],
    "kind": "sensor",
    "links": {},
    "name": "Seeed 24GHz mmWave Human Static Presence Sensor for XIAO (SKU 101010001)",
@@ -4458,6 +4762,7 @@
   {
    "count": 1,
    "id": "sensors/sharp/ga1a12s202/ga1a12s202.yaml",
+   "interconnects": [],
    "kind": "sensor",
    "links": {},
    "name": "Sharp GA1A12S202 log-scale analog light sensor breakout",
@@ -4478,6 +4783,7 @@
   {
    "count": 1,
    "id": "misc/adafruit/7seg_backpack/7seg_backpack.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {
     "zephyr": "boards/shields/adafruit_ht16k33/adafruit_ht16k33.overlay"
@@ -4503,6 +4809,7 @@
   {
    "count": 5,
    "id": "misc/adafruit/dc_barrel_jack_adapters/dc_barrel_jack_adapters.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "DC barrel jack adapter set (female 2.1mm jack to screw terminal, male barrel to screw terminal, breadboard-compatible)",
@@ -4520,6 +4827,7 @@
   {
    "count": 1,
    "id": "misc/adafruit/huzzah_esp8266/huzzah_esp8266.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Adafruit HUZZAH ESP8266 WiFi breakout",
@@ -4540,6 +4848,7 @@
   {
    "count": 1,
    "id": "misc/adafruit/pi_t_cobbler/pi_t_cobbler.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Adafruit Pi T-Cobbler breakout kit (Raspberry Pi GPIO)",
@@ -4557,6 +4866,7 @@
   {
    "count": 1,
    "id": "misc/arduino/modulino_buttons/modulino_buttons.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {
     "zephyr": "boards/shields/arduino_modulino_buttons/arduino_modulino_buttons.overlay"
@@ -4581,6 +4891,7 @@
   {
    "count": 1,
    "id": "misc/arduino/modulino_buzzer/modulino_buzzer.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Arduino Modulino Buzzer (ABX00108, Qwiic)",
@@ -4600,6 +4911,7 @@
   {
    "count": 1,
    "id": "misc/arduino/modulino_knob/modulino_knob.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Arduino Modulino Knob (ABX00107, Qwiic rotary encoder)",
@@ -4619,6 +4931,7 @@
   {
    "count": 2,
    "id": "misc/azdelivery/esp_01s/esp_01s.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {
     "zephyr": "boards/shields/esp_8266/esp_8266.overlay"
@@ -4644,6 +4957,7 @@
   {
    "count": 1,
    "id": "misc/azdelivery/ft232_usb_ttl_rs485/ft232_usb_ttl_rs485.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "AZDelivery FT232 USB-to-TTL/RS485 adapter",
@@ -4661,6 +4975,7 @@
   {
    "count": 1,
    "id": "misc/azdelivery/ft232rl_usb_ttl/ft232rl_usb_ttl.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "AZDelivery FT232RL USB-to-TTL serial adapter (3.3/5V)",
@@ -4678,6 +4993,7 @@
   {
    "count": 3,
    "id": "misc/azdelivery/ky012_buzzer/ky012_buzzer.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "KY-012 active piezo buzzer module",
@@ -4695,6 +5011,7 @@
   {
    "count": 3,
    "id": "misc/azdelivery/oled_091/oled_091.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {
     "zephyr": "boards/shields/ssd1306/ssd1306_128x32.overlay"
@@ -4717,6 +5034,7 @@
   {
    "count": 2,
    "id": "misc/azdelivery/oled_096/oled_096.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {
     "zephyr": "boards/shields/ssd1306/ssd1306_128x64.overlay"
@@ -4739,6 +5057,7 @@
   {
    "count": 3,
    "id": "misc/azdelivery/oled_13/oled_13.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {
     "zephyr": "boards/shields/ssd1306/ssd1306_128x64.overlay"
@@ -4761,6 +5080,7 @@
   {
    "count": 3,
    "id": "misc/azdelivery/txs0108e/txs0108e.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "TXS0108E 8-channel logic level converter module",
@@ -4778,6 +5098,7 @@
   {
    "count": 1,
    "id": "misc/azdelivery/w5500_module/w5500_module.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {
     "zephyr": "boards/shields/arceli_eth_w5500/arceli_eth_w5500.overlay"
@@ -4800,6 +5121,7 @@
   {
    "count": 1,
    "id": "misc/azdelivery/ws2812b_ring/ws2812b_ring.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "AZDelivery WS2812B 12-LED ring (38 mm)",
@@ -4817,6 +5139,7 @@
   {
    "count": 1,
    "id": "misc/berrybase/step_down_psu_5a/step_down_psu_5a.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Generic step-down PSU module 4-38V to 1.25-36V/5A with screw terminals (berrybase)",
@@ -4834,6 +5157,7 @@
   {
    "count": 1,
    "id": "misc/geekworm/x630_hdmi_csi/x630_hdmi_csi.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Geekworm X630 HDMI-to-CSI-2 capture module (TC358743)",
@@ -4853,6 +5177,7 @@
   {
    "count": 11,
    "id": "misc/generic/active_buzzer_module/active_buzzer_module.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Active buzzer module (PC/auto)",
@@ -4870,6 +5195,7 @@
   {
    "count": 5,
    "id": "misc/generic/ams1117_module/ams1117_module.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "AMS1117 3.3 V step-down LDO power module (PEMENOL)",
@@ -4887,6 +5213,7 @@
   {
    "count": 1,
    "id": "misc/generic/chameleon_ultra/chameleon_ultra.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Chameleon Ultra (RFID/NFC research tool, nRF52840)",
@@ -4910,6 +5237,7 @@
   {
    "count": 1,
    "id": "misc/generic/cp2102_usb_ttl/cp2102_usb_ttl.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "CP2102 USB-to-TTL UART adapter module",
@@ -4930,6 +5258,7 @@
   {
    "count": 6,
    "id": "misc/generic/drv8825/drv8825.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "DRV8825 stepper motor driver module (with heatsink)",
@@ -4947,6 +5276,7 @@
   {
    "count": 1,
    "id": "misc/generic/ds1307_rtc/ds1307_rtc.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "DS1307 RTC module (Tiny RTC, I2C + battery holder)",
@@ -4964,6 +5294,7 @@
   {
    "count": 5,
    "id": "misc/generic/ec11_encoder_module/ec11_encoder_module.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "EC11 rotary encoder module set (WayinTop)",
@@ -4981,6 +5312,7 @@
   {
    "count": 1,
    "id": "misc/generic/ipad97_lcd_driver/ipad97_lcd_driver.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "iPad 9.7\" retina LCD + HDMI driver board (DIY monitor set)",
@@ -5000,6 +5332,7 @@
   {
    "count": 2,
    "id": "misc/generic/joystick_5d_module/joystick_5d_module.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "5-way navigation joystick button module (ANGEEK)",
@@ -5017,6 +5350,7 @@
   {
    "count": 1,
    "id": "misc/generic/jtag_swd_adapter/jtag_swd_adapter.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "JTAG-to-SWD adapter PCB (20-pin to 10-pin, DollaTek)",
@@ -5034,6 +5368,7 @@
   {
    "count": 1,
    "id": "misc/generic/ky040_encoder/ky040_encoder.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "KY-040 rotary encoder module",
@@ -5051,6 +5386,7 @@
   {
    "count": 1,
    "id": "misc/generic/lipo_voltage_buzzer/lipo_voltage_buzzer.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "LiPo voltage checker buzzer module (1S-8S)",
@@ -5068,6 +5404,7 @@
   {
    "count": 2,
    "id": "misc/generic/mb102_psu/mb102_psu.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "MB102 breadboard power supply module 3.3/5 V",
@@ -5085,6 +5422,7 @@
   {
    "count": 10,
    "id": "misc/generic/microusb_dip_adapters/microusb_dip_adapters.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Micro-USB to DIP 5-pin adapter boards (WayinTop)",
@@ -5102,6 +5440,7 @@
   {
    "count": 1,
    "id": "misc/generic/mini_dc_dc_buck_4a/mini_dc_dc_buck_4a.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "4A mini DC-DC buck converter module",
@@ -5121,6 +5460,7 @@
   {
    "count": 2,
    "id": "misc/generic/mosfet_trigger_module/mosfet_trigger_module.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "MOSFET trigger switch driver module 15 A (Milageto)",
@@ -5138,6 +5478,7 @@
   {
    "count": 1,
    "id": "misc/generic/pca9685/pca9685.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {
     "zephyr": "boards/shields/adafruit_pca9685/adafruit_pca9685.overlay"
@@ -5160,6 +5501,7 @@
   {
    "count": 2,
    "id": "misc/generic/pcf8574/pcf8574.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "PCF8574 I2C GPIO expander module",
@@ -5177,6 +5519,7 @@
   {
    "count": 1,
    "id": "misc/generic/pd_decoy_trigger/pd_decoy_trigger.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "PD/QC/AFC fast-charge decoy trigger module (DollaTek)",
@@ -5194,6 +5537,7 @@
   {
    "count": 1,
    "id": "misc/generic/pl2303_usb_ttl/pl2303_usb_ttl.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "PL2303HX USB-to-TTL UART cable module",
@@ -5211,6 +5555,7 @@
   {
    "count": 1,
    "id": "misc/generic/red_laser_module/red_laser_module.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Red laser module 5mW",
@@ -5228,6 +5573,7 @@
   {
    "count": 1,
    "id": "misc/generic/relay_module_2ch/relay_module_2ch.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "2-channel 5 V relay module (Arduino)",
@@ -5245,6 +5591,7 @@
   {
    "count": 1,
    "id": "misc/generic/relay_module_8ch/relay_module_8ch.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "8-channel 5 V relay module (Arduino)",
@@ -5262,6 +5609,7 @@
   {
    "count": 1,
    "id": "misc/generic/rs232_rs485/rs232_rs485.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "RS232-to-RS485/RS422 converter module",
@@ -5279,6 +5627,7 @@
   {
    "count": 5,
    "id": "misc/generic/rs485_module/rs485_module.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "TTL-to-RS485 converter module (JZK)",
@@ -5296,6 +5645,7 @@
   {
    "count": 2,
    "id": "misc/generic/sn65hvd230_can/sn65hvd230_can.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "SN65HVD230 CAN-bus transceiver module",
@@ -5313,6 +5663,7 @@
   {
    "count": 3,
    "id": "misc/generic/step_down_buck_module/step_down_buck_module.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "PEMENOL DC-DC step-down buck module (9/12/24V to 5V)",
@@ -5330,6 +5681,7 @@
   {
    "count": 2,
    "id": "misc/generic/sy8205_mp2482_buck/sy8205_mp2482_buck.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "SY8205/MP2482 DC-DC step-down module (7-24V to 5V)",
@@ -5349,6 +5701,7 @@
   {
    "count": 1,
    "id": "misc/generic/tb6612fng/tb6612fng.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "TB6612FNG dual DC motor driver module (iHaospace)",
@@ -5366,6 +5719,7 @@
   {
    "count": 1,
    "id": "misc/generic/tft_24_ili9341/tft_24_ili9341.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "DollaTek 2.4\" TFT SPI display module (ILI9341)",
@@ -5383,6 +5737,7 @@
   {
    "count": 1,
    "id": "misc/generic/tmc2209/tmc2209.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "TMC2209 stepper motor driver module (WANGCL)",
@@ -5400,6 +5755,7 @@
   {
    "count": 2,
    "id": "misc/generic/tmc5160/tmc5160.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "TMC5160TA stepper motor driver module (BOB)",
@@ -5419,6 +5775,7 @@
   {
    "count": 4,
    "id": "misc/generic/tps63020_module/tps63020_module.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "TPS63020 buck-boost module",
@@ -5439,6 +5796,7 @@
   {
    "count": 1,
    "id": "misc/generic/typec_pd_qc_trigger/typec_pd_qc_trigger.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "USB-C PD/QC trigger module",
@@ -5458,6 +5816,7 @@
   {
    "count": 2,
    "id": "misc/generic/usb_c_pd_trigger/usb_c_pd_trigger.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "USB-C PD 2.0/3.0 trigger/power module (SNOWINSPRING)",
@@ -5475,6 +5834,7 @@
   {
    "count": 1,
    "id": "misc/generic/usb_isolator_module/usb_isolator_module.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "USB isolator module (ADuM3160/4160, ICQUANZX)",
@@ -5492,6 +5852,7 @@
   {
    "count": 1,
    "id": "misc/generic/usb_isolator_repeater/usb_isolator_repeater.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "USB 2.0 isolator repeater module (3 kV)",
@@ -5509,6 +5870,7 @@
   {
    "count": 5,
    "id": "misc/holyiot/nrf5340_module_20046/nrf5340_module_20046.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Holyiot 20046 nRF5340 BLE module (PCB antenna)",
@@ -5531,6 +5893,7 @@
   {
    "count": 1,
    "id": "misc/holyiot/nrf5340_module_21069/nrf5340_module_21069.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Holyiot 21069 nRF5340 BLE module (ceramic antenna)",
@@ -5553,6 +5916,7 @@
   {
    "count": 1,
    "id": "misc/mikroe/can_spi_click_3v3/can_spi_click_3v3.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {
     "zephyr": "boards/shields/mikroe_mcp251x_click/mikroe_can_spi_click.overlay"
@@ -5580,6 +5944,7 @@
   {
    "count": 1,
    "id": "misc/mikroe/neo_m9n_gnss_click/neo_m9n_gnss_click.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Mikroe u-blox NEO-M9N GNSS click (mikroBUS)",
@@ -5600,6 +5965,7 @@
   {
    "count": 1,
    "id": "misc/mikroe/wifi_7_click/wifi_7_click.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Mikroe WiFi 7 click (mikroBUS)",
@@ -5617,6 +5983,7 @@
   {
    "count": 10,
    "id": "misc/minew/ms88sf2/ms88sf2.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Minew MS88SF2 Bluetooth LE module",
@@ -5637,6 +6004,7 @@
   {
    "count": 4,
    "id": "misc/minewsemi/me54bs01/me54bs01.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "MinewSemi ME54BS01 nRF54L15 BLE module (PCB antenna)",
@@ -5660,6 +6028,7 @@
   {
    "count": 1,
    "id": "misc/omc-stepperonline/dm320t/dm320t.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "OMC/Stepperonline DM320T digital stepper driver",
@@ -5677,6 +6046,7 @@
   {
    "count": 1,
    "id": "misc/piborg/triborg/triborg.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "PiBorg TriBorg GPIO stacker (Raspberry Pi)",
@@ -5694,6 +6064,7 @@
   {
    "count": 1,
    "id": "misc/pine64/pinecil_breakout/pinecil_breakout.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Pinecil breakout board (for Pinecil soldering iron, eleshop)",
@@ -5711,6 +6082,7 @@
   {
    "count": 1,
    "id": "misc/pololu/d15v35f5s3/d15v35f5s3.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Pololu D15V35F5S3 step-down voltage regulator",
@@ -5728,6 +6100,7 @@
   {
    "count": 2,
    "id": "misc/pololu/drv8801/drv8801.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Pololu DRV8801 brushed DC motor driver",
@@ -5745,6 +6118,7 @@
   {
    "count": 2,
    "id": "misc/pololu/drv8833_carrier/drv8833_carrier.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Pololu DRV8833 dual motor driver breakout carrier",
@@ -5765,6 +6139,7 @@
   {
    "count": 2,
    "id": "misc/pololu/s10v2f12/s10v2f12.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Pololu S10V2F12 step-up/down voltage regulator",
@@ -5782,6 +6157,7 @@
   {
    "count": 1,
    "id": "misc/pololu/u3v12f5/u3v12f5.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Pololu U3V12F5 step-up voltage regulator",
@@ -5799,6 +6175,7 @@
   {
    "count": 1,
    "id": "misc/sainsmart/lcd_2004_i2c/lcd_2004_i2c.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "SainSmart 2004 20x4 character LCD + I2C backpack",
@@ -5816,6 +6193,7 @@
   {
    "count": 2,
    "id": "misc/sainsmart/nrf24l01/nrf24l01.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "NRF24L01+ 2.4 GHz wireless transceiver module (SainSmart)",
@@ -5833,6 +6211,7 @@
   {
    "count": 1,
    "id": "misc/seeed/bus_servo_driver_xiao/bus_servo_driver_xiao.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Seeed Bus Servo Driver Board for XIAO (SKU 105990190)",
@@ -5850,6 +6229,7 @@
   {
    "count": 1,
    "id": "misc/seeed/rs485_breakout_xiao/rs485_breakout_xiao.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Seeed RS485 Breakout Board for XIAO (SKU 113991354)",
@@ -5867,6 +6247,7 @@
   {
    "count": 3,
    "id": "misc/seeed/wio_sx1262_xiao/wio_sx1262_xiao.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Seeed Wio-SX1262 LoRa module for XIAO (SKU 113010003)",
@@ -5887,6 +6268,7 @@
   {
    "count": 2,
    "id": "misc/sparkfun/red_smd_led_light_bar/red_smd_led_light_bar.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "SparkFun red SMD LED light bar",
@@ -5904,6 +6286,7 @@
   {
    "count": 1,
    "id": "misc/splitkb/trackball_breakout/trackball_breakout.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Pimoroni Trackball Breakout (PIM447)",
@@ -5924,6 +6307,7 @@
   {
    "count": 21,
    "id": "misc/splitkb/wireless_controller_expansion_bundle/wireless_controller_expansion_bundle.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "splitkb Wireless Controller Expansion Bundle",
@@ -5944,6 +6328,7 @@
   {
    "count": 1,
    "id": "misc/waveshare/epaper_213_flexible/epaper_213_flexible.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Waveshare 2.13\" flexible e-paper raw panel (212x104)",
@@ -5963,6 +6348,7 @@
   {
    "count": 2,
    "id": "misc/waveshare/rs485_isolated/rs485_isolated.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "Waveshare TTL-to-RS485 isolated converter module",
@@ -5980,6 +6366,7 @@
   {
    "count": 1,
    "id": "misc/weact/epaper_154/epaper_154.yaml",
+   "interconnects": [],
    "kind": "misc",
    "links": {},
    "name": "WeAct 1.54\" ePaper module (SPI)",
@@ -6055,5 +6442,29 @@
   "xiao_serial",
   "xiao_spi"
  ],
- "generated_at": null
+ "generated_at": null,
+ "interconnects": [
+  "adafruit-feather-header",
+  "arduino-header-r3",
+  "arduino-mega-header",
+  "arduino-nano-header",
+  "d1-mini-header",
+  "digilent,pmod",
+  "grove-header",
+  "m5stack,mbus-header",
+  "m5stack-stamp-socket",
+  "microbit,edge-connector",
+  "mikro-bus",
+  "nordic,expansion-board-header",
+  "raspberrypi,csi-connector",
+  "raspberrypi,pico-header",
+  "raspberrypi-40pins-header",
+  "seeed,xiao-expand",
+  "seeed,xiao-gpio",
+  "silabs,exp-header",
+  "sparkfun,pro-micro-gpio",
+  "st,stmod-plus-connector",
+  "st-morpho-header",
+  "ti,boosterpack-header"
+ ]
 }

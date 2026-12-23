@@ -2,6 +2,8 @@ census:
   type: sensor
   full_name: Raspberry Pi camera module clone (AZDelivery)
   soc: ov5647
+  interconnects:
+    - raspberrypi,csi-connector
   count: 1
 # AZDelivery clone of the official Pi camera (OV5647-era)
 # different product from the existing noir_camera_zero entry

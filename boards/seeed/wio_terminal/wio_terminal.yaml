@@ -7,4 +7,7 @@ census:
     - https://www.seeedstudio.com/Wio-Terminal-p-4509.html
   micropython: ports/samd/boards/SEEED_WIO_TERMINAL/mpconfigboard.h
   platformio-docs: docs/hardware/boards/atmelsam/seeed-wio-terminal.md
+  interconnects:
+    - raspberrypi-40pins-header
+    - grove-header
   count: 2

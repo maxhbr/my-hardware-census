@@ -8,4 +8,6 @@ census:
   urls:
     - https://www.sparkfun.com/products/12640
   soc: atmega32u4
+  interconnects:
+    - sparkfun,pro-micro-gpio
   count: 4

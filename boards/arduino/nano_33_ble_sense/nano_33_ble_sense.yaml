@@ -7,4 +7,6 @@ census:
   urls:
     - https://docs.arduino.cc/hardware/nano-33-ble-sense/
   zephyr: boards/arduino/nano_33_ble/arduino_nano_33_ble_nrf52840_sense_rev1.yaml
+  interconnects:
+    - arduino-nano-header
   count: 1

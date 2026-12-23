@@ -7,4 +7,6 @@ census:
     - https://www.sainsmart.com/products/mega-2560-r3-atmega2560-16au-arduino-compatible
   soc: atmega2560
   riot: boards/arduino-mega2560/doc.md
+  interconnects:
+    - arduino-mega-header
   count: 1
