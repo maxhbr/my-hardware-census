@@ -1,5 +1,7 @@
 # My Hardware Census
 
+[Web app](https://maxhbr.github.io/my-hardware-census/)
+
 I want to create an index and overview of all hardware that I own, especially
 
 - Devboards and MCUs
