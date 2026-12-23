@@ -44,6 +44,19 @@ LINK_BASES = {
     "linux": "linux",
 }
 
+# The published Zephyr documentation pools every board image under this base,
+# keeping the original file name (e.g. .../_images/nucleo_f767zi.jpg). Images
+# are hotlinked from there — never copied into or hosted by this repository.
+ZEPHYR_DOCS_IMAGES = "https://docs.zephyrproject.org/latest/_images/"
+
+IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp", ".gif"}
+# figure-style images (pinouts, block diagrams, annotated/debug shots) are
+# documentation artwork rather than a picture of the board itself
+NON_PRODUCT_WORDS = (
+    "pinout", "diagram", "layout", "annotated", "modification",
+    "debug", "swd", "back", "descr", "schemat", "ethernet",
+)
+
 
 def load_yaml(path: Path):
     try:
@@ -79,6 +92,48 @@ def zephyr_metadata(rel: str):
             if socs:
                 meta["socs"] = socs
     return meta
+
+
+def zephyr_image(rel: str):
+    """Return the image URL used by the published Zephyr documentation for the
+    board a census `zephyr:` link points at, or None when there is no picture.
+
+    The image files live in the zephyr submodule next to the board yaml
+    (doc/img/*.jpg for older boards, doc/*.webp directly for newer ones); the
+    published docs serve them from the pooled _images/ directory under the
+    original file name."""
+    if not rel:
+        return None
+    board_dir = (REPO / "submodules" / "zephyr" / rel).parent
+    doc = board_dir / "doc"
+    if not doc.is_dir():
+        return None
+    # the census link may point at an HWMv2 variant yaml (xiao_esp32s3_procpu),
+    # so match against both the yaml stem and the board directory name
+    stems = {Path(rel).stem.lower(), board_dir.name.lower()}
+    cands = [
+        p
+        for d in (doc / "img", doc)
+        if d.is_dir()
+        for p in d.iterdir()
+        if p.is_file() and p.suffix.lower() in IMAGE_EXTS
+    ]
+
+    def rank(p):
+        name = p.name.lower()
+        norm = name.replace("-", "_")
+        if any(name == s + p.suffix.lower() for s in stems):
+            return (0, name)  # exact <board>.<ext>
+        if any(w in norm for w in NON_PRODUCT_WORDS):
+            return (3, name)  # documentation figure, not a product shot
+        if any(s and s in norm for s in stems):
+            return (1, name)  # prefixed/variant of the board name
+        return (2, name)
+
+    cands.sort(key=rank)
+    if not cands or rank(cands[0])[0] >= 3:
+        return None
+    return ZEPHYR_DOCS_IMAGES + cands[0].name
 
 
 def main():
@@ -120,6 +175,9 @@ def main():
                 "count": census.get("count"),
                 "urls": census.get("urls") or [],
                 "interconnects": census.get("interconnects") or [],
+                # explicit image URL wins; otherwise derive it from the
+                # published Zephyr documentation (hotlinked, never hosted)
+                "image": census.get("image") or zephyr_image(census.get("zephyr")),
                 "links": {
                     k: v for k, v in census.items() if k in LINK_LABELS and v
                 },

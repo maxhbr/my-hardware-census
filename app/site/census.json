@@ -3,6 +3,7 @@
   {
    "count": 1,
    "id": "boards/adafruit/feather_nrf52840/feather_nrf52840.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/adafruit_feather_nrf52840_express.jpg",
    "interconnects": [
     "adafruit-feather-header"
    ],
@@ -52,6 +53,7 @@
   {
    "count": 2,
    "id": "boards/adafruit/feather_stm32f405/feather_stm32f405.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/adafruit_feather_stm32f405.jpg",
    "interconnects": [
     "adafruit-feather-header"
    ],
@@ -98,6 +100,7 @@
   {
    "count": 1,
    "id": "boards/adafruit/trinket_m0/trinket_m0.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/adafruit_trinket_m0.jpg",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -147,6 +150,7 @@
   {
    "count": 1,
    "id": "boards/arduino/nano_33_ble_sense/nano_33_ble_sense.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/arduino_nano_33_ble_sense.jpg",
    "interconnects": [
     "arduino-nano-header"
    ],
@@ -193,6 +197,7 @@
   {
    "count": 2,
    "id": "boards/arduino/nano_v3/nano_v3.yaml",
+   "image": null,
    "interconnects": [
     "arduino-nano-header"
    ],
@@ -222,6 +227,7 @@
   {
    "count": 1,
    "id": "boards/arduino/uno_r3/uno_r3.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -252,6 +258,7 @@
   {
    "count": 1,
    "id": "boards/azdelivery/d1_mini/d1_mini.yaml",
+   "image": null,
    "interconnects": [
     "d1-mini-header"
    ],
@@ -281,6 +288,7 @@
   {
    "count": 1,
    "id": "boards/azdelivery/esp32_d1_mini/esp32_d1_mini.yaml",
+   "image": null,
    "interconnects": [
     "d1-mini-header"
    ],
@@ -306,6 +314,7 @@
   {
    "count": 1,
    "id": "boards/azdelivery/esp32_devkitc_v4/esp32_devkitc_v4.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/esp32_devkitc.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -361,6 +370,7 @@
   {
    "count": 2,
    "id": "boards/azdelivery/esp32_nodemcu/esp32_nodemcu.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/esp32_devkitc.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -416,6 +426,7 @@
   {
    "count": 1,
    "id": "boards/azdelivery/esp32_nodemcu_d1_r32/esp32_nodemcu_d1_r32.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -441,6 +452,7 @@
   {
    "count": 1,
    "id": "boards/azdelivery/nodemcu_v2/nodemcu_v2.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -470,6 +482,7 @@
   {
    "count": 1,
    "id": "boards/bbc/microbit_v2/microbit_v2.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/bbc_microbit2.jpg",
    "interconnects": [
     "microbit,edge-connector"
    ],
@@ -514,6 +527,7 @@
   {
    "count": 1,
    "id": "boards/beagle/beagleconnect_freedom/beagleconnect_freedom.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/beagleconnect_freedom.webp",
    "interconnects": [
     "mikro-bus"
    ],
@@ -560,6 +574,7 @@
   {
    "count": 4,
    "id": "boards/digistump/digispark/digispark.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {},
@@ -583,6 +598,7 @@
   {
    "count": 1,
    "id": "boards/diymore/esp32c6_oled/esp32c6_oled.yaml",
+   "image": null,
    "interconnects": [
     "seeed,xiao-gpio"
    ],
@@ -606,6 +622,7 @@
   {
    "count": 2,
    "id": "boards/espressif/esp32_devkitc/esp32_devkitc.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/esp32_devkitc.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -694,6 +711,7 @@
   {
    "count": 1,
    "id": "boards/espressif/esp32c3_devkitm/esp32c3_devkitm.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/esp32c3_devkitm.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -747,6 +765,7 @@
   {
    "count": 1,
    "id": "boards/espressif/esp32c6_devkitc/esp32c6_devkitc.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/esp32c6_devkitc.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -801,6 +820,7 @@
   {
    "count": 1,
    "id": "boards/espressif/esp32h2_devkitm/esp32h2_devkitm.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/esp32h2_devkitm.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -857,6 +877,7 @@
   {
    "count": 2,
    "id": "boards/espressif/esp32s3_box3/esp32s3_box3.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/esp32s3_box3.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -900,6 +921,7 @@
   {
    "count": 1,
    "id": "boards/espressif/esp32s3_devkitc/esp32s3_devkitc.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/esp32s3_devkitc.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -959,6 +981,7 @@
   {
    "count": 1,
    "id": "boards/espressif/esp_wrover_kit/esp_wrover_kit.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/esp_wrover_kit.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -1015,6 +1038,7 @@
   {
    "count": 1,
    "id": "boards/flipper/flipper_zero_wifi_devboard/flipper_zero_wifi_devboard.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {},
@@ -1038,6 +1062,7 @@
   {
    "count": 1,
    "id": "boards/friendlyelec/nanopi_r6c/nanopi_r6c.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -1065,6 +1090,7 @@
   {
    "count": 1,
    "id": "boards/generic/esp32_cam/esp32_cam.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {},
@@ -1088,6 +1114,7 @@
   {
    "count": 4,
    "id": "boards/generic/esp32c3_supermini/esp32c3_supermini.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/esp32c3_supermini.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -1136,6 +1163,7 @@
   {
    "count": 4,
    "id": "boards/generic/pro_micro_clone/pro_micro_clone.yaml",
+   "image": null,
    "interconnects": [
     "sparkfun,pro-micro-gpio"
    ],
@@ -1161,6 +1189,7 @@
   {
    "count": 1,
    "id": "boards/generic/stm32h750_dev/stm32h750_dev.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {},
@@ -1182,6 +1211,7 @@
   {
    "count": 1,
    "id": "boards/generic/w801/w801.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {},
@@ -1209,6 +1239,7 @@
   {
    "count": 1,
    "id": "boards/guition/esp32p4_c6_dev/esp32p4_c6_dev.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {},
@@ -1232,6 +1263,7 @@
   {
    "count": 1,
    "id": "boards/hardkernel/odroid_c2/odroid_c2.yaml",
+   "image": null,
    "interconnects": [
     "raspberrypi-40pins-header"
    ],
@@ -1262,6 +1294,7 @@
   {
    "count": 1,
    "id": "boards/keebio/elite_c_lp/elite_c_lp.yaml",
+   "image": null,
    "interconnects": [
     "sparkfun,pro-micro-gpio"
    ],
@@ -1288,6 +1321,7 @@
   {
    "count": 1,
    "id": "boards/lilygo/ttgo_t_display/ttgo_t_display.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {},
@@ -1311,6 +1345,7 @@
   {
    "count": 1,
    "id": "boards/luckfox/pico_mini_rv1103/pico_mini_rv1103.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {},
@@ -1336,6 +1371,7 @@
   {
    "count": 1,
    "id": "boards/m5stack/atoms3_lite/atoms3_lite.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/m5stack_atoms3_lite.webp",
    "interconnects": [
     "grove-header"
    ],
@@ -1387,6 +1423,7 @@
   {
    "count": 1,
    "id": "boards/m5stack/m5stack_cores3/m5stack_cores3.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/m5stack_cores3.webp",
    "interconnects": [
     "m5stack,mbus-header",
     "grove-header"
@@ -1438,6 +1475,7 @@
   {
    "count": 1,
    "id": "boards/m5stack/m5stickc_plus2/m5stickc_plus2.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -1465,6 +1503,7 @@
   {
    "count": 2,
    "id": "boards/m5stack/stamp_c3/stamp_c3.yaml",
+   "image": null,
    "interconnects": [
     "m5stack-stamp-socket"
    ],
@@ -1509,6 +1548,7 @@
   {
    "count": 2,
    "id": "boards/m5stack/stamp_c3u/stamp_c3u.yaml",
+   "image": null,
    "interconnects": [
     "m5stack-stamp-socket"
    ],
@@ -1534,6 +1574,7 @@
   {
    "count": 1,
    "id": "boards/minew/ms88sf2_eval_kit/ms88sf2_eval_kit.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {},
@@ -1557,6 +1598,7 @@
   {
    "count": 1,
    "id": "boards/minewsemi/me54be01/me54be01.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {},
@@ -1581,6 +1623,7 @@
   {
    "count": 17,
    "id": "boards/nicekeyboards/nice_nano/nice_nano.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/others_promicro_nrf52840.webp",
    "interconnects": [
     "sparkfun,pro-micro-gpio"
    ],
@@ -1632,6 +1675,7 @@
   {
    "count": 3,
    "id": "boards/nordic/nrf52840dongle/nrf52840dongle.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/nrf52840dongle.jpg",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -1677,6 +1721,7 @@
   {
    "count": 2,
    "id": "boards/nordic/nrf54l15dk/nrf54l15dk.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/nrf54l15dk_nrf54l15.webp",
    "interconnects": [
     "nordic,expansion-board-header"
    ],
@@ -1728,6 +1773,7 @@
   {
    "count": 1,
    "id": "boards/nordic/nrf7002dk/nrf7002dk.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/nrf7002dk.jpg",
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -1774,6 +1820,7 @@
   {
    "count": 1,
    "id": "boards/nordic/nrf7002ek/nrf7002ek.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {},
@@ -1797,6 +1844,7 @@
   {
    "count": 1,
    "id": "boards/nxp/frdm_rw612/frdm_rw612.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/frdm_rw612.webp",
    "interconnects": [
     "arduino-header-r3",
     "mikro-bus"
@@ -1855,6 +1903,7 @@
   {
    "count": 1,
    "id": "boards/phytec/reel_board/reel_board.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/reel_board.jpg",
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -1905,6 +1954,7 @@
   {
    "count": 1,
    "id": "boards/pjrc/teensy40/teensy40.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/teensy40.jpg",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -1943,6 +1993,7 @@
   {
    "count": 1,
    "id": "boards/pjrc/teensy41/teensy41.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/teensy41.jpg",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -1984,6 +2035,7 @@
   {
    "count": 1,
    "id": "boards/raspberrypi/rpi_4b/rpi_4b.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/rpi_4b.webp",
    "interconnects": [
     "raspberrypi-40pins-header"
    ],
@@ -2025,6 +2077,7 @@
   {
    "count": 3,
    "id": "boards/raspberrypi/rpi_pico/rpi_pico.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/rpi_pico.jpg",
    "interconnects": [
     "raspberrypi,pico-header"
    ],
@@ -2086,6 +2139,7 @@
   {
    "count": 1,
    "id": "boards/raspberrypi/rpi_zero/rpi_zero.yaml",
+   "image": null,
    "interconnects": [
     "raspberrypi-40pins-header"
    ],
@@ -2115,6 +2169,7 @@
   {
    "count": 2,
    "id": "boards/raspberrypi/rpi_zero_w/rpi_zero_w.yaml",
+   "image": null,
    "interconnects": [
     "raspberrypi-40pins-header"
    ],
@@ -2144,6 +2199,7 @@
   {
    "count": 1,
    "id": "boards/sainsmart/due/due.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -2173,6 +2229,7 @@
   {
    "count": 1,
    "id": "boards/sainsmart/leonardo/leonardo.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -2202,6 +2259,7 @@
   {
    "count": 1,
    "id": "boards/sainsmart/mega_2560/mega_2560.yaml",
+   "image": null,
    "interconnects": [
     "arduino-mega-header"
    ],
@@ -2231,6 +2289,7 @@
   {
    "count": 3,
    "id": "boards/seeed/seeeduino_xiao/seeeduino_xiao.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/seeeduino_xiao.jpg",
    "interconnects": [
     "seeed,xiao-gpio"
    ],
@@ -2290,6 +2349,7 @@
   {
    "count": 2,
    "id": "boards/seeed/wio_terminal/wio_terminal.yaml",
+   "image": null,
    "interconnects": [
     "raspberrypi-40pins-header",
     "grove-header"
@@ -2322,6 +2382,7 @@
   {
    "count": 17,
    "id": "boards/seeed/xiao_ble/xiao_ble.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/xiao_ble.jpg",
    "interconnects": [
     "seeed,xiao-gpio"
    ],
@@ -2415,6 +2476,7 @@
   {
    "count": 3,
    "id": "boards/seeed/xiao_esp32c6/xiao_esp32c6.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/xiao_esp32c6.webp",
    "interconnects": [
     "seeed,xiao-gpio"
    ],
@@ -2472,6 +2534,7 @@
   {
    "count": 2,
    "id": "boards/seeed/xiao_esp32s3/xiao_esp32s3.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/xiao_esp32s3.jpg",
    "interconnects": [
     "seeed,xiao-gpio"
    ],
@@ -2569,6 +2632,7 @@
   {
    "count": 1,
    "id": "boards/seeed/xiao_mg24/xiao_mg24.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/xiao_mg24.webp",
    "interconnects": [
     "seeed,xiao-gpio"
    ],
@@ -2612,6 +2676,7 @@
   {
    "count": 7,
    "id": "boards/seeed/xiao_nrf54l15/xiao_nrf54l15.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/xiao_nrf54l15.webp",
    "interconnects": [
     "seeed,xiao-gpio"
    ],
@@ -2697,6 +2762,7 @@
   {
    "count": 3,
    "id": "boards/seeed/xiao_ra4m1/xiao_ra4m1.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/xiao_ra4m1.webp",
    "interconnects": [
     "seeed,xiao-gpio"
    ],
@@ -2739,6 +2805,7 @@
   {
    "count": 2,
    "id": "boards/seeed/xiao_rp2040/xiao_rp2040.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/xiao_rp2040.webp",
    "interconnects": [
     "seeed,xiao-gpio"
    ],
@@ -2796,6 +2863,7 @@
   {
    "count": 1,
    "id": "boards/seeed/xiao_rp2350/xiao_rp2350.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/xiao_rp2350.webp",
    "interconnects": [
     "seeed,xiao-gpio",
     "seeed,xiao-expand"
@@ -2857,6 +2925,7 @@
   {
    "count": 2,
    "id": "boards/shields/adafruit/adafruit_2_8_tft_touch_v2/adafruit_2_8_tft_touch_v2.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/adafruit_2_8_tft_touch_v2.webp",
    "interconnects": [
     "arduino-header-r3",
     "arduino-nano-header"
@@ -2885,6 +2954,7 @@
   {
    "count": 1,
    "id": "boards/shields/adafruit/featherwing_doubler/featherwing_doubler.yaml",
+   "image": null,
    "interconnects": [
     "adafruit-feather-header"
    ],
@@ -2907,6 +2977,7 @@
   {
    "count": 1,
    "id": "boards/shields/adafruit/featherwing_proto/featherwing_proto.yaml",
+   "image": null,
    "interconnects": [
     "adafruit-feather-header"
    ],
@@ -2929,6 +3000,7 @@
   {
    "count": 1,
    "id": "boards/shields/adafruit/featherwing_tripler/featherwing_tripler.yaml",
+   "image": null,
    "interconnects": [
     "adafruit-feather-header"
    ],
@@ -2951,6 +3023,7 @@
   {
    "count": 1,
    "id": "boards/shields/adafruit/mini_color_tft_joystick_featherwing/mini_color_tft_joystick_featherwing.yaml",
+   "image": null,
    "interconnects": [
     "adafruit-feather-header"
    ],
@@ -2973,6 +3046,7 @@
   {
    "count": 1,
    "id": "boards/shields/adafruit/winc1500_wifi_shield/winc1500_wifi_shield.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -2998,6 +3072,7 @@
   {
    "count": 1,
    "id": "boards/shields/azdelivery/cnc_shield_v3/cnc_shield_v3.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -3020,6 +3095,7 @@
   {
    "count": 5,
    "id": "boards/shields/azdelivery/d1_mini_proto_shield/d1_mini_proto_shield.yaml",
+   "image": null,
    "interconnects": [
     "d1-mini-header"
    ],
@@ -3042,6 +3118,7 @@
   {
    "count": 1,
    "id": "boards/shields/azdelivery/tft_touch_shield/tft_touch_shield.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -3064,6 +3141,7 @@
   {
    "count": 1,
    "id": "boards/shields/generic/cnc_ramps_shield/cnc_ramps_shield.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -3084,6 +3162,7 @@
   {
    "count": 1,
    "id": "boards/shields/generic/ethernet_w5100_shield/ethernet_w5100_shield.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -3111,6 +3190,7 @@
   {
    "count": 10,
    "id": "boards/shields/generic/mini_proto_shield_pcb/mini_proto_shield_pcb.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "shield",
    "links": {},
@@ -3129,6 +3209,7 @@
   {
    "count": 5,
    "id": "boards/shields/generic/stepper_extension_shield/stepper_extension_shield.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -3149,6 +3230,7 @@
   {
    "count": 10,
    "id": "boards/shields/generic/uno_proto_expansion_pcb/uno_proto_expansion_pcb.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -3169,6 +3251,7 @@
   {
    "count": 3,
    "id": "boards/shields/generic/uno_proto_shield/uno_proto_shield.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -3189,6 +3272,7 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/battery/battery.yaml",
+   "image": null,
    "interconnects": [
     "d1-mini-header"
    ],
@@ -3211,6 +3295,7 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/dc_power/dc_power.yaml",
+   "image": null,
    "interconnects": [
     "d1-mini-header"
    ],
@@ -3233,6 +3318,7 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/matrix_led/matrix_led.yaml",
+   "image": null,
    "interconnects": [
     "d1-mini-header"
    ],
@@ -3255,6 +3341,7 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/motor_hr8833/motor_hr8833.yaml",
+   "image": null,
    "interconnects": [
     "d1-mini-header"
    ],
@@ -3277,6 +3364,7 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/one_button/one_button.yaml",
+   "image": null,
    "interconnects": [
     "d1-mini-header"
    ],
@@ -3299,6 +3387,7 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/relay/relay.yaml",
+   "image": null,
    "interconnects": [
     "d1-mini-header"
    ],
@@ -3321,6 +3410,7 @@
   {
    "count": 1,
    "id": "boards/shields/lolin/tripler_base/tripler_base.yaml",
+   "image": null,
    "interconnects": [
     "d1-mini-header"
    ],
@@ -3343,6 +3433,7 @@
   {
    "count": 2,
    "id": "boards/shields/mikroe/arduino_uno_click/arduino_uno_click.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3",
     "mikro-bus"
@@ -3372,6 +3463,7 @@
   {
    "count": 1,
    "id": "boards/shields/phytec/link_board_base/link_board_base.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "shield",
    "links": {},
@@ -3392,6 +3484,7 @@
   {
    "count": 1,
    "id": "boards/shields/seeed/base_shield_v2/base_shield_v2.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3",
     "grove-header"
@@ -3415,6 +3508,7 @@
   {
    "count": 1,
    "id": "boards/shields/waveshare/e_paper_driver_shield/e_paper_driver_shield.yaml",
+   "image": null,
    "interconnects": [
     "arduino-header-r3"
    ],
@@ -3447,6 +3541,7 @@
   {
    "count": 1,
    "id": "boards/silabs/sltb010a/sltb010a.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/sltb010a.jpg",
    "interconnects": [
     "silabs,exp-header"
    ],
@@ -3491,6 +3586,7 @@
   {
    "count": 4,
    "id": "boards/sipeed/longan_nano/longan_nano.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/longan_nano.jpg",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -3532,6 +3628,7 @@
   {
    "count": 1,
    "id": "boards/sparkfun/sparkfun_pro_micro_rp2040/sparkfun_pro_micro_rp2040.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/sparkfun_pro_micro_rp2040.jpg",
    "interconnects": [
     "sparkfun,pro-micro-gpio"
    ],
@@ -3583,6 +3680,7 @@
   {
    "count": 1,
    "id": "boards/st/b_u585i_iot02a/b_u585i_iot02a.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/b-u585i-iot02a.jpg",
    "interconnects": [
     "arduino-header-r3",
     "st,stmod-plus-connector",
@@ -3627,6 +3725,7 @@
   {
    "count": 1,
    "id": "boards/st/nucleo_f767zi/nucleo_f767zi.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/nucleo_f767zi.jpg",
    "interconnects": [
     "arduino-header-r3",
     "st-morpho-header"
@@ -3688,6 +3787,7 @@
   {
    "count": 1,
    "id": "boards/st/nucleo_h745zi_q/nucleo_h745zi_q.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/nucleo_h745zi_q.jpg",
    "interconnects": [
     "arduino-header-r3",
     "st-morpho-header"
@@ -3742,6 +3842,7 @@
   {
    "count": 1,
    "id": "boards/st/nucleo_l432kc/nucleo_l432kc.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/nucleo_l432kc.jpg",
    "interconnects": [
     "arduino-nano-header"
    ],
@@ -3792,6 +3893,7 @@
   {
    "count": 1,
    "id": "boards/st/stm32h747i_disco/stm32h747i_disco.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/stm32h747i_disco.jpg",
    "interconnects": [
     "arduino-header-r3",
     "st,stmod-plus-connector",
@@ -3847,6 +3949,7 @@
   {
    "count": 1,
    "id": "boards/st/stm32h7b3i_dk/stm32h7b3i_dk.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/stm32h7b3i_dk.jpg",
    "interconnects": [
     "arduino-header-r3",
     "st,stmod-plus-connector"
@@ -3895,6 +3998,7 @@
   {
    "count": 1,
    "id": "boards/ti/cc3235sf_launchxl/cc3235sf_launchxl.yaml",
+   "image": null,
    "interconnects": [
     "ti,boosterpack-header"
    ],
@@ -3937,6 +4041,7 @@
   {
    "count": 1,
    "id": "boards/waveshare/esp32c6_mini/esp32c6_mini.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {},
@@ -3960,6 +4065,7 @@
   {
    "count": 1,
    "id": "boards/waveshare/rp2040_zero/rp2040_zero.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/rp2040_zero.png",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -4012,6 +4118,7 @@
   {
    "count": 1,
    "id": "boards/weact/esp32c6_mini/esp32c6_mini.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/weact_esp32c6_mini.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -4061,6 +4168,7 @@
   {
    "count": 1,
    "id": "boards/weact/esp32s3_mini/esp32s3_mini.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/weact_esp32s3_mini.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -4110,6 +4218,7 @@
   {
    "count": 4,
    "id": "boards/weact/rp2350b_core/rp2350b_core.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/rp2350b_core.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -4163,6 +4272,7 @@
   {
    "count": 1,
    "id": "boards/weact/stm32wb55_core/stm32wb55_core.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/weact_stm32wb55_core.webp",
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -4212,6 +4322,7 @@
   {
    "count": 8,
    "id": "boards/wemos/c3_mini/c3_mini.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "board",
    "links": {
@@ -4243,6 +4354,7 @@
   {
    "count": 1,
    "id": "boards/wiznet/w5500_evb_pico/w5500_evb_pico.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/w5500_evb_pico_side.png",
    "interconnects": [
     "raspberrypi,pico-header"
    ],
@@ -4300,6 +4412,7 @@
   {
    "count": 1,
    "id": "sensors/adafruit/capacitive_touch_breakout/capacitive_touch_breakout.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4318,6 +4431,7 @@
   {
    "count": 1,
    "id": "sensors/generic/acs712_module/acs712_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4336,6 +4450,7 @@
   {
    "count": 1,
    "id": "sensors/generic/bmi160_module/bmi160_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {
@@ -4364,6 +4479,7 @@
   {
    "count": 1,
    "id": "sensors/generic/dht11/dht11.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {
@@ -4392,6 +4508,7 @@
   {
    "count": 1,
    "id": "sensors/generic/gy_neo6mv2/gy_neo6mv2.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4413,6 +4530,7 @@
   {
    "count": 1,
    "id": "sensors/generic/hall_sensor_module/hall_sensor_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4434,6 +4552,7 @@
   {
    "count": 1,
    "id": "sensors/generic/hc_sr04/hc_sr04.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4452,6 +4571,7 @@
   {
    "count": 1,
    "id": "sensors/generic/ina219_module/ina219_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {
@@ -4480,6 +4600,7 @@
   {
    "count": 1,
    "id": "sensors/generic/ir_38khz_module/ir_38khz_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4498,6 +4619,7 @@
   {
    "count": 3,
    "id": "sensors/generic/ld1040_radar/ld1040_radar.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4516,6 +4638,7 @@
   {
    "count": 1,
    "id": "sensors/generic/me73ms01_radar_24ghz/me73ms01_radar_24ghz.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4537,6 +4660,7 @@
   {
    "count": 1,
    "id": "sensors/generic/mpu6050_module/mpu6050_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {
@@ -4565,6 +4689,7 @@
   {
    "count": 5,
    "id": "sensors/generic/pir_motion_module/pir_motion_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4583,6 +4708,7 @@
   {
    "count": 5,
    "id": "sensors/generic/rcwl_0516/rcwl_0516.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4601,6 +4727,7 @@
   {
    "count": 1,
    "id": "sensors/generic/sound_sensor_module/sound_sensor_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4619,6 +4746,7 @@
   {
    "count": 1,
    "id": "sensors/generic/water_level_module/water_level_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4637,6 +4765,7 @@
   {
    "count": 1,
    "id": "sensors/osram/sfh_203_fa/sfh_203_fa.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4658,6 +4787,7 @@
   {
    "count": 1,
    "id": "sensors/quectel/l76k_xiao/l76k_xiao.yaml",
+   "image": null,
    "interconnects": [
     "seeed,xiao-gpio"
    ],
@@ -4681,6 +4811,7 @@
   {
    "count": 1,
    "id": "sensors/raspberrypi/noir_camera_zero/noir_camera_zero.yaml",
+   "image": null,
    "interconnects": [
     "raspberrypi,csi-connector"
    ],
@@ -4701,6 +4832,7 @@
   {
    "count": 1,
    "id": "sensors/raspberrypi/pi_camera_module/pi_camera_module.yaml",
+   "image": null,
    "interconnects": [
     "raspberrypi,csi-connector"
    ],
@@ -4724,6 +4856,7 @@
   {
    "count": 1,
    "id": "sensors/seeed/mmwave_presence_module_lite/mmwave_presence_module_lite.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4742,6 +4875,7 @@
   {
    "count": 1,
    "id": "sensors/seeed/mmwave_presence_sensor_xiao/mmwave_presence_sensor_xiao.yaml",
+   "image": null,
    "interconnects": [
     "seeed,xiao-gpio"
    ],
@@ -4762,6 +4896,7 @@
   {
    "count": 1,
    "id": "sensors/sharp/ga1a12s202/ga1a12s202.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "sensor",
    "links": {},
@@ -4783,6 +4918,7 @@
   {
    "count": 1,
    "id": "misc/adafruit/7seg_backpack/7seg_backpack.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/adafruit_ht16k33.webp",
    "interconnects": [],
    "kind": "misc",
    "links": {
@@ -4809,6 +4945,7 @@
   {
    "count": 5,
    "id": "misc/adafruit/dc_barrel_jack_adapters/dc_barrel_jack_adapters.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -4827,6 +4964,7 @@
   {
    "count": 1,
    "id": "misc/adafruit/huzzah_esp8266/huzzah_esp8266.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -4848,6 +4986,7 @@
   {
    "count": 1,
    "id": "misc/adafruit/pi_t_cobbler/pi_t_cobbler.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -4866,6 +5005,7 @@
   {
    "count": 1,
    "id": "misc/arduino/modulino_buttons/modulino_buttons.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/arduino_modulino_buttons.webp",
    "interconnects": [],
    "kind": "misc",
    "links": {
@@ -4891,6 +5031,7 @@
   {
    "count": 1,
    "id": "misc/arduino/modulino_buzzer/modulino_buzzer.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -4911,6 +5052,7 @@
   {
    "count": 1,
    "id": "misc/arduino/modulino_knob/modulino_knob.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -4931,6 +5073,7 @@
   {
    "count": 2,
    "id": "misc/azdelivery/esp_01s/esp_01s.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/esp_8266.webp",
    "interconnects": [],
    "kind": "misc",
    "links": {
@@ -4957,6 +5100,7 @@
   {
    "count": 1,
    "id": "misc/azdelivery/ft232_usb_ttl_rs485/ft232_usb_ttl_rs485.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -4975,6 +5119,7 @@
   {
    "count": 1,
    "id": "misc/azdelivery/ft232rl_usb_ttl/ft232rl_usb_ttl.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -4993,6 +5138,7 @@
   {
    "count": 3,
    "id": "misc/azdelivery/ky012_buzzer/ky012_buzzer.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5011,6 +5157,7 @@
   {
    "count": 3,
    "id": "misc/azdelivery/oled_091/oled_091.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {
@@ -5034,6 +5181,7 @@
   {
    "count": 2,
    "id": "misc/azdelivery/oled_096/oled_096.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {
@@ -5057,6 +5205,7 @@
   {
    "count": 3,
    "id": "misc/azdelivery/oled_13/oled_13.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {
@@ -5080,6 +5229,7 @@
   {
    "count": 3,
    "id": "misc/azdelivery/txs0108e/txs0108e.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5098,6 +5248,7 @@
   {
    "count": 1,
    "id": "misc/azdelivery/w5500_module/w5500_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {
@@ -5121,6 +5272,7 @@
   {
    "count": 1,
    "id": "misc/azdelivery/ws2812b_ring/ws2812b_ring.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5139,6 +5291,7 @@
   {
    "count": 1,
    "id": "misc/berrybase/step_down_psu_5a/step_down_psu_5a.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5157,6 +5310,7 @@
   {
    "count": 1,
    "id": "misc/geekworm/x630_hdmi_csi/x630_hdmi_csi.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5177,6 +5331,7 @@
   {
    "count": 11,
    "id": "misc/generic/active_buzzer_module/active_buzzer_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5195,6 +5350,7 @@
   {
    "count": 5,
    "id": "misc/generic/ams1117_module/ams1117_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5213,6 +5369,7 @@
   {
    "count": 1,
    "id": "misc/generic/chameleon_ultra/chameleon_ultra.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5237,6 +5394,7 @@
   {
    "count": 1,
    "id": "misc/generic/cp2102_usb_ttl/cp2102_usb_ttl.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5258,6 +5416,7 @@
   {
    "count": 6,
    "id": "misc/generic/drv8825/drv8825.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5276,6 +5435,7 @@
   {
    "count": 1,
    "id": "misc/generic/ds1307_rtc/ds1307_rtc.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5294,6 +5454,7 @@
   {
    "count": 5,
    "id": "misc/generic/ec11_encoder_module/ec11_encoder_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5312,6 +5473,7 @@
   {
    "count": 1,
    "id": "misc/generic/ipad97_lcd_driver/ipad97_lcd_driver.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5332,6 +5494,7 @@
   {
    "count": 2,
    "id": "misc/generic/joystick_5d_module/joystick_5d_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5350,6 +5513,7 @@
   {
    "count": 1,
    "id": "misc/generic/jtag_swd_adapter/jtag_swd_adapter.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5368,6 +5532,7 @@
   {
    "count": 1,
    "id": "misc/generic/ky040_encoder/ky040_encoder.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5386,6 +5551,7 @@
   {
    "count": 1,
    "id": "misc/generic/lipo_voltage_buzzer/lipo_voltage_buzzer.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5404,6 +5570,7 @@
   {
    "count": 2,
    "id": "misc/generic/mb102_psu/mb102_psu.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5422,6 +5589,7 @@
   {
    "count": 10,
    "id": "misc/generic/microusb_dip_adapters/microusb_dip_adapters.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5440,6 +5608,7 @@
   {
    "count": 1,
    "id": "misc/generic/mini_dc_dc_buck_4a/mini_dc_dc_buck_4a.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5460,6 +5629,7 @@
   {
    "count": 2,
    "id": "misc/generic/mosfet_trigger_module/mosfet_trigger_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5478,6 +5648,7 @@
   {
    "count": 1,
    "id": "misc/generic/pca9685/pca9685.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/adafruit_pca9685.webp",
    "interconnects": [],
    "kind": "misc",
    "links": {
@@ -5501,6 +5672,7 @@
   {
    "count": 2,
    "id": "misc/generic/pcf8574/pcf8574.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5519,6 +5691,7 @@
   {
    "count": 1,
    "id": "misc/generic/pd_decoy_trigger/pd_decoy_trigger.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5537,6 +5710,7 @@
   {
    "count": 1,
    "id": "misc/generic/pl2303_usb_ttl/pl2303_usb_ttl.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5555,6 +5729,7 @@
   {
    "count": 1,
    "id": "misc/generic/red_laser_module/red_laser_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5573,6 +5748,7 @@
   {
    "count": 1,
    "id": "misc/generic/relay_module_2ch/relay_module_2ch.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5591,6 +5767,7 @@
   {
    "count": 1,
    "id": "misc/generic/relay_module_8ch/relay_module_8ch.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5609,6 +5786,7 @@
   {
    "count": 1,
    "id": "misc/generic/rs232_rs485/rs232_rs485.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5627,6 +5805,7 @@
   {
    "count": 5,
    "id": "misc/generic/rs485_module/rs485_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5645,6 +5824,7 @@
   {
    "count": 2,
    "id": "misc/generic/sn65hvd230_can/sn65hvd230_can.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5663,6 +5843,7 @@
   {
    "count": 3,
    "id": "misc/generic/step_down_buck_module/step_down_buck_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5681,6 +5862,7 @@
   {
    "count": 2,
    "id": "misc/generic/sy8205_mp2482_buck/sy8205_mp2482_buck.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5701,6 +5883,7 @@
   {
    "count": 1,
    "id": "misc/generic/tb6612fng/tb6612fng.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5719,6 +5902,7 @@
   {
    "count": 1,
    "id": "misc/generic/tft_24_ili9341/tft_24_ili9341.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5737,6 +5921,7 @@
   {
    "count": 1,
    "id": "misc/generic/tmc2209/tmc2209.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5755,6 +5940,7 @@
   {
    "count": 2,
    "id": "misc/generic/tmc5160/tmc5160.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5775,6 +5961,7 @@
   {
    "count": 4,
    "id": "misc/generic/tps63020_module/tps63020_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5796,6 +5983,7 @@
   {
    "count": 1,
    "id": "misc/generic/typec_pd_qc_trigger/typec_pd_qc_trigger.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5816,6 +6004,7 @@
   {
    "count": 2,
    "id": "misc/generic/usb_c_pd_trigger/usb_c_pd_trigger.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5834,6 +6023,7 @@
   {
    "count": 1,
    "id": "misc/generic/usb_isolator_module/usb_isolator_module.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5852,6 +6042,7 @@
   {
    "count": 1,
    "id": "misc/generic/usb_isolator_repeater/usb_isolator_repeater.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5870,6 +6061,7 @@
   {
    "count": 5,
    "id": "misc/holyiot/nrf5340_module_20046/nrf5340_module_20046.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5893,6 +6085,7 @@
   {
    "count": 1,
    "id": "misc/holyiot/nrf5340_module_21069/nrf5340_module_21069.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5916,6 +6109,7 @@
   {
    "count": 1,
    "id": "misc/mikroe/can_spi_click_3v3/can_spi_click_3v3.yaml",
+   "image": "https://docs.zephyrproject.org/latest/_images/mikroe_can_spi_click.webp",
    "interconnects": [],
    "kind": "misc",
    "links": {
@@ -5944,6 +6138,7 @@
   {
    "count": 1,
    "id": "misc/mikroe/neo_m9n_gnss_click/neo_m9n_gnss_click.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5965,6 +6160,7 @@
   {
    "count": 1,
    "id": "misc/mikroe/wifi_7_click/wifi_7_click.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -5983,6 +6179,7 @@
   {
    "count": 10,
    "id": "misc/minew/ms88sf2/ms88sf2.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6004,6 +6201,7 @@
   {
    "count": 4,
    "id": "misc/minewsemi/me54bs01/me54bs01.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6028,6 +6226,7 @@
   {
    "count": 1,
    "id": "misc/omc-stepperonline/dm320t/dm320t.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6046,6 +6245,7 @@
   {
    "count": 1,
    "id": "misc/piborg/triborg/triborg.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6064,6 +6264,7 @@
   {
    "count": 1,
    "id": "misc/pine64/pinecil_breakout/pinecil_breakout.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6082,6 +6283,7 @@
   {
    "count": 1,
    "id": "misc/pololu/d15v35f5s3/d15v35f5s3.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6100,6 +6302,7 @@
   {
    "count": 2,
    "id": "misc/pololu/drv8801/drv8801.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6118,6 +6321,7 @@
   {
    "count": 2,
    "id": "misc/pololu/drv8833_carrier/drv8833_carrier.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6139,6 +6343,7 @@
   {
    "count": 2,
    "id": "misc/pololu/s10v2f12/s10v2f12.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6157,6 +6362,7 @@
   {
    "count": 1,
    "id": "misc/pololu/u3v12f5/u3v12f5.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6175,6 +6381,7 @@
   {
    "count": 1,
    "id": "misc/sainsmart/lcd_2004_i2c/lcd_2004_i2c.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6193,6 +6400,7 @@
   {
    "count": 2,
    "id": "misc/sainsmart/nrf24l01/nrf24l01.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6211,6 +6419,7 @@
   {
    "count": 1,
    "id": "misc/seeed/bus_servo_driver_xiao/bus_servo_driver_xiao.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6229,6 +6438,7 @@
   {
    "count": 1,
    "id": "misc/seeed/rs485_breakout_xiao/rs485_breakout_xiao.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6247,6 +6457,7 @@
   {
    "count": 3,
    "id": "misc/seeed/wio_sx1262_xiao/wio_sx1262_xiao.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6268,6 +6479,7 @@
   {
    "count": 2,
    "id": "misc/sparkfun/red_smd_led_light_bar/red_smd_led_light_bar.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6286,6 +6498,7 @@
   {
    "count": 1,
    "id": "misc/splitkb/trackball_breakout/trackball_breakout.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6307,6 +6520,7 @@
   {
    "count": 21,
    "id": "misc/splitkb/wireless_controller_expansion_bundle/wireless_controller_expansion_bundle.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6328,6 +6542,7 @@
   {
    "count": 1,
    "id": "misc/waveshare/epaper_213_flexible/epaper_213_flexible.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6348,6 +6563,7 @@
   {
    "count": 2,
    "id": "misc/waveshare/rs485_isolated/rs485_isolated.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},
@@ -6366,6 +6582,7 @@
   {
    "count": 1,
    "id": "misc/weact/epaper_154/epaper_154.yaml",
+   "image": null,
    "interconnects": [],
    "kind": "misc",
    "links": {},

@@ -127,7 +127,8 @@ function render() {
   rows.sort((a, b) => dir * cmp(a, b));
 
   for (const th of document.querySelectorAll("thead th")) {
-    th.querySelector(".arrow").textContent = th.dataset.sort === key ? (dir > 0 ? "▲" : "▼") : "";
+    const arrow = th.querySelector(".arrow");
+    if (arrow) arrow.textContent = th.dataset.sort === key ? (dir > 0 ? "▲" : "▼") : "";
   }
 
   $("#result-count").textContent =
@@ -136,7 +137,7 @@ function render() {
   if (!rows.length) {
     const tr = el("tr", "empty-row");
     const td = el("td", null, "No hardware matches the current filters.");
-    td.colSpan = 7;
+    td.colSpan = 8;
     tr.appendChild(td);
     tbody.appendChild(tr);
     return;
@@ -151,6 +152,18 @@ function render() {
 function entryRow(e) {
   const tr = el("tr", "entry" + (state.open.has(e.id) ? " open" : ""));
   tr.dataset.id = e.id;
+
+  // image column: hotlinked thumbnail from the published Zephyr docs
+  // (or an explicit image URL recorded in the census yaml)
+  const imgCell = el("td", "img-cell");
+  if (e.image) {
+    const img = document.createElement("img");
+    img.src = e.image;
+    img.alt = e.name;
+    img.loading = "lazy";
+    img.addEventListener("error", () => img.remove());
+    imgCell.appendChild(img);
+  }
 
   const name = el("td", "name-cell");
   name.appendChild(el("span", "expander", "▸ "));
@@ -170,7 +183,7 @@ function entryRow(e) {
   const tdFlash = el("td", "vendor-cell", flash != null ? flash + " KB" : "—");
   const tdCount = el("td", "count-cell", count != null ? "×" + count : "—");
 
-  tr.append(name, kind, el("td", "vendor-cell", e.vendor || "—"), tdSoc, tdRam, tdFlash, tdCount);
+  tr.append(imgCell, name, kind, el("td", "vendor-cell", e.vendor || "—"), tdSoc, tdRam, tdFlash, tdCount);
 
   tr.addEventListener("click", () => {
     if (state.open.has(e.id)) state.open.delete(e.id);
@@ -183,7 +196,7 @@ function entryRow(e) {
 function detailsRow(e) {
   const tr = el("tr", "details");
   const td = el("td");
-  td.colSpan = 7;
+  td.colSpan = 8;
 
   const box = el("div", "details-box");
 
@@ -373,6 +386,7 @@ function updateFeatureClear() {
 
 function initSort() {
   for (const th of document.querySelectorAll("thead th")) {
+    if (!th.dataset.sort) continue; // non-sortable columns (image)
     th.addEventListener("click", () => {
       const key = th.dataset.sort;
       if (state.sort.key === key) state.sort.dir *= -1;
@@ -402,7 +416,7 @@ fetch("census.json")
     tbody.textContent = "";
     const tr = el("tr", "empty-row");
     const td = el("td", null, String(err));
-    td.colSpan = 7;
+    td.colSpan = 8;
     tr.appendChild(td);
     tbody.appendChild(tr);
   });

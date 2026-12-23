@@ -185,6 +185,25 @@ tr.entry.open { background: var(--panel-2); }
 
 td.name-cell { font-weight: 600; }
 
+/* image column: hotlinked thumbnails */
+thead th.img-head { width: 56px; padding-right: 0; }
+
+td.img-cell {
+  width: 56px;
+  padding: 4px 6px 4px 12px;
+  vertical-align: middle;
+}
+
+td.img-cell img {
+  height: 40px;
+  max-width: 44px;
+  object-fit: contain;
+  display: block;
+  border-radius: 4px;
+  background: #fff; /* board photos are light-on-white; avoid dark bleed */
+  border: 1px solid var(--border);
+}
+
 td .path {
   display: block;
   color: var(--text-dim);
