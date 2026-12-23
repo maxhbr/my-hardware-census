@@ -2145,7 +2145,7 @@
    "vendor": "seeed"
   },
   {
-   "count": 10,
+   "count": 17,
    "id": "boards/seeed/xiao_ble/xiao_ble.yaml",
    "kind": "board",
    "links": {
@@ -2160,7 +2160,7 @@
    ],
    "variants": [
     {
-     "count": 10,
+     "count": 16,
      "links": {
       "micropython": "ports/nrf/boards/SEEED_XIAO_NRF52/mpconfigboard.h",
       "riot": "boards/seeedstudio-xiao-nrf52840/doc.md",
@@ -2196,7 +2196,7 @@
      }
     },
     {
-     "count": 4,
+     "count": 1,
      "links": {
       "micropython": "ports/nrf/boards/SEEED_XIAO_NRF52/mpconfigboard.h",
       "riot": "boards/seeedstudio-xiao-nrf52840-sense/doc.md",
