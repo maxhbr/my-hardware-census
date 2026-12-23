@@ -53,6 +53,61 @@ Entries may also carry:
 - `soc:` — the SoC/MCU name, used by the web-app when the board is not in
   Zephyr (e.g. `esp32c3`); variants may override it
 - `ram:` / `flash:` — KB values for the same purpose; variants may override them
+- `interconnects:` — a list of mounting/expansion interconnects; see below
+
+### Interconnects
+
+The `interconnects:` key (under `census:`) records the physical mounting
+interconnects of an entry:
+
+- **Boards** (`type: board`): all connectors the board provides for mounting
+  expansions (host side), e.g. `arduino-header-r3`, `st-morpho-header`,
+  `mikro-bus`.
+- **Shields / sensors / modules**: the interconnect(s) the item is compatible
+  with, i.e. what it plugs into, e.g. a Click board lists `mikro-bus`, an
+  Arduino shield lists `arduino-header-r3`, a Qwiic/STEMMA QT sensor lists
+  `stemma-qt-connector`. Adapter/base boards that additionally expose
+  sockets themselves (e.g. a Grove base shield) may list those too — what the
+  item plugs into comes first.
+
+Naming follows Zephyr where possible: use the exact devicetree `compatible`
+string of the connector binding. The connector bindings live in
+`submodules/zephyr/dts/bindings/gpio/` (the nexus bindings that include
+`gpio-nexus.yaml`). To find the right name:
+
+```
+grep -l "gpio-nexus" submodules/zephyr/dts/bindings/gpio/*.yaml
+```
+
+Common values:
+
+- `arduino-header-r3` — Arduino Uno R3 shield headers
+- `arduino-mega-header`, `arduino-mkr-header`, `arduino-nano-header` — the
+  other Arduino footprints
+- `st-morpho-header`, `st-zio-header` — ST Morpho / Zio (Nucleo, Discovery)
+- `st,stmod-plus-connector` — ST STMod+ socket
+- `mikro-bus` — mikroBUS socket (MikroE Click boards)
+- `adafruit-feather-header` — Adafruit Feather footprint
+- `digilent,pmod` — Digilent Pmod
+- `grove-header` — Seeed Grove connectors
+- `stemma-qt-connector` — Adafruit STEMMA QT / SparkFun Qwiic (4-pin JST-SH I2C)
+- `ti,boosterpack-header` — TI LaunchPad BoosterPack
+- `atmel-xplained-header`, `atmel-xplained-pro-header` — Atmel/Microchip Xplained
+- `raspberrypi-40pins-header` — Raspberry Pi 40-pin GPIO header
+- `raspberrypi,pico-header` — Raspberry Pi Pico header
+- `microbit,edge-connector` — BBC micro:bit edge connector
+- `particle-gen3-header` — Particle Gen3 header (Feather-compatible)
+- `esp-01-header` — ESP-01 module socket
+- `seeed,xiao-gpio` — Seeed XIAO edge header (XIAO and compatible boards)
+- `sparkfun,micromod-gpio` — SparkFun MicroMod
+- `m5stack,mbus-header`, `m5stack,atom-header`, `m5stack,stamps3-header` — M5Stack
+
+If Zephyr has no binding for a connector, use a short lowercase hyphenated
+name without a vendor prefix (names containing a comma are reserved for real
+Zephyr compatible strings), e.g. `m5stack-stamp-socket` for the M5Stack Stamp
+C3 edge footprint or `d1-mini-header` for the Wemos D1 mini shield ecosystem.
+Only add interconnects you are confident about — when unsure, leave the key
+out rather than guessing.
 
 ### There should be an INBOX
 

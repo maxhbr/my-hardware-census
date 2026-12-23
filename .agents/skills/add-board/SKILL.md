@@ -85,11 +85,24 @@ census:
   full_name: Disco L475 IOT01 (B-L475E-IOT01A)
   zephyr: boards/st/disco_l475_iot1/disco_l475_iot1.yaml
   platformio-docs: docs/hardware/boards/ststm32/disco-l475vg-iot01a.md
+  interconnects:
+    - arduino-header-r3
+    - st-morpho-header
   count: 1
 ```
 
 `count` is how many the user owns. Add further keys only if the README or
 existing entries establish them.
+
+`interconnects:` lists the mounting connectors the board provides (host
+side), using the Zephyr connector-binding compatible names from the README
+section "Interconnects" (e.g. `arduino-header-r3`, `st-morpho-header`,
+`mikro-bus`, `stemma-qt-connector`). For boards with a `zephyr:` link the
+devicetree usually names them — grep the board directory in the zephyr
+submodule for the connector compatibles (also check `*.dtsi` like
+`arduino_r3_connector.dtsi`). Also check the vendor documentation for
+connectors Zephyr does not model. Only record what you are confident about;
+omit the key if nothing is known.
 
 ### 5. Fallback: INBOX
 

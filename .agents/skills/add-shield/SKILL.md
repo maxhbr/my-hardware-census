@@ -63,11 +63,22 @@ census:
   type: shield
   full_name: Adafruit 2.8" TFT Touch Shield V2 (Uno)
   zephyr: boards/shields/adafruit_2_8_tft_touch_v2/shield.yml
+  interconnects:
+    - arduino-header-r3
   count: 1
 ```
 
 `count` is how many the user owns. Add further keys (e.g.
 `platformio-docs:`) only if the README or existing entries establish them.
+
+`interconnects:` lists the interconnects the shield is compatible with, i.e.
+what it plugs into (see README section "Interconnects"): an Arduino shield
+lists `arduino-header-r3`, a Click board lists `mikro-bus`, a FeatherWing
+lists `adafruit-feather-header`. Base/adapter boards that additionally
+expose sockets themselves (e.g. a Grove base shield listing `grove-header`)
+list those after what they plug into. Use the Zephyr connector-binding
+compatible names; only record what you are confident about, omit the key if
+nothing is known.
 
 ### 5. Fallback: INBOX
 

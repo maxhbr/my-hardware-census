@@ -71,11 +71,21 @@ census:
   type: sensor
   full_name: ST HTS221 humidity and temperature sensor
   zephyr: dts/bindings/sensor/st,hts221.yaml
+  interconnects:
+    - stemma-qt-connector
   count: 1
 ```
 
 `count` is how many the user owns. Add further keys (e.g. datasheet links)
 only if the README or existing entries establish them.
+
+`interconnects:` applies to breakouts and modules: list the interconnects
+the item is compatible with, i.e. what it plugs into (see README section
+"Interconnects") — a Qwiic/STEMMA QT breakout lists `stemma-qt-connector`,
+a Click module lists `mikro-bus`, a Grove module lists `grove-header`, an
+XIAO-compatible board lists `seeed,xiao-gpio`. A bare chip has no
+interconnects; omit the key. Use the Zephyr connector-binding compatible
+names; only record what you are confident about.
 
 ### 5. Fallback: INBOX
 
