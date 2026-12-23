@@ -2,5 +2,7 @@
 census:
   type: board
   full_name: nRF7002 EK
+  urls:
+    - https://www.nordicsemi.com/Products/Development-hardware/nRF7002-EK
   soc: nrf7002
   count: 1

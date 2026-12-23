@@ -3,6 +3,8 @@
 census:
   type: board
   full_name: GUITION ESP32-P4 + ESP32-C6 dev board (JC-ESP32P4-M3-DEV)
+  urls:
+    - https://guition.com/esp32p4-display-module/esp32p4-display-module
   soc: esp32p4
   count: 1
 # new find from the AliExpress extraction, not in the handoff plan;

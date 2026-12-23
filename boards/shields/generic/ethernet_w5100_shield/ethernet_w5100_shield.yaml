@@ -1,3 +1,5 @@
+# no urls: generic 2014-era W5100 shield; no authoritative vendor page exists
+# (Arduino's own Ethernet Shield docs cover the Rev2/W5500, a different product)
 census:
   type: shield
   full_name: W5100 Ethernet shield (Arduino UNO/Mega)

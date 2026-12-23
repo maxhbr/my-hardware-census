@@ -3,6 +3,8 @@
 census:
   type: board
   full_name: ESP32-C6 DevKitC-style clone (WROOM-1, dual USB-C)
+  urls:
+    - https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/index.html
   soc: esp32c6
   zephyr: boards/espressif/esp32c6_devkitc/esp32c6_devkitc_hpcore.yaml
   count: 1

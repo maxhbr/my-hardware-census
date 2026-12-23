@@ -5,6 +5,8 @@
 census:
   type: board
   full_name: AZDelivery ESP32 NodeMCU (30-pin, CP2102)
+  urls:
+    - https://www.az-delivery.de/products/esp32-nodemcu-module-wlan-wifi-dev-kit-c-development-board-mit-cp2102-und-usb-c-anschluss-esp-32-esp32-wroom-32-kompatibel-mit-arduino
   soc: esp32
   zephyr: boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml
   count: 2

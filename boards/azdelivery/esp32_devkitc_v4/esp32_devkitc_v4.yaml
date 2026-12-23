@@ -3,6 +3,8 @@
 census:
   type: board
   full_name: AZDelivery ESP32 Dev Kit C V4 (Espressif clone)
+  urls:
+    - https://www.az-delivery.de/products/esp32-dev-kit-c-v4-nodemcu-wlan-wifi-development-board-mit-usb-c-anschluss-kompatibel-mit-arduino
   soc: esp32
   zephyr: boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml
   count: 1

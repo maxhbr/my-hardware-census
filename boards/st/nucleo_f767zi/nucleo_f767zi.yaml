@@ -2,5 +2,10 @@
 census:
   type: board
   full_name: ST NUCLEO-F767ZI
+  urls:
+    - https://www.st.com/en/evaluation-tools/nucleo-f767zi.html
+    - https://os.mbed.com/platforms/ST-Nucleo-F767ZI/
   zephyr: boards/st/nucleo_f767zi/nucleo_f767zi.yaml
+  micropython: ports/stm32/boards/NUCLEO_F767ZI/mpconfigboard.h
+  riot: boards/nucleo-f767zi/doc.md
   count: 1

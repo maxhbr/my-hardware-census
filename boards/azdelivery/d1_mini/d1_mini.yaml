@@ -3,6 +3,8 @@
 census:
   type: board
   full_name: AZDelivery D1 Mini (ESP8266-12F, Wemos D1 mini clone)
+  urls:
+    - https://www.az-delivery.de/products/d1-mini
   soc: esp8266
   micropython: ports/esp8266/boards/ESP8266_GENERIC/mpconfigboard.h
   count: 1

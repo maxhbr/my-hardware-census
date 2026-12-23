@@ -3,5 +3,7 @@
 census:
   type: board
   full_name: AZDelivery ESP32 NodeMCU D1 R32 (Wemos D1 R32 form factor)
+  urls:
+    - https://www.az-delivery.de/products/esp32-d1-r32-board
   soc: esp32
   count: 1

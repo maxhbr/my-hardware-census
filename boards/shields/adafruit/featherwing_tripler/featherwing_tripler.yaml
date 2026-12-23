@@ -1,4 +1,6 @@
 census:
   type: shield
   full_name: Adafruit FeatherWing Tripler Mini Kit
+  urls:
+    - https://www.adafruit.com/product/3417
   count: 1

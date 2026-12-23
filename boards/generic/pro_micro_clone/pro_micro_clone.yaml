@@ -5,5 +5,7 @@
 census:
   type: board
   full_name: SP-Cow Pro Micro clone (ATmega32U4, micro-USB)
+  urls:
+    - https://www.sparkfun.com/products/12640
   soc: atmega32u4
   count: 4

@@ -1,6 +1,9 @@
 census:
   type: board
   full_name: ODROID-C2
+  urls:
+    - https://wiki.odroid.com/odroid-c2/odroid-c2
+    - https://www.hardkernel.com/shop/odroid-c2/
   soc: s905
   linux: arch/arm64/boot/dts/amlogic/meson-gxbb-odroidc2.dts
   count: 1

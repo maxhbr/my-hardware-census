@@ -1,4 +1,6 @@
 census:
   type: shield
   full_name: Adafruit FeatherWing Doubler
+  urls:
+    - https://www.adafruit.com/product/2890
   count: 1

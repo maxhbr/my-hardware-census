@@ -2,5 +2,10 @@
 census:
   type: board
   full_name: ST NUCLEO-L432KC
+  urls:
+    - https://www.st.com/en/evaluation-tools/nucleo-l432kc.html
+    - https://os.mbed.com/platforms/ST-Nucleo-L432KC/
   zephyr: boards/st/nucleo_l432kc/nucleo_l432kc.yaml
+  micropython: ports/stm32/boards/NUCLEO_L432KC/mpconfigboard.h
+  riot: boards/nucleo-l432kc/doc.md
   count: 1

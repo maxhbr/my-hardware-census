@@ -1,6 +1,8 @@
 census:
   type: board
   full_name: Raspberry Pi Zero
+  urls:
+    - https://www.raspberrypi.com/products/raspberry-pi-zero/
   soc: bcm2835
   linux: arch/arm/boot/dts/broadcom/bcm2835-rpi-zero.dts
   count: 1

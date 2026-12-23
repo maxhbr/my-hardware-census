@@ -3,6 +3,8 @@
 census:
   type: board
   full_name: AZDelivery NodeMCU Amica V2 (ESP8266 ESP-12E)
+  urls:
+    - https://www.az-delivery.de/products/nodemcu-amica-modul-v2-esp8266-esp-12f-wifi-mit-usb-c-anschluss-node-mcu-esp-8266-wifi-development-board-mit-cp2102-kompatibel-mit-arduino
   soc: esp8266
   micropython: ports/esp8266/boards/ESP8266_GENERIC/mpconfigboard.h
   riot: boards/esp8266-esp-12x/doc.md

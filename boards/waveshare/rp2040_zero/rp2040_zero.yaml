@@ -3,6 +3,9 @@
 census:
   type: board
   full_name: Waveshare RP2040-Zero (IBest clone)
+  urls:
+    - https://www.waveshare.com/wiki/RP2040-Zero
+    - https://www.waveshare.com/rp2040-zero.htm
   soc: rp2040
   zephyr: boards/waveshare/rp2040_zero/rp2040_zero.yaml
   count: 1

@@ -1,6 +1,8 @@
 census:
   type: shield
   full_name: AZDelivery D1 Mini prototyping shield
+  urls:
+    - https://www.az-delivery.de/products/prototyping-shield-fur-d1-mini
   count: 5
 # 5-pack; for Wemos D1 mini (ESP8266)
 # purchased: 2022-07-21 303-4304669-3385150

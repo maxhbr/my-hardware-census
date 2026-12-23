@@ -146,7 +146,9 @@
    },
    "name": "Arduino Nano 33 BLE Sense (ABX00031)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://docs.arduino.cc/hardware/nano-33-ble-sense/"
+   ],
    "variants": [
     {
      "count": 1,
@@ -187,7 +189,9 @@
    },
    "name": "SainSmart Nano V3 (Arduino Nano clone)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://docs.arduino.cc/hardware/nano/"
+   ],
    "variants": [
     {
      "count": 2,
@@ -211,7 +215,10 @@
    },
    "name": "Arduino Uno R3 (official)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://docs.arduino.cc/hardware/uno-rev3/",
+    "https://store.arduino.cc/products/arduino-uno-rev3"
+   ],
    "variants": [
     {
      "count": 1,
@@ -235,7 +242,9 @@
    },
    "name": "AZDelivery D1 Mini (ESP8266-12F, Wemos D1 mini clone)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.az-delivery.de/products/d1-mini"
+   ],
    "variants": [
     {
      "count": 1,
@@ -257,7 +266,9 @@
    "links": {},
    "name": "AZDelivery ESP32 D1 Mini (Wemos D1 mini ESP32 clone)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.az-delivery.de/products/esp32-d1-mini"
+   ],
    "variants": [
     {
      "count": 1,
@@ -279,7 +290,9 @@
    },
    "name": "AZDelivery ESP32 Dev Kit C V4 (Espressif clone)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.az-delivery.de/products/esp32-dev-kit-c-v4-nodemcu-wlan-wifi-development-board-mit-usb-c-anschluss-kompatibel-mit-arduino"
+   ],
    "variants": [
     {
      "count": 1,
@@ -331,7 +344,9 @@
    },
    "name": "AZDelivery ESP32 NodeMCU (30-pin, CP2102)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.az-delivery.de/products/esp32-nodemcu-module-wlan-wifi-dev-kit-c-development-board-mit-cp2102-und-usb-c-anschluss-esp-32-esp32-wroom-32-kompatibel-mit-arduino"
+   ],
    "variants": [
     {
      "count": 2,
@@ -381,7 +396,9 @@
    "links": {},
    "name": "AZDelivery ESP32 NodeMCU D1 R32 (Wemos D1 R32 form factor)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.az-delivery.de/products/esp32-d1-r32-board"
+   ],
    "variants": [
     {
      "count": 1,
@@ -404,7 +421,9 @@
    },
    "name": "AZDelivery NodeMCU Amica V2 (ESP8266 ESP-12E)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.az-delivery.de/products/nodemcu-amica-modul-v2-esp8266-esp-12f-wifi-mit-usb-c-anschluss-node-mcu-esp-8266-wifi-development-board-mit-cp2102-kompatibel-mit-arduino"
+   ],
    "variants": [
     {
      "count": 1,
@@ -555,7 +574,10 @@
    },
    "name": "Espressif ESP32 DevKitC-32D (WROOM-32D)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/index.html",
+    "https://www.espressif.com/en/products/modules/esp32-wroom-32d"
+   ],
    "variants": [
     {
      "count": 1,
@@ -691,7 +713,9 @@
    },
    "name": "ESP32-C6 DevKitC-style clone (WROOM-1, dual USB-C)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/index.html"
+   ],
    "variants": [
     {
      "count": 1,
@@ -1067,7 +1091,9 @@
    "links": {},
    "name": "SP-Cow Pro Micro clone (ATmega32U4, micro-USB)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.sparkfun.com/products/12640"
+   ],
    "variants": [
     {
      "count": 4,
@@ -1133,7 +1159,9 @@
    "links": {},
    "name": "GUITION ESP32-P4 + ESP32-C6 dev board (JC-ESP32P4-M3-DEV)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://guition.com/esp32p4-display-module/esp32p4-display-module"
+   ],
    "variants": [
     {
      "count": 1,
@@ -1155,7 +1183,10 @@
    },
    "name": "ODROID-C2",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://wiki.odroid.com/odroid-c2/odroid-c2",
+    "https://www.hardkernel.com/shop/odroid-c2/"
+   ],
    "variants": [
     {
      "count": 1,
@@ -1343,7 +1374,9 @@
    },
    "name": "M5StickC PLUS2",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://docs.m5stack.com/en/core/StickC-Plus2"
+   ],
    "variants": [
     {
      "count": 1,
@@ -1523,7 +1556,10 @@
    },
    "name": "Nordic nRF52840 Dongle",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.nordicsemi.com/Products/Development-hardware/nRF52840-Dongle",
+    "https://docs.nordicsemi.com/r/bundle/ug_nrf52840_dongle/page/ug/nrf52840_dongle/intro.html"
+   ],
    "variants": [
     {
      "count": 3,
@@ -1653,7 +1689,9 @@
    "links": {},
    "name": "nRF7002 EK",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.nordicsemi.com/Products/Development-hardware/nRF7002-EK"
+   ],
    "variants": [
     {
      "count": 1,
@@ -1949,7 +1987,9 @@
    },
    "name": "Raspberry Pi Zero",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.raspberrypi.com/products/raspberry-pi-zero/"
+   ],
    "variants": [
     {
      "count": 1,
@@ -1973,7 +2013,9 @@
    },
    "name": "Raspberry Pi Zero W",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.raspberrypi.com/products/raspberry-pi-zero-w/"
+   ],
    "variants": [
     {
      "count": 2,
@@ -1997,7 +2039,9 @@
    },
    "name": "SainSmart Due (Arduino Due clone, ATSAM3X8E)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.sainsmart.com/products/sainsmart-due-atmel-sam3x8e-arm-cortex-m3-board"
+   ],
    "variants": [
     {
      "count": 1,
@@ -2021,7 +2065,9 @@
    },
    "name": "SainSmart Leonardo R3 (Arduino Leonardo clone)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.sainsmart.com/products/leonardo-r3-atmega32u4-arduino-compatible"
+   ],
    "variants": [
     {
      "count": 1,
@@ -2045,7 +2091,9 @@
    },
    "name": "SainSmart Mega 2560 R3 (Arduino Mega clone)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.sainsmart.com/products/mega-2560-r3-atmega2560-16au-arduino-compatible"
+   ],
    "variants": [
     {
      "count": 1,
@@ -2685,7 +2733,9 @@
    "links": {},
    "name": "Adafruit FeatherWing Doubler",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.adafruit.com/product/2890"
+   ],
    "variants": [
     {
      "count": 1,
@@ -2702,7 +2752,9 @@
    "links": {},
    "name": "Adafruit FeatherWing Proto",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.adafruit.com/product/2884"
+   ],
    "variants": [
     {
      "count": 1,
@@ -2719,7 +2771,9 @@
    "links": {},
    "name": "Adafruit FeatherWing Tripler Mini Kit",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.adafruit.com/product/3417"
+   ],
    "variants": [
     {
      "count": 1,
@@ -2736,7 +2790,9 @@
    "links": {},
    "name": "Adafruit Mini Color TFT + Joystick FeatherWing",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.adafruit.com/product/3321"
+   ],
    "variants": [
     {
      "count": 1,
@@ -2753,7 +2809,9 @@
    "links": {},
    "name": "Adafruit WINC1500 WiFi Shield (Arduino)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.adafruit.com/product/3653"
+   ],
    "variants": [
     {
      "count": 1,
@@ -2773,7 +2831,9 @@
    "links": {},
    "name": "AZDelivery CNC Shield V3 (for A4988/DRV8825)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.az-delivery.de/products/az-delivery-cnc-shield-v3"
+   ],
    "variants": [
     {
      "count": 1,
@@ -2790,7 +2850,9 @@
    "links": {},
    "name": "AZDelivery D1 Mini prototyping shield",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.az-delivery.de/products/prototyping-shield-fur-d1-mini"
+   ],
    "variants": [
     {
      "count": 5,
@@ -2807,7 +2869,9 @@
    "links": {},
    "name": "AZDelivery 2.4\" TFT LCD touch shield (ILI9341 + XPT2046)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.az-delivery.de/products/2-4-tft-lcd-touch-display"
+   ],
    "variants": [
     {
      "count": 1,
@@ -3324,15 +3388,22 @@
    "id": "boards/st/nucleo_f767zi/nucleo_f767zi.yaml",
    "kind": "board",
    "links": {
+    "micropython": "ports/stm32/boards/NUCLEO_F767ZI/mpconfigboard.h",
+    "riot": "boards/nucleo-f767zi/doc.md",
     "zephyr": "boards/st/nucleo_f767zi/nucleo_f767zi.yaml"
    },
    "name": "ST NUCLEO-F767ZI",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.st.com/en/evaluation-tools/nucleo-f767zi.html",
+    "https://os.mbed.com/platforms/ST-Nucleo-F767ZI/"
+   ],
    "variants": [
     {
      "count": 1,
      "links": {
+      "micropython": "ports/stm32/boards/NUCLEO_F767ZI/mpconfigboard.h",
+      "riot": "boards/nucleo-f767zi/doc.md",
       "zephyr": "boards/st/nucleo_f767zi/nucleo_f767zi.yaml"
      },
      "name": "ST NUCLEO-F767ZI",
@@ -3424,15 +3495,22 @@
    "id": "boards/st/nucleo_l432kc/nucleo_l432kc.yaml",
    "kind": "board",
    "links": {
+    "micropython": "ports/stm32/boards/NUCLEO_L432KC/mpconfigboard.h",
+    "riot": "boards/nucleo-l432kc/doc.md",
     "zephyr": "boards/st/nucleo_l432kc/nucleo_l432kc.yaml"
    },
    "name": "ST NUCLEO-L432KC",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.st.com/en/evaluation-tools/nucleo-l432kc.html",
+    "https://os.mbed.com/platforms/ST-Nucleo-L432KC/"
+   ],
    "variants": [
     {
      "count": 1,
      "links": {
+      "micropython": "ports/stm32/boards/NUCLEO_L432KC/mpconfigboard.h",
+      "riot": "boards/nucleo-l432kc/doc.md",
       "zephyr": "boards/st/nucleo_l432kc/nucleo_l432kc.yaml"
      },
      "name": "ST NUCLEO-L432KC",
@@ -3623,7 +3701,10 @@
    },
    "name": "Waveshare RP2040-Zero (IBest clone)",
    "notes": null,
-   "urls": [],
+   "urls": [
+    "https://www.waveshare.com/wiki/RP2040-Zero",
+    "https://www.waveshare.com/rp2040-zero.htm"
+   ],
    "variants": [
     {
      "count": 1,

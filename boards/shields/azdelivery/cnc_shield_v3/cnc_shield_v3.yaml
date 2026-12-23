@@ -1,6 +1,8 @@
 census:
   type: shield
   full_name: AZDelivery CNC Shield V3 (for A4988/DRV8825)
+  urls:
+    - https://www.az-delivery.de/products/az-delivery-cnc-shield-v3
   count: 1
 # Protoneer CNC Shield V3 clone for UNO
 # purchased: 2021-12-28 304-4363353-4433967

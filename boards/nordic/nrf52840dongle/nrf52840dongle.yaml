@@ -3,5 +3,8 @@
 census:
   type: board
   full_name: Nordic nRF52840 Dongle
+  urls:
+    - https://www.nordicsemi.com/Products/Development-hardware/nRF52840-Dongle
+    - https://docs.nordicsemi.com/r/bundle/ug_nrf52840_dongle/page/ug/nrf52840_dongle/intro.html
   zephyr: boards/nordic/nrf52840dongle/nrf52840dongle_nrf52840.yaml
   count: 3

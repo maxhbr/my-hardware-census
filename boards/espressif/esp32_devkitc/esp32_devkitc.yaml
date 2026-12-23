@@ -2,6 +2,9 @@
 census:
   type: board
   full_name: Espressif ESP32 DevKitC-32D (WROOM-32D)
+  urls:
+    - https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/index.html
+    - https://www.espressif.com/en/products/modules/esp32-wroom-32d
   zephyr: boards/espressif/esp32_devkitc/esp32_devkitc_procpu.yaml
   count: 2
   variants:

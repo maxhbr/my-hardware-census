@@ -1,6 +1,8 @@
 census:
   type: board
   full_name: M5StickC PLUS2
+  urls:
+    - https://docs.m5stack.com/en/core/StickC-Plus2
   # Mouser order 28499652, M5Stack SKU K016-P ("An upgrade of the or...")
   # ESP32-PICO-V3-02 based — NOT an ESP32-S3 board
   soc: esp32

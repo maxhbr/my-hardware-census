@@ -3,5 +3,7 @@
 census:
   type: board
   full_name: AZDelivery ESP32 D1 Mini (Wemos D1 mini ESP32 clone)
+  urls:
+    - https://www.az-delivery.de/products/esp32-d1-mini
   soc: esp32
   count: 1

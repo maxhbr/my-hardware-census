@@ -3,6 +3,8 @@
 census:
   type: board
   full_name: SainSmart Nano V3 (Arduino Nano clone)
+  urls:
+    - https://docs.arduino.cc/hardware/nano/
   soc: atmega328p
   riot: boards/arduino-nano/doc.md
   count: 2

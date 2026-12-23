@@ -3,6 +3,8 @@
 census:
   type: board
   full_name: SainSmart Leonardo R3 (Arduino Leonardo clone)
+  urls:
+    - https://www.sainsmart.com/products/leonardo-r3-atmega32u4-arduino-compatible
   soc: atmega32u4
   riot: boards/arduino-leonardo/doc.md
   count: 1
