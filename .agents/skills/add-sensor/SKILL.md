@@ -79,6 +79,10 @@ census:
 `count` is how many the user owns. Add further keys (e.g. datasheet links)
 only if the README or existing entries establish them.
 
+Zephyr sensor bindings have no pictures, so an explicit `image:` URL (e.g.
+the vendor's product photo) is the only way a sensor entry gets a thumbnail
+in the web-app; it is always hotlinked, never copied into the repository.
+
 `interconnects:` applies to breakouts and modules: list the interconnects
 the item is compatible with, i.e. what it plugs into (see README section
 "Interconnects") — a Qwiic/STEMMA QT breakout lists `stemma-qt-connector`,

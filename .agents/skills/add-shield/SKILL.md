@@ -71,6 +71,10 @@ census:
 `count` is how many the user owns. Add further keys (e.g.
 `platformio-docs:`) only if the README or existing entries establish them.
 
+An `image:` key is only needed when the shield has no `zephyr:` link with a
+picture in the published Zephyr documentation (from where the web-app build
+derives and hotlinks the thumbnail automatically).
+
 `interconnects:` lists the interconnects the shield is compatible with, i.e.
 what it plugs into (see README section "Interconnects"): an Arduino shield
 lists `arduino-header-r3`, a Click board lists `mikro-bus`, a FeatherWing

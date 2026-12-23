@@ -94,6 +94,11 @@ census:
 `count` is how many the user owns. Add further keys only if the README or
 existing entries establish them.
 
+Do NOT add an `image:` key for boards that have a `zephyr:` link: the
+web-app build derives the thumbnail automatically from the published Zephyr
+documentation (hotlinked, never copied). Only set an explicit `image:` URL
+when there is no usable Zephyr image, e.g. for boards Zephyr does not know.
+
 `interconnects:` lists the mounting connectors the board provides (host
 side), using the Zephyr connector-binding compatible names from the README
 section "Interconnects" (e.g. `arduino-header-r3`, `st-morpho-header`,

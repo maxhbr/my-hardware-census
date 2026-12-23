@@ -54,6 +54,12 @@ Entries may also carry:
   Zephyr (e.g. `esp32c3`); variants may override it
 - `ram:` / `flash:` — KB values for the same purpose; variants may override them
 - `interconnects:` — a list of mounting/expansion interconnects; see below
+- `image:` — an explicit URL of a picture of the hardware (web-app table
+  thumbnail). When omitted and a `zephyr:` link exists, `app/build.py`
+  derives it automatically from the image used by the published Zephyr
+  documentation (`https://docs.zephyrproject.org/latest/_images/<name>`).
+  Images are always hotlinked from their original source — never copied
+  into or hosted by this repository.
 
 ### Interconnects
 
