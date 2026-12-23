@@ -1,0 +1,56 @@
+# Build the census web-app and publish it to GitHub Pages.
+#
+# Serves https://<owner>.github.io/<repo>/ from the static files in
+# app/site/ (index.html + app.js + style.css + generated census.json).
+
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time; cancel superseded runs of the same branch.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out Zephyr submodule (shallow)
+        # build.py reads only submodules/zephyr (board.yml + board yaml);
+        # skip the other, much larger submodules.
+        run: git submodule update --init --depth 1 submodules/zephyr
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyYAML
+        run: python -m pip install pyyaml
+
+      - name: Build census.json
+        run: python app/build.py
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
